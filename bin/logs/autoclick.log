@@ -2845,3 +2845,4 @@
 {"level":"info","service":"autoclick","cycle":59,"time":"2026-11-28T09:12:41+07:00","message":"Cycle completed"}
 {"level":"info","service":"autoclick","time":"2026-11-28T09:12:41+07:00","message":"Nghỉ 85s..."}
 {"level":"warn","service":"autoclick","time":"2026-11-28T09:14:00+07:00","message":"runLoop exiting: stop signal received"}
+{"level":"info","service":"autoclick","time":"2026-11-28T14:08:30+07:00","message":"Starting Affiliate Click Bot"}

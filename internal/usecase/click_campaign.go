@@ -16,6 +16,58 @@ import (
 	"github.com/go-rod/rod/lib/proto"
 )
 
+type CampaignConfig struct {
+	AffiliateURLs        []string
+	TargetURLs           []string
+	AffiliateWaitMinSec  int
+	AffiliateWaitMaxSec  int
+	ActionStepsMin       int
+	ActionStepsMax       int
+	TargetWaitMinSec     int
+	TargetWaitMaxSec     int
+	BetweenLinkMinSec    int
+	BetweenLinkMaxSec    int
+	CycleCooldownMinSec  int
+	CycleCooldownMaxSec  int
+	Headless             bool
+}
+
+// BrowserInstance wraps a rod.Browser with a cleanup function that kills
+// the Chrome process tree (prevents RAM leak from orphaned processes).
+type BrowserInstance struct {
+	*rod.Browser
+	Cleanup func()
+}
+
+// BrowserFactory creates browser instances.
+type BrowserFactory interface {
+	NewBrowser() (*BrowserInstance, error)
+}
+
+// NewClickCampaign creates a new campaign.
+func NewClickCampaign(
+	cfg *CampaignConfig,
+	scheduler *Scheduler,
+	stateRepo domain.StateRepo,
+	browserFactory BrowserFactory,
+	autostart *AutoStartManager,
+	log *logger.Logger,
+) *ClickCampaign {
+	return &ClickCampaign{
+		cfg:            cfg,
+		scheduler:      scheduler,
+		stateRepo:      stateRepo,
+		browserFactory: browserFactory,
+		human:          browser.NewHumanBehavior(cfg.ActionStepsMin, cfg.ActionStepsMax),
+		autostart:      autostart,
+		log:            log,
+		logHub:         NewLogHub(1000),
+		stopCh:         make(chan struct{}),
+		pauseCh:        make(chan struct{}),
+		resumeCh:       make(chan struct{}),
+	}
+}
+
 type ClickCampaign struct {
 	cfg            *CampaignConfig
 	scheduler      *Scheduler

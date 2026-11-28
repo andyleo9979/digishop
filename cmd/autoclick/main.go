@@ -218,26 +218,7 @@ if desk, ok := fyneApp.(desktop.App); ok {
     desk.SetSystemTrayIcon(loadVNPTIcon())
 }
 
-		// Create tray menu
-		trayMenu = fyne.NewMenu("Affiliate Click Bot",
-			fyne.NewMenuItem("Trạng thái: Đang tải...", nil),
-			fyne.NewMenuItem("Thống kê: 0 click, 0 lỗi", nil),
-			fyne.NewMenuItemSeparator(),
-			fyne.NewMenuItem("▶ Bắt đầu", func() { startCampaign(campaign, log) }),
-			fyne.NewMenuItem("⏸ Tạm dừng", func() { pauseCampaign(campaign, log) }),
-			fyne.NewMenuItem("⏹ Dừng", func() { stopCampaign(campaign, log) }),
-			fyne.NewMenuItemSeparator(),
-			fyne.NewMenuItem("⚙ Cài đặt", func() { showSettings(fyneApp, cfg, log) }),
-			fyne.NewMenuItem("📋 Xem Log", func() { openLogFile(cfg.Logging.File) }),
-			fyne.NewMenuItemSeparator(),
-			fyne.NewMenuItem("🌐 Mở Web UI", func() { openWebUI(cfg.WebUI.Port) }),
-			fyne.NewMenuItem("❌ Thoát", func() { go func() { shutdown(campaign, webServer, log); fyneApp.Quit() }() }),
-		)
 
-		// Set system tray menu and icon
-		desk.SetSystemTrayMenu(trayMenu)
-		desk.SetSystemTrayIcon(loadVNPTIcon())
-	}
 
 	// Start config watcher to auto‑reload when config.yaml or .env changes
 	go func() {
