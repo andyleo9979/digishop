@@ -171,6 +171,9 @@ func main() {
 		autostart,
 		log,
 	)
+	campaign.SetLogHub(logHub)
+
+	var trayReady bool
 
 	// Setup system tray
 if desk, ok := fyneApp.(desktop.App); ok {
@@ -213,12 +216,18 @@ if desk, ok := fyneApp.(desktop.App); ok {
         fyne.NewMenuItem("❌ Thoát", func() { go func() { shutdown(campaign, webServer, log); fyneApp.Quit() }() }),
     )
 
-		// Set system tray menu and icon (deferred until Fyne event loop initializes native tray)
-		go func() {
-			time.Sleep(500 * time.Millisecond)
+		// Set system tray menu and icon on the main UI thread once Fyne starts
+		fyneApp.Lifecycle().SetOnStarted(func() {
 			desk.SetSystemTrayMenu(trayMenu)
 			desk.SetSystemTrayIcon(loadVNPTIcon())
-		}()
+			trayReady = true
+			if cfg.Autostart {
+				go func() {
+					time.Sleep(1500 * time.Millisecond)
+					startCampaign(campaign, log)
+				}()
+			}
+		})
 }
 
 
@@ -309,13 +318,14 @@ if desk, ok := fyneApp.(desktop.App); ok {
 		fyneApp.Quit()
 	}()
 
-	// Periodic UI updates (wait briefly for tray initialization)
+	// Periodic UI updates (wait for tray initialization)
 	go func() {
-		time.Sleep(1 * time.Second)
 		ticker := time.NewTicker(2 * time.Second)
 		defer ticker.Stop()
 		for range ticker.C {
-			updateTrayStatus(trayMenu, campaign, scheduler)
+			if trayReady {
+				updateTrayStatus(trayMenu, campaign, scheduler)
+			}
 		}
 	}()
 	
