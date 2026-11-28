@@ -1082,28 +1082,25 @@ func parseInt(s string, def int) int {
 }
 
 func loadVNPTIcon() fyne.Resource {
-	// Load VNPT icon from file
+	// Load VNPT PNG icon from file (Fyne's toOSIcon requires PNG/JPEG/GIF, not .ico)
 	exePath, _ := os.Executable()
 	baseDir := filepath.Dir(exePath)
-	
+
 	iconPaths := []string{
-		filepath.Join(baseDir, "tray.ico"),
-		"tray.ico",
-		"resources/vnpt.ico",
-		"resources/vnpt_icon.png",
-		"vnpt.ico",
+		filepath.Join(baseDir, "vnpt_icon.png"),
+		filepath.Join(baseDir, "resources", "vnpt_icon.png"),
 		"vnpt_icon.png",
+		"resources/vnpt_icon.png",
+		filepath.Join(baseDir, "..", "vnpt_icon.png"),
+		filepath.Join(baseDir, "..", "resources", "vnpt_icon.png"),
 	}
-	
+
 	for _, p := range iconPaths {
 		if data, err := os.ReadFile(p); err == nil && len(data) > 0 {
-			if len(p) > 4 && p[len(p)-4:] == ".ico" {
-				return fyne.NewStaticResource("tray.ico", data)
-			}
 			return fyne.NewStaticResource("vnpt_icon.png", data)
 		}
 	}
-	
+
 	// Fallback to default theme icon
 	return theme.ComputerIcon()
 }
