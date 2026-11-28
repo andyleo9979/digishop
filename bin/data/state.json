@@ -1,0 +1,12 @@
+{
+  "current_affiliate_index": 7,
+  "cycle_count": 80,
+  "total_clicks": 192,
+  "total_errors": 13,
+  "last_cycle_start": "2026-11-28T13:28:41.5595625+07:00",
+  "last_update": "2026-11-28T13:34:28.6293125+07:00",
+  "is_running": true,
+  "status": "running",
+  "current_affiliate_url": "https://digishop.vnpt.vn/seller/31dd1631",
+  "current_product_url": "https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121",
+  "next_action_at": "2026-11-28T13:34:13.3188419+07:00"

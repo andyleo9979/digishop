@@ -1,0 +1,82 @@
+# Affiliate Click Bot Configuration
+# All settings can be overridden by .env file or environment variables
+
+# Danh sách link affiliate (phân cách bằng dấu phẩy trong .env)
+affiliate_urls:
+  - "https://digishop.vnpt.vn/seller/31dd1631"
+  - "https://digishop.vnpt.vn/seller/55043339"
+  - "https://digishop.vnpt.vn/seller/181f553b"
+
+# Danh sách link sản phẩm đích (phân cách bằng dấu phẩy trong .env)
+target_urls:
+  - "https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126"
+  - "https://digishop.vnpt.vn/internet-tv/home-dinh/4282"
+  - "https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098"
+  - "https://digishop.vnpt.vn/internet-tv/hometv-1/5089"
+  - "https://digishop.vnpt.vn/internet-tv/hometv-3/5440"
+  - "https://digishop.vnpt.vn/internet-tv/home-1-2-mesh/5428"
+  - "https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070"
+  - "https://digishop.vnpt.vn/internet-tv/home-1/5066"
+  - "https://digishop.vnpt.vn/internet-tv/home-cam-1/5118"
+  - "https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435"
+  - "https://digishop.vnpt.vn/internet-tv/home-cam-2/5170"
+  - "https://digishop.vnpt.vn/internet-tv/vip-max/4925"
+  - "https://digishop.vnpt.vn/internet-tv/vip-lite/4747"
+  - "https://digishop.vnpt.vn/internet-tv/vip/4321"
+  - "https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121"
+  - "https://digishop.vnpt.vn/internet-tv/mytv-flexi-2/4104"
+  - "https://digishop.vnpt.vn/internet-tv/mytv-film/4106"
+
+# Khử trùng lặp link sản phẩm
+deduplicate_targets: true
+
+# Lịch trình chạy
+schedule:
+  active_start_hour: 8
+  active_start_min: 0
+  active_end_hour: 23
+  active_end_min: 0
+  timezone: "Asia/Ho_Chi_Minh"
+
+# Các khoảng thời gian (giây)
+timing:
+  # Thời gian chờ tải trang affiliate
+  affiliate_wait_min_sec: 5
+  affiliate_wait_max_sec: 6
+  # Số bước cuộn/rê chuột ngẫu nhiên trên trang affiliate
+  action_steps_min: 3
+  action_steps_max: 6
+  # Thời gian chờ trang sản phẩm
+  target_wait_min_sec: 5
+  target_wait_max_sec: 5
+  # Nghỉ giữa 2 link affiliate (giây)
+  between_link_min_sec: 60
+  between_link_max_sec: 120
+  # Nghỉ sau khi chạy hết danh sách (chu kỳ)
+  cycle_cooldown_min_sec: 900
+  cycle_cooldown_max_sec: 1200
+
+# Cấu hình trình duyệt
+browser:
+  headless: false
+  browser_type: "chromium"
+  user_data_dir: "./browser_profile"
+  viewport_width: 1366
+  viewport_height: 768
+
+# Tự động chạy khi khởi động Windows
+autostart: true
+
+# Logging
+logging:
+  level: "info"
+  file: "./logs/autoclick.log"
+  max_size_mb: 10
+  max_backups: 30
+  compress: true
+
+# Web UI (embedded HTTP server)
+web_ui:
+  enabled: true
+  port: 8080
+  host: "127.0.0.1"

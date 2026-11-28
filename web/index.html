@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Affiliate Click Bot - Control Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🤖 Affiliate Click Bot</h1>
+            <div class="status-badge" id="statusBadge">Đang tải...</div>
+        </header>
+
+        <div class="controls">
+            <button class="btn btn-primary" id="btnSaveEnv" onclick="saveEnv()">💾 Lưu .env</button>
+            <button class="btn btn-success" id="btnStart" onclick="startCampaign()">▶ Bắt đầu</button>
+            <button class="btn btn-warning" id="btnPause" onclick="pauseCampaign()" disabled>⏸ Tạm dừng</button>
+            <button class="btn btn-danger" id="btnStop" onclick="stopCampaign()" disabled>⏹ Dừng</button>
+            <button class="btn btn-info" id="btnRunOnce" onclick="runOnce()">🔁 Chạy 1 lượt</button>
+            <button class="btn btn-secondary" id="btnTray" onclick="toggleTray()">📦 Thu nhỏ Tray</button>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-value" id="statClicks">0</div>
+                <div class="stat-label">Click hôm nay</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="statErrors">0</div>
+                <div class="stat-label">Lỗi</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="statCycle">0</div>
+                <div class="stat-label">Vòng lặp</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="statUptime">00:00:00</div>
+                <div class="stat-label">Uptime</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="statNextAction">--:--:--</div>
+                <div class="stat-label">Hành động tiếp theo</div>
+            </div>
+        </div>
+
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="affiliate">🔗 Link Affiliate</button>
+            <button class="tab-btn" data-tab="target">🎯 Link Sản phẩm</button>
+            <button class="tab-btn" data-tab="timing">⏱ Thời gian & Chu kỳ</button>
+            <button class="tab-btn" data-tab="browser">🌐 Trình duyệt</button>
+            <button class="tab-btn" data-tab="advanced">⚙ Nâng cao</button>
+        </div>
+
+        <div class="tab-content">
+            <!-- Tab Affiliate -->
+            <div class="tab-pane active" id="tab-affiliate">
+                <div class="field-group">
+                    <label>Danh sách link affiliate (phân cách bằng dấu phẩy)</label>
+                    <div class="link-box-wrapper">
+                        <textarea id="affiliateUrls" class="link-box" placeholder="https://digishop.vnpt.vn/seller/...,https://digishop.vnpt.vn/seller/..."></textarea>
+                    </div>
+                    <div class="field-meta">
+                        <span id="affiliateCount">0 link</span>
+                        <button class="btn btn-sm" onclick="normalizeUrls('affiliateUrls')">🔧 Chuẩn hóa dấu phẩy</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Target -->
+            <div class="tab-pane" id="tab-target">
+                <div class="field-group">
+                    <label>Danh sách link sản phẩm đích (phân cách bằng dấu phẩy)</label>
+                    <div class="link-box-wrapper">
+                        <textarea id="targetUrls" class="link-box" placeholder="https://digishop.vnpt.vn/internet-tv/...,https://digishop.vnpt.vn/internet-tv/..."></textarea>
+                    </div>
+                    <div class="field-meta">
+                        <span id="targetCount">0 link</span>
+                        <span id="duplicateCount" class="badge warning" style="display:none">0 trùng lặp</span>
+                        <button class="btn btn-sm" onclick="normalizeUrls('targetUrls')">🔧 Chuẩn hóa dấu phẩy</button>
+                        <label class="checkbox-inline">
+                            <input type="checkbox" id="deduplicateTargets" checked> Khử trùng lặp tự động
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Timing -->
+            <div class="tab-pane" id="tab-timing">
+                <div class="row">
+                    <div class="field-group">
+                        <label>Khung giờ chạy</label>
+                        <div class="time-inputs">
+                            <input type="number" id="activeStartHour" min="0" max="23" value="8" placeholder="Giờ"> :
+                            <input type="number" id="activeStartMin" min="0" max="59" value="0" placeholder="Phút">
+                            <span>đến</span>
+                            <input type="number" id="activeEndHour" min="0" max="23" value="23" placeholder="Giờ"> :
+                            <input type="number" id="activeEndMin" min="0" max="59" value="0" placeholder="Phút">
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="field-group half">
+                        <label>Chờ tải trang Affiliate (giây)</label>
+                        <div class="range-inputs">
+                            <input type="number" id="affiliateWaitMin" min="1" max="60" value="5" placeholder="Min">
+                            <span>–</span>
+                            <input type="number" id="affiliateWaitMax" min="1" max="60" value="6" placeholder="Max">
+                        </div>
+                    </div>
+                    <div class="field-group half">
+                        <label>Số bước cuộn/rê chuột</label>
+                        <div class="range-inputs">
+                            <input type="number" id="actionStepsMin" min="1" max="20" value="3" placeholder="Min">
+                            <span>–</span>
+                            <input type="number" id="actionStepsMax" min="1" max="20" value="6" placeholder="Max">
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="field-group half">
+                        <label>Chờ trang Sản phẩm (giây)</label>
+                        <div class="range-inputs">
+                            <input type="number" id="targetWaitMin" min="1" max="60" value="5" placeholder="Min">
+                            <span>–</span>
+                            <input type="number" id="targetWaitMax" min="1" max="60" value="5" placeholder="Max">
+                        </div>
+                    </div>
+                    <div class="field-group half">
+                        <label>Nghỉ giữa 2 Affiliate (giây)</label>
+                        <div class="range-inputs">
+                            <input type="number" id="betweenLinkMin" min="10" max="3600" value="60" placeholder="Min">
+                            <span>–</span>
+                            <input type="number" id="betweenLinkMax" min="10" max="3600" value="120" placeholder="Max">
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="field-group half">
+                        <label>Nghỉ chu kỳ (giây)</label>
+                        <div class="range-inputs">
+                            <input type="number" id="cycleCooldownMin" min="60" max="7200" value="900" placeholder="Min">
+                            <span>–</span>
+                            <input type="number" id="cycleCooldownMax" min="60" max="7200" value="1200" placeholder="Max">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Browser -->
+            <div class="tab-pane" id="tab-browser">
+                <div class="row">
+                    <div class="field-group half">
+                        <label class="checkbox-inline">
+                            <input type="checkbox" id="headless"> Headless (chạy ẩn)
+                        </label>
+                    </div>
+                    <div class="field-group half">
+                        <label>User Data Dir</label>
+                        <input type="text" id="userDataDir" value="./browser_profile">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="field-group half">
+                        <label>Viewport Width</label>
+                        <input type="number" id="viewportWidth" min="800" max="3840" value="1366">
+                    </div>
+                    <div class="field-group half">
+                        <label>Viewport Height</label>
+                        <input type="number" id="viewportHeight" min="600" max="2160" value="768">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Advanced -->
+            <div class="tab-pane" id="tab-advanced">
+                <div class="field-group">
+                    <label class="checkbox-inline">
+                        <input type="checkbox" id="autostart"> Tự chạy khi khởi động Windows
+                    </label>
+                </div>
+                <div class="field-group">
+                    <label>Log Level</label>
+                    <select id="logLevel">
+                        <option value="debug">Debug</option>
+                        <option value="info" selected>Info</option>
+                        <option value="warn">Warn</option>
+                        <option value="error">Error</option>
+                    </select>
+                </div>
+                <div class="field-group">
+                    <label>Web UI Port</label>
+                    <input type="number" id="webUiPort" min="1024" max="65535" value="8080">
+                </div>
+            </div>
+        </div>
+
+        <div class="log-section">
+            <div class="log-header">
+                <h3>📋 Log thời gian thực</h3>
+                <button class="btn btn-sm btn-secondary" onclick="clearLog()">🗑 Xóa log</button>
+            </div>
+            <div class="log-box" id="logBox"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+2026-11-25T17:49:37+07:00 INF Starting Affiliate Click Bot service=autoclick
+2026-11-25T17:49:39+07:00 WRN Port conflict, using alternative port actual=8081 original=8080 service=autoclick
+2026-11-25T17:49:39+07:00 INF Web UI server started port=8081 service=autoclick
+2026-11-25T17:51:57+07:00 INF Resuming campaign cycle=0 service=autoclick start_index=0
+2026-11-25T17:52:05+07:00 INF Opening affiliate link service=autoclick url=https://digishop.vnpt.vn/seller/31dd1631
+2026-11-25T17:52:05+07:00 INF Mở link affiliate: https://digishop.vnpt.vn/seller/31dd1631 service=autoclick
+2026-11-25T17:52:05+07:00 INF Chờ 5s để tải trang... service=autoclick
+2026-11-25T17:52:10+07:00 INF Thực hiện cuộn & rê chuột ngẫu nhiên... service=autoclick
+2026-11-25T17:52:36+07:00 INF Opening target product service=autoclick url=https://digishop.vnpt.vn/internet-tv/mytv-flexi-2/4104
+2026-11-25T17:52:36+07:00 INF Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-flexi-2/4104 service=autoclick
+2026-11-25T17:52:46+07:00 ERR Failed to process affiliate error="navigate target: navigate failed after 3 retries: context deadline exceeded" affiliate=https://digishop.vnpt.vn/seller/31dd1631 service=autoclick
+2026-11-25T17:52:46+07:00 INF Nghỉ 106s... service=autoclick
+2026-11-25T17:54:36+07:00 ERR Failed to process affiliate error="create browser: fork/exec C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\leakless-amd64-adb80298fa6a3af7ced8b1c9b5f18007\\leakless.exe: Operation did not complete successfully because the file contains a virus or potentially unwanted software." affiliate=https://digishop.vnpt.vn/seller/55043339 service=autoclick
+2026-11-25T17:54:36+07:00 INF Nghỉ 94s... service=autoclick
+2026-11-25T17:56:11+07:00 ERR Failed to process affiliate error="create browser: fork/exec C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\leakless-amd64-adb80298fa6a3af7ced8b1c9b5f18007\\leakless.exe: Operation did not complete successfully because the file contains a virus or potentially unwanted software." affiliate=https://digishop.vnpt.vn/seller/181f553b service=autoclick
+2026-11-25T17:56:11+07:00 INF Cycle completed cycle=1 service=autoclick
+2026-11-25T17:56:11+07:00 INF Nghỉ 1021s... service=autoclick
+2026-11-25T17:56:44+07:00 INF Starting Affiliate Click Bot service=autoclick
+2026-11-25T17:56:46+07:00 WRN Port conflict, using alternative port actual=8082 original=8081 service=autoclick
+2026-11-25T17:56:46+07:00 INF Web UI server started port=8082 service=autoclick
+2026-11-25T17:57:48+07:00 INF Starting Affiliate Click Bot service=autoclick
+2026-11-25T17:57:48+07:00 INF Web UI server started port=8082 service=autoclick
+2026-11-25T17:58:11+07:00 INF Log level changed service=autoclick
+2026-11-25T17:58:14+07:00 INF Resuming campaign cycle=1 service=autoclick start_index=0
+2026-11-25T17:58:18+07:00 ERR Failed to process affiliate error="create browser: fork/exec C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\leakless-amd64-adb80298fa6a3af7ced8b1c9b5f18007\\leakless.exe: Operation did not complete successfully because the file contains a virus or potentially unwanted software." affiliate=https://digishop.vnpt.vn/seller/31dd1631 service=autoclick
+2026-11-25T17:58:18+07:00 INF Nghỉ 82s... service=autoclick
+2026-11-25T17:59:41+07:00 ERR Failed to process affiliate error="create browser: fork/exec C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\leakless-amd64-adb80298fa6a3af7ced8b1c9b5f18007\\leakless.exe: Operation did not complete successfully because the file contains a virus or potentially unwanted software." affiliate=https://digishop.vnpt.vn/seller/55043339 service=autoclick
+2026-11-25T17:59:41+07:00 INF Nghỉ 105s... service=autoclick
+2026-11-25T18:02:58+07:00 INF Starting Affiliate Click Bot service=autoclick
+2026-11-25T18:03:00+07:00 INF Web UI server started port=8082 service=autoclick
+2026-11-25T18:04:38+07:00 INF Starting Affiliate Click Bot service=autoclick
+2026-11-25T18:04:38+07:00 INF Web UI server started port=8082 service=autoclick
+2026-11-25T18:07:00+07:00 INF Resuming campaign cycle=1 service=autoclick start_index=1
+2026-11-25T18:07:04+07:00 ERR Failed to process affiliate error="create browser: fork/exec C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\leakless-amd64-adb80298fa6a3af7ced8b1c9b5f18007\\leakless.exe: Operation did not complete successfully because the file contains a virus or potentially unwanted software." affiliate=https://digishop.vnpt.vn/seller/55043339 service=autoclick
+2026-11-25T18:07:04+07:00 INF Nghỉ 120s... service=autoclick
+2026-11-25T18:07:25+07:00 INF Starting Affiliate Click Bot service=autoclick
+2026-11-25T18:07:27+07:00 WRN Port conflict, using alternative port actual=8083 original=8082 service=autoclick
+2026-11-25T18:07:27+07:00 INF Web UI server started port=8083 service=autoclick
+2026-11-25T18:09:56+07:00 INF Starting Affiliate Click Bot service=autoclick
+2026-11-25T18:09:56+07:00 INF Web UI server started port=8083 service=autoclick
+2026-11-25T18:11:34+07:00 INF Resuming campaign cycle=1 service=autoclick start_index=1
+2026-11-25T18:11:38+07:00 ERR Failed to process affiliate error="create browser: fork/exec C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\leakless-amd64-adb80298fa6a3af7ced8b1c9b5f18007\\leakless.exe: Operation did not complete successfully because the file contains a virus or potentially unwanted software." affiliate=https://digishop.vnpt.vn/seller/55043339 service=autoclick
+2026-11-25T18:11:38+07:00 INF Nghỉ 71s... service=autoclick
+2026-11-25T18:12:50+07:00 ERR Failed to process affiliate error="create browser: fork/exec C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\leakless-amd64-adb80298fa6a3af7ced8b1c9b5f18007\\leakless.exe: Operation did not complete successfully because the file contains a virus or potentially unwanted software." affiliate=https://digishop.vnpt.vn/seller/181f553b service=autoclick
+2026-11-25T18:12:50+07:00 INF Cycle completed cycle=2 service=autoclick
+2026-11-25T18:12:50+07:00 INF Nghỉ 914s... service=autoclick
+2026-11-25T18:25:19+07:00 INF Starting Affiliate Click Bot service=autoclick
+2026-11-25T18:25:21+07:00 WRN Port conflict, using alternative port actual=8081 original=8080 service=autoclick
+2026-11-25T18:25:21+07:00 INF Web UI server started port=8081 service=autoclick
+2026-11-25T18:29:37+07:00 INF Resuming campaign cycle=2 service=autoclick start_index=0
+2026-11-25T18:29:48+07:00 ERR Failed to process affiliate error="create browser: fork/exec C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\leakless-amd64-adb80298fa6a3af7ced8b1c9b5f18007\\leakless.exe: Operation did not complete successfully because the file contains a virus or potentially unwanted software." affiliate=https://digishop.vnpt.vn/seller/9d7f37c3 service=autoclick
+2026-11-25T18:29:48+07:00 INF Nghỉ 81s... service=autoclick
+2026-11-25T18:31:11+07:00 ERR Failed to process affiliate error="create browser: fork/exec C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\leakless-amd64-adb80298fa6a3af7ced8b1c9b5f18007\\leakless.exe: Operation did not complete successfully because the file contains a virus or potentially unwanted software." affiliate=https://digishop.vnpt.vn/seller/91c81458 service=autoclick
+2026-11-25T18:31:11+07:00 INF Nghỉ 80s... service=autoclick
+2026-11-25T18:49:02+07:00 INF Starting Affiliate Click Bot service=autoclick
+2026-11-25T18:49:03+07:00 WRN Port conflict, using alternative port actual=8081 original=8080 service=autoclick
+2026-11-25T18:49:03+07:00 INF Web UI server started port=8081 service=autoclick
+2026-11-25T18:49:37+07:00 INF Resuming campaign cycle=2 service=autoclick start_index=1
+2026-11-25T18:49:37+07:00 INF Starting Affiliate Click Bot service=autoclick
+2026-11-25T18:49:38+07:00 WRN Port conflict, using alternative port actual=8082 original=8080 service=autoclick
+2026-11-25T18:49:38+07:00 INF Web UI server started port=8082 service=autoclick
+2026-11-25T18:49:41+07:00 ERR Failed to process affiliate error="create browser: fork/exec C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\leakless-amd64-adb80298fa6a3af7ced8b1c9b5f18007\\leakless.exe: Operation did not complete successfully because the file contains a virus or potentially unwanted software." affiliate=https://digishop.vnpt.vn/seller/91c81458 service=autoclick
+2026-11-25T18:49:41+07:00 INF Nghỉ 63s... service=autoclick
+2026-11-25T18:50:45+07:00 ERR Failed to process affiliate error="create browser: fork/exec C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\leakless-amd64-adb80298fa6a3af7ced8b1c9b5f18007\\leakless.exe: Operation did not complete successfully because the file contains a virus or potentially unwanted software." affiliate=https://digishop.vnpt.vn/seller/9cfb3cd2 service=autoclick
+2026-11-25T18:50:45+07:00 INF Nghỉ 113s... service=autoclick
+2026-11-25T18:50:53+07:00 INF Starting Affiliate Click Bot service=autoclick
+2026-11-25T18:50:54+07:00 INF Web UI server started port=8082 service=autoclick
+2026-11-25T18:52:40+07:00 ERR Failed to process affiliate error="create browser: fork/exec C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\leakless-amd64-adb80298fa6a3af7ced8b1c9b5f18007\\leakless.exe: Operation did not complete successfully because the file contains a virus or potentially unwanted software." affiliate=https://digishop.vnpt.vn/seller/c5da3fcc service=autoclick
+2026-11-25T18:52:40+07:00 INF Nghỉ 81s... service=autoclick
+2026-11-25T18:54:02+07:00 ERR Failed to process affiliate error="create browser: fork/exec C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\leakless-amd64-adb80298fa6a3af7ced8b1c9b5f18007\\leakless.exe: Operation did not complete successfully because the file contains a virus or potentially unwanted software." affiliate=https://digishop.vnpt.vn/seller/31dd1631 service=autoclick
+2026-11-25T18:54:02+07:00 INF Nghỉ 66s... service=autoclick
+2026-11-25T18:55:12+07:00 ERR Failed to process affiliate error="create browser: fork/exec C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\leakless-amd64-adb80298fa6a3af7ced8b1c9b5f18007\\leakless.exe: Operation did not complete successfully because the file contains a virus or potentially unwanted software." affiliate=https://digishop.vnpt.vn/seller/55043339 service=autoclick
+2026-11-25T18:55:12+07:00 INF Nghỉ 97s... service=autoclick
+2026-11-25T18:55:16+07:00 INF Starting Affiliate Click Bot service=autoclick
+2026-11-25T18:55:17+07:00 WRN Port conflict, using alternative port actual=8083 original=8082 service=autoclick
+2026-11-25T18:55:17+07:00 INF Web UI server started port=8083 service=autoclick
+2026-11-25T18:56:51+07:00 ERR Failed to process affiliate error="create browser: fork/exec C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\leakless-amd64-adb80298fa6a3af7ced8b1c9b5f18007\\leakless.exe: Operation did not complete successfully because the file contains a virus or potentially unwanted software." affiliate=https://digishop.vnpt.vn/seller/181f553b service=autoclick
+2026-11-25T18:56:51+07:00 INF Cycle completed cycle=3 service=autoclick
+2026-11-25T18:56:51+07:00 INF Nghỉ 1179s... service=autoclick
+2026-11-25T19:03:26+07:00 INF Starting Affiliate Click Bot service=autoclick
+2026-11-25T19:03:28+07:00 WRN Port conflict, using alternative port actual=8084 original=8083 service=autoclick
+2026-11-25T19:03:28+07:00 INF Web UI server started port=8084 service=autoclick
+2026-11-25T19:03:48+07:00 INF Resuming campaign cycle=3 service=autoclick start_index=0
+2026-11-25T19:03:52+07:00 ERR Failed to process affiliate error="create browser: fork/exec C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\leakless-amd64-adb80298fa6a3af7ced8b1c9b5f18007\\leakless.exe: Operation did not complete successfully because the file contains a virus or potentially unwanted software." affiliate=https://digishop.vnpt.vn/seller/9d7f37c3 service=autoclick
+2026-11-25T19:03:52+07:00 INF Nghỉ 62s... service=autoclick
+2026-11-25T19:06:14+07:00 INF Starting Affiliate Click Bot service=autoclick
+2026-11-25T19:06:15+07:00 WRN Port conflict, using alternative port actual=8086 original=8084 service=autoclick
+2026-11-25T19:06:15+07:00 INF Web UI server started port=8086 service=autoclick
+2026-11-25T19:07:42+07:00 INF Starting Affiliate Click Bot service=autoclick
+2026-11-25T19:07:42+07:00 INF Web UI server started port=8086 service=autoclick
+2026-11-25T19:13:06+07:00 INF Starting Affiliate Click Bot service=autoclick
+2026-11-25T19:15:34+07:00 INF Starting Affiliate Click Bot service=autoclick
+2026-11-25T19:15:35+07:00 INF Web UI server started port=8086 service=autoclick
+2026-11-26T08:27:48+07:00 INF Starting Affiliate Click Bot service=autoclick
+2026-11-26T08:27:49+07:00 INF Web UI server started port=8086 service=autoclick
+2026-11-26T08:29:32+07:00 INF Resuming campaign cycle=3 service=autoclick start_index=1
+2026-11-26T08:29:32+07:00 INF runLoop started cycleCount=3 service=autoclick startIdx=1
+2026-11-26T08:29:34+07:00 ERR Failed to process affiliate error="create browser: connect to browser via CDP: dial tcp 127.0.0.1:9222: connectex: No connection could be made because the target machine actively refused it." affiliate=https://digishop.vnpt.vn/seller/91c81458 service=autoclick
+2026-11-26T08:29:34+07:00 INF Nghỉ 89s... service=autoclick
+2026-11-26T08:31:05+07:00 ERR Failed to process affiliate error="create browser: connect to browser via CDP: websocket bad handshake: 404 Not Found. " affiliate=https://digishop.vnpt.vn/seller/9cfb3cd2 service=autoclick
+2026-11-26T08:31:05+07:00 INF Nghỉ 77s... service=autoclick
+2026-11-26T08:32:24+07:00 ERR Failed to process affiliate error="create browser: connect to browser via CDP: websocket bad handshake: 404 Not Found. " affiliate=https://digishop.vnpt.vn/seller/c5da3fcc service=autoclick
+2026-11-26T08:32:24+07:00 INF Nghỉ 117s... service=autoclick

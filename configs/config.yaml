@@ -1,0 +1,61 @@
+affiliate_urls:
+    - https://digishop.vnpt.vn/seller/9d7f37c3
+    - https://digishop.vnpt.vn/seller/91c81458
+    - https://digishop.vnpt.vn/seller/9cfb3cd2
+    - https://digishop.vnpt.vn/seller/c5da3fcc
+    - https://digishop.vnpt.vn/seller/31dd1631
+    - https://digishop.vnpt.vn/seller/55043339
+    - https://digishop.vnpt.vn/seller/181f553b
+target_urls:
+    - https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126
+    - https://digishop.vnpt.vn/internet-tv/home-dinh/4282
+    - https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098
+    - https://digishop.vnpt.vn/internet-tv/hometv-1/5089
+    - https://digishop.vnpt.vn/internet-tv/hometv-3/5440
+    - https://digishop.vnpt.vn/internet-tv/home-1-2-mesh/5428
+    - https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070
+    - https://digishop.vnpt.vn/internet-tv/home-1/5066
+    - https://digishop.vnpt.vn/internet-tv/home-cam-1/5118
+    - https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435
+    - https://digishop.vnpt.vn/internet-tv/home-cam-2/5170
+    - https://digishop.vnpt.vn/internet-tv/vip-max/4925
+    - https://digishop.vnpt.vn/internet-tv/vip-lite/4747
+    - https://digishop.vnpt.vn/internet-tv/vip/4321
+    - https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121
+    - https://digishop.vnpt.vn/internet-tv/mytv-flexi-2/4104
+    - https://digishop.vnpt.vn/internet-tv/mytv-film/4106
+deduplicate_targets: true
+schedule:
+    active_start_hour: 8
+    active_start_min: 0
+    active_end_hour: 23
+    active_end_min: 0
+    timezone: Asia/Ho_Chi_Minh
+timing:
+    affiliate_wait_min_sec: 5
+    affiliate_wait_max_sec: 6
+    action_steps_min: 3
+    action_steps_max: 6
+    target_wait_min_sec: 3
+    target_wait_max_sec: 5
+    between_link_min_sec: 5
+    between_link_max_sec: 20
+    cycle_cooldown_min_sec: 120
+    cycle_cooldown_max_sec: 180
+browser:
+    headless: true
+    browser_type: chromium
+    user_data_dir: ./browser_profile
+    viewport_width: 1366
+    viewport_height: 768
+autostart: true
+logging:
+    level: info
+    file: ./logs/autoclick.log
+    max_size_mb: 10
+    max_backups: 30
+    compress: true
+web_ui:
+    enabled: true
+    port: 8080
+    host: 127.0.0.1
