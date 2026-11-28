@@ -1,6 +1,7 @@
 package domain
 
 import (
+	"fmt"
 	"time"
 )
 
@@ -70,9 +71,5 @@ func (s *Schedule) FormatActiveWindow() string {
 }
 
 func FormatTime(hour, min int) string {
-	return sprintf("%02d:%02d", hour, min)
-}
-
-func sprintf(format string, args ...interface{}) string {
-	return format // placeholder, use fmt.Sprintf in actual code
+	return fmt.Sprintf("%02d:%02d", hour, min)
 }

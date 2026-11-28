@@ -24,9 +24,11 @@ type RodBrowser struct {
 }
 
 func NewRodBrowser(headless bool) (*RodBrowser, error) {
-	// Use persistent profile in user's temp dir
-	userDataDir := filepath.Join(os.Getenv("TEMP"), "autoclick-profile")
-	os.MkdirAll(userDataDir, 0755)
+	// Use isolated per-session profile dir in TEMP to avoid lock-file conflicts
+	userDataDir, err := os.MkdirTemp("", "autoclick-profile-*")
+	if err != nil {
+		return nil, fmt.Errorf("create temp profile dir: %w", err)
+	}
 
 	// Find browser binary (prefer Chrome on Windows for better CDP support)
 	var browserBin string
@@ -98,7 +100,6 @@ func NewRodBrowser(headless bool) (*RodBrowser, error) {
 	ctrlURL := fmt.Sprintf("http://127.0.0.1:%d", debugPort)
 	
 	var wsURL string
-	var err error
 	maxRetries := 30
 	client := &http.Client{Timeout: 1 * time.Second}
 	for i := 0; i < maxRetries; i++ {
@@ -155,7 +156,7 @@ func NewRodBrowser(headless bool) (*RodBrowser, error) {
 
 func findFreePort(start, end int) int {
 	for port := start; port < end; port++ {
-		listener, err := (&net.ListenConfig{}).Listen(context.Background(), "tcp", fmt.Sprintf(":%d", port))
+		listener, err := (&net.ListenConfig{}).Listen(context.Background(), "tcp", fmt.Sprintf("127.0.0.1:%d", port))
 		if err == nil {
 			listener.Close()
 			return port
@@ -211,7 +212,14 @@ func (b *RodBrowser) Close() {
 		b.browser.Close()
 	}
 	if b.cmd != nil && b.cmd.Process != nil {
-		b.cmd.Process.Kill()
+		if runtime.GOOS == "windows" {
+			_ = exec.Command("taskkill", "/F", "/T", "/PID", fmt.Sprintf("%d", b.cmd.Process.Pid)).Run()
+		} else {
+			_ = b.cmd.Process.Kill()
+		}
+	}
+	if b.tempDir != "" {
+		_ = os.RemoveAll(b.tempDir)
 	}
 }
 

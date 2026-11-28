@@ -2,6 +2,7 @@ package browser
 
 import (
 	"encoding/json"
+	"fmt"
 	"math/rand"
 	"time"
 
@@ -88,11 +89,14 @@ func (h *HumanBehavior) randomScroll(page *rod.Page) {
 		steps = 1
 	}
 	
+	prevEase := 0.0
 	for i := 0; i < steps; i++ {
-		progress := float64(i) / float64(steps)
-		// Ease out
-		_ = 1 - (1-progress)*(1-progress)
-		page.Mouse.Scroll(0, deltaY/float64(steps), 1)
+		progress := float64(i+1) / float64(steps)
+		// Ease-out quadratic deceleration
+		ease := 1 - (1-progress)*(1-progress)
+		stepDelta := deltaY * (ease - prevEase)
+		prevEase = ease
+		page.Mouse.Scroll(0, stepDelta, 1)
 		time.Sleep(16 * time.Millisecond)
 	}
 }
@@ -143,9 +147,17 @@ func (h *HumanBehavior) ClickElement(page *rod.Page, selector string) error {
 	if v == nil {
 		return nil
 	}
-	
-	x := v["left"].(float64) + rand.Float64()*v["width"].(float64)
-	y := v["top"].(float64) + rand.Float64()*v["height"].(float64)
+
+	left, okLeft := v["left"].(float64)
+	top, okTop := v["top"].(float64)
+	width, okWidth := v["width"].(float64)
+	height, okHeight := v["height"].(float64)
+	if !okLeft || !okTop || !okWidth || !okHeight {
+		return fmt.Errorf("invalid element bounding rect: %v", v)
+	}
+
+	x := left + rand.Float64()*width
+	y := top + rand.Float64()*height
 	
 	page.Mouse.MoveTo(proto.Point{X: x, Y: y})
 	h.gaussianPause(50, 150)

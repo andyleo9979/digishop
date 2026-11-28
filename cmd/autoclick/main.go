@@ -16,6 +16,7 @@ import (
 	"os/exec"
 	"os/signal"
 	"path/filepath"
+	"reflect"
 	"runtime"
 	"strconv"
 	"syscall"
@@ -244,52 +245,70 @@ if desk, ok := fyneApp.(desktop.App); ok {
 		if envPath != "" {
 			_ = watcher.Add(envPath)
 		}
+		var debounceTimer *time.Timer
+		var timerCh <-chan time.Time
+		lastCampaignCfg := campaignCfg
+		lastSchedule := cfg.Schedule
 		for {
 			select {
 			case ev := <-watcher.Events:
 				if ev.Op&(fsnotify.Write|fsnotify.Create) != 0 {
-					log.Printf("Config file changed: %s, reloading", ev.Name)
-					newCfg, err := config.Load(configPath, envPath)
-					if err != nil {
-						log.Printf("Failed reload config: %v", err)
-						continue
+					if debounceTimer == nil {
+						debounceTimer = time.NewTimer(400 * time.Millisecond)
+						timerCh = debounceTimer.C
+					} else {
+						debounceTimer.Reset(400 * time.Millisecond)
 					}
-					// Update campaign configuration
-					campaignCfg := &usecase.CampaignConfig{
-						AffiliateURLs:       newCfg.AffiliateURLs,
-						TargetURLs:          newCfg.TargetURLs,
-						AffiliateWaitMinSec: newCfg.Timing.AffiliateWaitMinSec,
-						AffiliateWaitMaxSec: newCfg.Timing.AffiliateWaitMaxSec,
-						ActionStepsMin:      newCfg.Timing.ActionStepsMin,
-						ActionStepsMax:      newCfg.Timing.ActionStepsMax,
-						TargetWaitMinSec:    newCfg.Timing.TargetWaitMinSec,
-						TargetWaitMaxSec:    newCfg.Timing.TargetWaitMaxSec,
-						BetweenLinkMinSec:   newCfg.Timing.BetweenLinkMinSec,
-						BetweenLinkMaxSec:   newCfg.Timing.BetweenLinkMaxSec,
-						CycleCooldownMinSec: newCfg.Timing.CycleCooldownMinSec,
-						CycleCooldownMaxSec: newCfg.Timing.CycleCooldownMaxSec,
-						Headless:            newCfg.Browser.Headless,
-					}
-				campaign.SetConfig(campaignCfg)
+					_ = ev
+				}
+			case <-timerCh:
+				timerCh = nil
+				debounceTimer = nil
+				log.Printf("Config file changed, reloading")
+				newCfg, err := config.Load(configPath, envPath)
+				if err != nil {
+					log.Printf("Failed reload config: %v", err)
+					continue
+				}
+				newCampaignCfg := &usecase.CampaignConfig{
+					AffiliateURLs:       newCfg.AffiliateURLs,
+					TargetURLs:          newCfg.TargetURLs,
+					AffiliateWaitMinSec: newCfg.Timing.AffiliateWaitMinSec,
+					AffiliateWaitMaxSec: newCfg.Timing.AffiliateWaitMaxSec,
+					ActionStepsMin:      newCfg.Timing.ActionStepsMin,
+					ActionStepsMax:      newCfg.Timing.ActionStepsMax,
+					TargetWaitMinSec:    newCfg.Timing.TargetWaitMinSec,
+					TargetWaitMaxSec:    newCfg.Timing.TargetWaitMaxSec,
+					BetweenLinkMinSec:   newCfg.Timing.BetweenLinkMinSec,
+					BetweenLinkMaxSec:   newCfg.Timing.BetweenLinkMaxSec,
+					CycleCooldownMinSec: newCfg.Timing.CycleCooldownMinSec,
+					CycleCooldownMaxSec: newCfg.Timing.CycleCooldownMaxSec,
+					Headless:            newCfg.Browser.Headless,
+				}
+				cfgChanged := !reflect.DeepEqual(lastCampaignCfg, newCampaignCfg) || !reflect.DeepEqual(lastSchedule, newCfg.Schedule)
+				if !cfgChanged {
+					continue
+				}
+				lastCampaignCfg = newCampaignCfg
+				lastSchedule = newCfg.Schedule
 
-					// Update scheduler schedule
-					scheduler.UpdateSchedule(
-						newCfg.Schedule.ActiveStartHour,
-						newCfg.Schedule.ActiveStartMin,
-						newCfg.Schedule.ActiveEndHour,
-						newCfg.Schedule.ActiveEndMin,
-						newCfg.Schedule.Timezone,
-					)
+				campaign.SetConfig(newCampaignCfg)
+				scheduler.UpdateSchedule(
+					newCfg.Schedule.ActiveStartHour,
+					newCfg.Schedule.ActiveStartMin,
+					newCfg.Schedule.ActiveEndHour,
+					newCfg.Schedule.ActiveEndMin,
+					newCfg.Schedule.Timezone,
+				)
 
-					// Restart campaign if it was running
-					if campaign.IsRunning() {
-						ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
-						_ = campaign.Stop(ctx)
-						cancel()
-						ctx2, cancel2 := context.WithTimeout(context.Background(), 5*time.Second)
-						_ = campaign.Start(ctx2)
-						cancel2()
-					}
+				// Restart campaign only when running and config actually changed
+				if campaign.IsRunning() {
+					ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
+					_ = campaign.Stop(ctx)
+					cancel()
+					ctx2, cancel2 := context.WithTimeout(context.Background(), 5*time.Second)
+					_ = campaign.Start(ctx2)
+					cancel2()
 				}
 			case err := <-watcher.Errors:
 				log.Printf("Watcher error: %v", err)
@@ -1153,9 +1172,11 @@ func (f *rodBrowserFactory) NewBrowser() (*usecase.BrowserInstance, error) {
 }
 
 func (f *rodBrowserFactory) tryNewBrowser() (*usecase.BrowserInstance, error) {
-	// Use persistent profile in user's temp dir
-	userDataDir := filepath.Join(os.Getenv("TEMP"), "autoclick-profile")
-	os.MkdirAll(userDataDir, 0755)
+	// Use isolated per-session profile dir in TEMP to avoid lock-file conflicts
+	userDataDir, err := os.MkdirTemp("", "autoclick-profile-*")
+	if err != nil {
+		return nil, fmt.Errorf("create temp profile dir: %w", err)
+	}
 
 	// Find browser binary (prefer Chrome on Windows for better CDP support)
 	var browserBin string
@@ -1218,7 +1239,6 @@ func (f *rodBrowserFactory) tryNewBrowser() (*usecase.BrowserInstance, error) {
 	ctrlURL := fmt.Sprintf("http://127.0.0.1:%d", debugPort)
 
 	var wsURL string
-	var err error
 	maxRetries := 30
 	client := &http.Client{Timeout: 1 * time.Second}
 	for i := 0; i < maxRetries; i++ {
@@ -1260,28 +1280,34 @@ func (f *rodBrowserFactory) tryNewBrowser() (*usecase.BrowserInstance, error) {
 	}
 	
 	if err != nil {
-		cmd.Process.Kill()
+		if runtime.GOOS == "windows" {
+			_ = exec.Command("taskkill", "/F", "/T", "/PID", fmt.Sprintf("%d", cmd.Process.Pid)).Run()
+		} else {
+			cmd.Process.Kill()
+		}
+		_ = os.RemoveAll(userDataDir)
 		return nil, fmt.Errorf("connect to browser via CDP after retries: %w", err)
 	}
 
 	return &usecase.BrowserInstance{
 		Browser: browser,
 		Cleanup: func() {
-			// Kill the Chrome process and all child processes
+			// Kill the Chrome process tree and clean up session profile dir
 			if cmd != nil && cmd.Process != nil {
 				if runtime.GOOS == "windows" {
-					exec.Command("taskkill", "/F", "/T", "/PID", fmt.Sprintf("%d", cmd.Process.Pid)).Run()
+					_ = exec.Command("taskkill", "/F", "/T", "/PID", fmt.Sprintf("%d", cmd.Process.Pid)).Run()
 				} else {
 					cmd.Process.Kill()
 				}
 			}
+			_ = os.RemoveAll(userDataDir)
 		},
 	}, nil
 }
 
 func findFreePort(start, end int) int {
 	for port := start; port < end; port++ {
-		listener, err := (&net.ListenConfig{}).Listen(context.Background(), "tcp", fmt.Sprintf(":%d", port))
+		listener, err := (&net.ListenConfig{}).Listen(context.Background(), "tcp", fmt.Sprintf("127.0.0.1:%d", port))
 		if err == nil {
 			listener.Close()
 			return port

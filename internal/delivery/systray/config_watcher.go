@@ -17,19 +17,30 @@ func (t *TrayApp) watchConfig(cfgPath, envPath string) {
     }
     go func() {
         defer watcher.Close()
+        var debounceTimer *time.Timer
+        var timerCh <-chan time.Time
         for {
             select {
             case ev := <-watcher.Events:
                 if ev.Op&(fsnotify.Write|fsnotify.Create) != 0 {
-                    t.log.Info().Msgf("Config file changed: %s", ev.Name)
-                    // Reload both config.yaml and .env (envPath may be empty)
-                    newCfg, err := config.Load(cfgPath, envPath)
-                    if err != nil {
-                        t.log.Error().Err(err).Msg("Failed to reload config")
-                        continue
+                    if debounceTimer == nil {
+                        debounceTimer = time.NewTimer(400 * time.Millisecond)
+                        timerCh = debounceTimer.C
+                    } else {
+                        debounceTimer.Reset(400 * time.Millisecond)
                     }
-                    t.applyConfigChanges(newCfg)
+                    _ = ev
                 }
+            case <-timerCh:
+                timerCh = nil
+                debounceTimer = nil
+                t.log.Info().Msg("Config file changed, reloading")
+                newCfg, err := config.Load(cfgPath, envPath)
+                if err != nil {
+                    t.log.Error().Err(err).Msg("Failed to reload config")
+                    continue
+                }
+                t.applyConfigChanges(newCfg)
             case err := <-watcher.Errors:
                 t.log.Error().Err(err).Msg("Config watcher error")
             }
