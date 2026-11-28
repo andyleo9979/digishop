@@ -213,9 +213,12 @@ if desk, ok := fyneApp.(desktop.App); ok {
         fyne.NewMenuItem("❌ Thoát", func() { go func() { shutdown(campaign, webServer, log); fyneApp.Quit() }() }),
     )
 
-    // Set system tray menu and icon
-    desk.SetSystemTrayMenu(trayMenu)
-    desk.SetSystemTrayIcon(loadVNPTIcon())
+		// Set system tray menu and icon (deferred until Fyne event loop initializes native tray)
+		go func() {
+			time.Sleep(500 * time.Millisecond)
+			desk.SetSystemTrayMenu(trayMenu)
+			desk.SetSystemTrayIcon(loadVNPTIcon())
+		}()
 }
 
 
@@ -306,8 +309,9 @@ if desk, ok := fyneApp.(desktop.App); ok {
 		fyneApp.Quit()
 	}()
 
-	// Periodic UI updates
+	// Periodic UI updates (wait briefly for tray initialization)
 	go func() {
+		time.Sleep(1 * time.Second)
 		ticker := time.NewTicker(2 * time.Second)
 		defer ticker.Stop()
 		for range ticker.C {
@@ -922,15 +926,35 @@ func startWebUI(cfg *config.Config, log *logger.Logger, webFS embed.FS, campaign
 		http.Error(w, "WebSocket not implemented", http.StatusNotImplemented)
 	})
 
+	port = cfg.WebUI.Port
+	var ln net.Listener
+	var err error
+	for p := port; p < port+10; p++ {
+		ln, err = net.Listen("tcp", fmt.Sprintf(":%d", p))
+		if err == nil {
+			if p != port {
+				log.Warn().Int("original", port).Int("actual", p).Msg("Port conflict, using alternative port")
+			}
+			port = p
+			break
+		}
+	}
+
 	server := &http.Server{
-		Addr:    fmt.Sprintf(":%d", cfg.WebUI.Port),
+		Addr:    fmt.Sprintf(":%d", port),
 		Handler: mux,
 	}
 
 	go func() {
-		log.Info().Int("port", cfg.WebUI.Port).Msg("Web UI server started")
-		if err := server.ListenAndServe(); err != nil && err != http.ErrServerClosed {
-			log.Error().Err(err).Msg("Web UI server error")
+		log.Info().Int("port", port).Msg("Web UI server started")
+		var serveErr error
+		if ln != nil {
+			serveErr = server.Serve(ln)
+		} else {
+			serveErr = server.ListenAndServe()
+		}
+		if serveErr != nil && serveErr != http.ErrServerClosed {
+			log.Error().Err(serveErr).Msg("Web UI server error")
 		}
 	}()
 
@@ -1108,6 +1132,20 @@ type rodBrowserFactory struct {
 }
 
 func (f *rodBrowserFactory) NewBrowser() (*usecase.BrowserInstance, error) {
+	var lastErr error
+	for attempt := 1; attempt <= 3; attempt++ {
+		inst, err := f.tryNewBrowser()
+		if err == nil {
+			return inst, nil
+		}
+		lastErr = err
+		fmt.Printf("Browser launch attempt %d/3 failed: %v\n", attempt, err)
+		time.Sleep(1 * time.Second)
+	}
+	return nil, fmt.Errorf("failed to create browser after 3 attempts: %w", lastErr)
+}
+
+func (f *rodBrowserFactory) tryNewBrowser() (*usecase.BrowserInstance, error) {
 	// Use persistent profile in user's temp dir
 	userDataDir := filepath.Join(os.Getenv("TEMP"), "autoclick-profile")
 	os.MkdirAll(userDataDir, 0755)
@@ -1137,8 +1175,7 @@ func (f *rodBrowserFactory) NewBrowser() (*usecase.BrowserInstance, error) {
 	}
 
 	// Launch browser directly with remote debugging port (bypass launcher/leakless)
-	// Use a fixed port to avoid conflicts
-	debugPort := 9222
+	debugPort := findFreePort(9222, 9232)
 
 	// Build browser args
 	args := []string{
@@ -1172,15 +1209,14 @@ func (f *rodBrowserFactory) NewBrowser() (*usecase.BrowserInstance, error) {
 
 	// Wait for CDP to be ready and get WebSocket debugger URL
 	ctrlURL := fmt.Sprintf("http://127.0.0.1:%d", debugPort)
-	
+
 	var wsURL string
 	var err error
-	maxRetries := 20
+	maxRetries := 30
+	client := &http.Client{Timeout: 1 * time.Second}
 	for i := 0; i < maxRetries; i++ {
-		time.Sleep(2 * time.Second)
-		
-		// Try to get WebSocket debugger URL from /json/version (with timeout to avoid blocking forever)
-		client := &http.Client{Timeout: 2 * time.Second}
+		time.Sleep(500 * time.Millisecond)
+
 		resp, err := client.Get(ctrlURL + "/json/version")
 		if err == nil {
 			var versionInfo map[string]interface{}
@@ -1195,27 +1231,25 @@ func (f *rodBrowserFactory) NewBrowser() (*usecase.BrowserInstance, error) {
 				resp.Body.Close()
 			}
 		}
-		
-		fmt.Printf("CDP attempt %d/%d: waiting for WebSocket URL...\n", i+1, maxRetries)
 	}
-	
+
 	if wsURL == "" {
 		// Fallback - let Rod try to find it
 		wsURL = ctrlURL
 		fmt.Printf("Using fallback URL: %s\n", wsURL)
 	}
-	
+
 	browser := rod.New().ControlURL(wsURL).Timeout(60 * time.Second)
-	
+
 	// Connect with retry
-	for i := 0; i < 5; i++ {
-		time.Sleep(2 * time.Second)
+	for i := 0; i < 6; i++ {
 		err = browser.Connect()
 		if err == nil {
 			fmt.Printf("CDP connected successfully on attempt %d\n", i+1)
 			break
 		}
 		fmt.Printf("CDP connect attempt %d failed: %v, retrying...\n", i+1, err)
+		time.Sleep(500 * time.Millisecond)
 	}
 	
 	if err != nil {

@@ -99,12 +99,12 @@ func NewRodBrowser(headless bool) (*RodBrowser, error) {
 	
 	var wsURL string
 	var err error
-	maxRetries := 20
+	maxRetries := 30
+	client := &http.Client{Timeout: 1 * time.Second}
 	for i := 0; i < maxRetries; i++ {
-		time.Sleep(2 * time.Second)
-		
+		time.Sleep(500 * time.Millisecond)
+
 		// Try to get WebSocket debugger URL from /json/version (with timeout to avoid blocking forever)
-		client := &http.Client{Timeout: 2 * time.Second}
 		resp, err := client.Get(ctrlURL + "/json/version")
 		if err == nil {
 			var versionInfo map[string]interface{}
@@ -119,27 +119,25 @@ func NewRodBrowser(headless bool) (*RodBrowser, error) {
 				resp.Body.Close()
 			}
 		}
-		
-		fmt.Printf("CDP attempt %d/%d: waiting for WebSocket URL...\n", i+1, maxRetries)
 	}
-	
+
 	if wsURL == "" {
 		// Fallback - let Rod try to find it
 		wsURL = ctrlURL
 		fmt.Printf("Using fallback URL: %s\n", wsURL)
 	}
-	
+
 	browser := rod.New().ControlURL(wsURL).Timeout(60 * time.Second)
-	
+
 	// Connect with retry
-	for i := 0; i < 5; i++ {
-		time.Sleep(2 * time.Second)
+	for i := 0; i < 6; i++ {
 		err = browser.Connect()
 		if err == nil {
 			fmt.Printf("CDP connected successfully on attempt %d\n", i+1)
 			break
 		}
 		fmt.Printf("CDP connect attempt %d failed: %v, retrying...\n", i+1, err)
+		time.Sleep(500 * time.Millisecond)
 	}
 	
 	if err != nil {

@@ -32,16 +32,16 @@ schedule:
     active_end_min: 0
     timezone: Asia/Ho_Chi_Minh
 timing:
-    affiliate_wait_min_sec: 5
-    affiliate_wait_max_sec: 6
-    action_steps_min: 3
-    action_steps_max: 6
-    target_wait_min_sec: 3
-    target_wait_max_sec: 5
-    between_link_min_sec: 5
-    between_link_max_sec: 20
-    cycle_cooldown_min_sec: 120
-    cycle_cooldown_max_sec: 180
+    affiliate_wait_min_sec: 2
+    affiliate_wait_max_sec: 3
+    action_steps_min: 2
+    action_steps_max: 4
+    target_wait_min_sec: 1
+    target_wait_max_sec: 2
+    between_link_min_sec: 2
+    between_link_max_sec: 5
+    cycle_cooldown_min_sec: 30
+    cycle_cooldown_max_sec: 60
 browser:
     headless: true
     browser_type: chromium

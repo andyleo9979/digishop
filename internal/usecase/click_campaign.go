@@ -432,6 +432,7 @@ func (c *ClickCampaign) runLoop(ctx context.Context, startIdx, cycleCount int) {
 // IMPORTANT: NEVER returns an error - all failures are logged and skipped
 // so the campaign continues to the next link.
 func (c *ClickCampaign) processAffiliate(ctx context.Context, affURL, targetURL string) error {
+	start := time.Now()
 	defer func() {
 		if r := recover(); r != nil {
 			c.log.Error().Interface("panic", r).Str("affiliate", affURL).Msg("Recovered from panic in processAffiliate")
@@ -542,7 +543,9 @@ func (c *ClickCampaign) processAffiliate(ctx context.Context, affURL, targetURL 
 		c.log.Warn().Err(err).Msg("Light interaction failed")
 	}
 
-	c.writeLog("Hoàn thành link affiliate, chuẩn bị sang link tiếp theo")
+	elapsed := time.Since(start).Round(time.Millisecond)
+	c.log.Info().Str("affiliate", affURL).Str("target", targetURL).Dur("duration", elapsed).Msg("SUCCESS")
+	c.writeLog(fmt.Sprintf("SUCCESS (%s): %s -> %s", elapsed, affURL, targetURL))
 	return nil // Always return nil - never stop the campaign
 }
 

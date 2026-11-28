@@ -10,13 +10,13 @@ import (
 	"syscall"
 	"time"
 
+	"autoclick/internal/delivery/browser"
 	"autoclick/internal/domain"
 	"autoclick/internal/usecase"
 	"autoclick/pkg/config"
 	"autoclick/pkg/logger"
 
 	"github.com/go-rod/rod"
-	"github.com/go-rod/rod/lib/launcher"
 	"fyne.io/fyne/v2"
 	"fyne.io/fyne/v2/app"
 	"fyne.io/fyne/v2/driver/desktop"
@@ -44,31 +44,11 @@ type rodBrowserFactory struct {
 }
 
 func (f *rodBrowserFactory) NewBrowser() (*rod.Browser, error) {
-	tmpDir, err := os.MkdirTemp("", "autoclick-profile-*")
+	rb, err := browser.NewRodBrowser(f.headless)
 	if err != nil {
 		return nil, err
 	}
-
-	l := launcher.New().
-		UserDataDir(tmpDir).
-		Headless(f.headless).
-		Set("disable-blink-features", "AutomationControlled").
-		Set("disable-features", "IsolateOrigins,site-per-process").
-		Set("disable-site-isolation-trials", "true")
-
-	ctrlURL, err := l.Launch()
-	if err != nil {
-		os.RemoveAll(tmpDir)
-		return nil, err
-	}
-
-	browser := rod.New().ControlURL(ctrlURL).Timeout(30 * time.Second)
-	if err := browser.Connect(); err != nil {
-		os.RemoveAll(tmpDir)
-		return nil, err
-	}
-
-	return browser, nil
+	return rb.Browser(), nil
 }
 
 func NewTrayApp() *TrayApp {
