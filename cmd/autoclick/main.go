@@ -222,6 +222,8 @@ if desk, ok := fyneApp.(desktop.App); ok {
 			desk.SetSystemTrayMenu(trayMenu)
 			desk.SetSystemTrayIcon(loadVNPTIcon())
 			trayReady = true
+			// Initialize tray status immediately
+			updateTrayStatus(trayMenu, campaign, scheduler)
 			if cfg.Autostart {
 				go func() {
 					time.Sleep(1500 * time.Millisecond)

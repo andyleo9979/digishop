@@ -2846,3 +2846,1150 @@
 {"level":"info","service":"autoclick","time":"2026-11-28T09:12:41+07:00","message":"Nghỉ 85s..."}
 {"level":"warn","service":"autoclick","time":"2026-11-28T09:14:00+07:00","message":"runLoop exiting: stop signal received"}
 {"level":"info","service":"autoclick","time":"2026-11-28T14:08:30+07:00","message":"Starting Affiliate Click Bot"}
+{"level":"info","service":"autoclick","time":"2026-11-28T16:08:42+07:00","message":"Starting Affiliate Click Bot"}
+{"level":"warn","service":"autoclick","original":8082,"actual":8083,"time":"2026-11-28T16:08:42+07:00","message":"Port conflict, using alternative port"}
+{"level":"info","service":"autoclick","port":8083,"time":"2026-11-28T16:08:42+07:00","message":"Web UI server started"}
+{"level":"info","service":"autoclick","start_index":0,"cycle":99,"time":"2026-11-28T16:08:44+07:00","message":"Resuming campaign"}
+{"level":"info","service":"autoclick","startIdx":0,"cycleCount":99,"time":"2026-11-28T16:08:44+07:00","message":"runLoop started"}
+{"level":"info","service":"autoclick","time":"2026-11-28T17:30:32+07:00","message":"Starting Affiliate Click Bot"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:37:30+07:00","message":"Starting Affiliate Click Bot"}
+{"level":"warn","service":"autoclick","original":8083,"actual":8084,"time":"2026-11-30T09:37:30+07:00","message":"Port conflict, using alternative port"}
+{"level":"info","service":"autoclick","port":8084,"time":"2026-11-30T09:37:30+07:00","message":"Web UI server started"}
+{"level":"info","service":"autoclick","start_index":6,"cycle":106,"time":"2026-11-30T09:37:33+07:00","message":"Resuming campaign"}
+{"level":"info","service":"autoclick","startIdx":6,"cycleCount":106,"time":"2026-11-30T09:37:33+07:00","message":"runLoop started"}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c5da3fcc","time":"2026-11-30T09:37:38+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:37:38+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c5da3fcc"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:37:42+07:00","message":"Chờ 5s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:37:47+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-1/5089","time":"2026-11-30T09:37:53+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:37:53+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-1/5089"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:37:54+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c5da3fcc","target":"https://digishop.vnpt.vn/internet-tv/hometv-1/5089","duration":25660,"time":"2026-11-30T09:37:59+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:37:59+07:00","message":"SUCCESS (25.66s): https://digishop.vnpt.vn/seller/c5da3fcc -> https://digishop.vnpt.vn/internet-tv/hometv-1/5089"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:38:00+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/31dd1631","time":"2026-11-30T09:38:06+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:38:06+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/31dd1631"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:38:07+07:00","message":"Chờ 5s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:38:12+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-3/5440","time":"2026-11-30T09:38:18+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:38:18+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-3/5440"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:38:25+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/31dd1631","target":"https://digishop.vnpt.vn/internet-tv/hometv-3/5440","duration":30946,"time":"2026-11-30T09:38:36+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:38:36+07:00","message":"SUCCESS (30.946s): https://digishop.vnpt.vn/seller/31dd1631 -> https://digishop.vnpt.vn/internet-tv/hometv-3/5440"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:38:37+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/55043339","time":"2026-11-30T09:38:42+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:38:42+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/55043339"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:38:47+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:38:51+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-cam-2/5170","time":"2026-11-30T09:39:00+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:39:00+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-cam-2/5170"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:39:01+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/55043339","target":"https://digishop.vnpt.vn/internet-tv/home-cam-2/5170","duration":27212,"time":"2026-11-30T09:39:09+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:39:09+07:00","message":"SUCCESS (27.212s): https://digishop.vnpt.vn/seller/55043339 -> https://digishop.vnpt.vn/internet-tv/home-cam-2/5170"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:39:10+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/181f553b","time":"2026-11-30T09:39:16+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:39:16+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/181f553b"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:39:18+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:39:22+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/vip/4321","time":"2026-11-30T09:39:31+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:39:31+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/vip/4321"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:39:32+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/181f553b","target":"https://digishop.vnpt.vn/internet-tv/vip/4321","duration":25928,"time":"2026-11-30T09:39:41+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:39:41+07:00","message":"SUCCESS (25.928s): https://digishop.vnpt.vn/seller/181f553b -> https://digishop.vnpt.vn/internet-tv/vip/4321"}
+{"level":"info","service":"autoclick","cycle":107,"time":"2026-11-30T09:39:41+07:00","message":"Cycle completed"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:39:41+07:00","message":"Nghỉ 87s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/864c764aZ","time":"2026-11-30T09:41:09+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:41:09+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/864c764aZ"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:41:19+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:41:22+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-3/5440","time":"2026-11-30T09:41:32+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:41:32+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-3/5440"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:41:33+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/864c764aZ","target":"https://digishop.vnpt.vn/internet-tv/hometv-3/5440","duration":30208,"time":"2026-11-30T09:41:39+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:41:39+07:00","message":"SUCCESS (30.208s): https://digishop.vnpt.vn/seller/864c764aZ -> https://digishop.vnpt.vn/internet-tv/hometv-3/5440"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:41:40+07:00","message":"Nghỉ 8s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c240a6f3","time":"2026-11-30T09:41:48+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:41:48+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c240a6f3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:41:53+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:41:56+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121","time":"2026-11-30T09:42:03+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:42:03+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:42:06+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c240a6f3","target":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121","duration":25048,"time":"2026-11-30T09:42:13+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:42:13+07:00","message":"SUCCESS (25.048s): https://digishop.vnpt.vn/seller/c240a6f3 -> https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:42:13+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/56fc4c2f","time":"2026-11-30T09:42:19+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:42:19+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/56fc4c2f"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:42:23+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:42:26+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-cam-2/5170","time":"2026-11-30T09:42:33+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:42:33+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-cam-2/5170"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:42:34+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/56fc4c2f","target":"https://digishop.vnpt.vn/internet-tv/home-cam-2/5170","duration":24519,"time":"2026-11-30T09:42:43+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:42:43+07:00","message":"SUCCESS (24.519s): https://digishop.vnpt.vn/seller/56fc4c2f -> https://digishop.vnpt.vn/internet-tv/home-cam-2/5170"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:42:44+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9d7f37c3","time":"2026-11-30T09:42:50+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:42:50+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9d7f37c3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:42:59+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:43:02+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-cam-2/5170","time":"2026-11-30T09:43:12+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:43:12+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-cam-2/5170"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:43:13+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9d7f37c3","target":"https://digishop.vnpt.vn/internet-tv/home-cam-2/5170","duration":32762,"time":"2026-11-30T09:43:22+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:43:22+07:00","message":"SUCCESS (32.762s): https://digishop.vnpt.vn/seller/9d7f37c3 -> https://digishop.vnpt.vn/internet-tv/home-cam-2/5170"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:43:23+07:00","message":"Nghỉ 10s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/91c81458","time":"2026-11-30T09:43:33+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:43:33+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/91c81458"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:43:42+07:00","message":"Chờ 5s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:43:47+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-cam-1/5118","time":"2026-11-30T09:43:58+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:43:58+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-cam-1/5118"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:43:59+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/91c81458","target":"https://digishop.vnpt.vn/internet-tv/home-cam-1/5118","duration":36172,"time":"2026-11-30T09:44:09+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:44:09+07:00","message":"SUCCESS (36.172s): https://digishop.vnpt.vn/seller/91c81458 -> https://digishop.vnpt.vn/internet-tv/home-cam-1/5118"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:44:10+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9cfb3cd2","time":"2026-11-30T09:44:15+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:44:15+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9cfb3cd2"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:44:20+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:44:24+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-2/4104","time":"2026-11-30T09:44:35+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:44:35+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-flexi-2/4104"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:44:36+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9cfb3cd2","target":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-2/4104","duration":32862,"time":"2026-11-30T09:44:48+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:44:48+07:00","message":"SUCCESS (32.862s): https://digishop.vnpt.vn/seller/9cfb3cd2 -> https://digishop.vnpt.vn/internet-tv/mytv-flexi-2/4104"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:44:49+07:00","message":"Nghỉ 10s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c5da3fcc","time":"2026-11-30T09:44:59+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:44:59+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c5da3fcc"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:45:03+07:00","message":"Chờ 5s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:45:09+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-1-2-mesh/5428","time":"2026-11-30T09:45:20+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:45:20+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-1-2-mesh/5428"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:45:21+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c5da3fcc","target":"https://digishop.vnpt.vn/internet-tv/home-1-2-mesh/5428","duration":29713,"time":"2026-11-30T09:45:28+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:45:28+07:00","message":"SUCCESS (29.713s): https://digishop.vnpt.vn/seller/c5da3fcc -> https://digishop.vnpt.vn/internet-tv/home-1-2-mesh/5428"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:45:29+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/31dd1631","time":"2026-11-30T09:45:36+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:45:36+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/31dd1631"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:45:37+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:45:40+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/vip/4321","time":"2026-11-30T09:45:50+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:45:51+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/vip/4321"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:45:55+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/31dd1631","target":"https://digishop.vnpt.vn/internet-tv/vip/4321","duration":29486,"time":"2026-11-30T09:46:05+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:46:05+07:00","message":"SUCCESS (29.486s): https://digishop.vnpt.vn/seller/31dd1631 -> https://digishop.vnpt.vn/internet-tv/vip/4321"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:46:06+07:00","message":"Nghỉ 7s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/55043339","time":"2026-11-30T09:46:15+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:46:15+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/55043339"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:46:20+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:46:23+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121","time":"2026-11-30T09:46:32+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:46:32+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:46:34+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/55043339","target":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121","duration":33005,"time":"2026-11-30T09:46:46+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:46:46+07:00","message":"SUCCESS (33.005s): https://digishop.vnpt.vn/seller/55043339 -> https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:46:47+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/181f553b","time":"2026-11-30T09:46:55+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:46:55+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/181f553b"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:46:59+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:47:04+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-1/5066","time":"2026-11-30T09:47:09+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:47:09+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-1/5066"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:47:13+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/181f553b","target":"https://digishop.vnpt.vn/internet-tv/home-1/5066","duration":28460,"time":"2026-11-30T09:47:22+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:47:22+07:00","message":"SUCCESS (28.46s): https://digishop.vnpt.vn/seller/181f553b -> https://digishop.vnpt.vn/internet-tv/home-1/5066"}
+{"level":"info","service":"autoclick","cycle":108,"time":"2026-11-30T09:47:23+07:00","message":"Cycle completed"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:47:23+07:00","message":"Nghỉ 63s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/864c764aZ","time":"2026-11-30T09:48:27+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:48:28+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/864c764aZ"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:48:33+07:00","message":"Chờ 5s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:48:38+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-1/5089","time":"2026-11-30T09:48:52+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:48:52+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-1/5089"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:48:55+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/864c764aZ","target":"https://digishop.vnpt.vn/internet-tv/hometv-1/5089","duration":38131,"time":"2026-11-30T09:49:04+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:49:05+07:00","message":"SUCCESS (38.131s): https://digishop.vnpt.vn/seller/864c764aZ -> https://digishop.vnpt.vn/internet-tv/hometv-1/5089"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:49:06+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c240a6f3","time":"2026-11-30T09:49:12+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:49:13+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c240a6f3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:49:18+07:00","message":"Chờ 5s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:49:23+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-1/5089","time":"2026-11-30T09:49:31+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:49:31+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-1/5089"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:49:33+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c240a6f3","target":"https://digishop.vnpt.vn/internet-tv/hometv-1/5089","duration":27813,"time":"2026-11-30T09:49:39+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:49:40+07:00","message":"SUCCESS (27.813s): https://digishop.vnpt.vn/seller/c240a6f3 -> https://digishop.vnpt.vn/internet-tv/hometv-1/5089"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:49:41+07:00","message":"Nghỉ 9s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/56fc4c2f","time":"2026-11-30T09:49:51+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:49:52+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/56fc4c2f"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:49:57+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:50:02+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-cam-2/5170","time":"2026-11-30T09:50:09+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:50:09+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-cam-2/5170"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:50:12+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/56fc4c2f","target":"https://digishop.vnpt.vn/internet-tv/home-cam-2/5170","duration":29092,"time":"2026-11-30T09:50:19+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:50:19+07:00","message":"SUCCESS (29.092s): https://digishop.vnpt.vn/seller/56fc4c2f -> https://digishop.vnpt.vn/internet-tv/home-cam-2/5170"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:50:21+07:00","message":"Nghỉ 9s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9d7f37c3","time":"2026-11-30T09:50:31+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:50:31+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9d7f37c3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:50:37+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:50:42+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/vip-max/4925","time":"2026-11-30T09:50:52+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:50:52+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/vip-max/4925"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:50:55+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9d7f37c3","target":"https://digishop.vnpt.vn/internet-tv/vip-max/4925","duration":32751,"time":"2026-11-30T09:51:02+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:51:03+07:00","message":"SUCCESS (32.751s): https://digishop.vnpt.vn/seller/9d7f37c3 -> https://digishop.vnpt.vn/internet-tv/vip-max/4925"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:51:04+07:00","message":"Nghỉ 7s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/91c81458","time":"2026-11-30T09:51:12+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:51:12+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/91c81458"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:51:18+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:51:22+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-1/5089","time":"2026-11-30T09:51:29+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:51:30+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-1/5089"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:51:32+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/91c81458","target":"https://digishop.vnpt.vn/internet-tv/hometv-1/5089","duration":28115,"time":"2026-11-30T09:51:39+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:51:39+07:00","message":"SUCCESS (28.115s): https://digishop.vnpt.vn/seller/91c81458 -> https://digishop.vnpt.vn/internet-tv/hometv-1/5089"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:51:41+07:00","message":"Nghỉ 8s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9cfb3cd2","time":"2026-11-30T09:51:49+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:51:50+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9cfb3cd2"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:51:54+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:51:59+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-cam-1/5118","time":"2026-11-30T09:52:05+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:52:06+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-cam-1/5118"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:52:08+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9cfb3cd2","target":"https://digishop.vnpt.vn/internet-tv/home-cam-1/5118","duration":25899,"time":"2026-11-30T09:52:15+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:52:15+07:00","message":"SUCCESS (25.899s): https://digishop.vnpt.vn/seller/9cfb3cd2 -> https://digishop.vnpt.vn/internet-tv/home-cam-1/5118"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:52:16+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c5da3fcc","time":"2026-11-30T09:52:22+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:52:23+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c5da3fcc"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:52:27+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:52:30+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/vip-lite/4747","time":"2026-11-30T09:52:41+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:52:41+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/vip-lite/4747"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:52:43+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c5da3fcc","target":"https://digishop.vnpt.vn/internet-tv/vip-lite/4747","duration":28400,"time":"2026-11-30T09:52:50+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:52:50+07:00","message":"SUCCESS (28.4s): https://digishop.vnpt.vn/seller/c5da3fcc -> https://digishop.vnpt.vn/internet-tv/vip-lite/4747"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:52:52+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/31dd1631","time":"2026-11-30T09:53:00+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:53:01+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/31dd1631"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:53:02+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:53:05+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/vip-max/4925","time":"2026-11-30T09:53:16+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:53:17+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/vip-max/4925"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:53:19+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/31dd1631","target":"https://digishop.vnpt.vn/internet-tv/vip-max/4925","duration":35103,"time":"2026-11-30T09:53:32+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:53:32+07:00","message":"SUCCESS (35.103s): https://digishop.vnpt.vn/seller/31dd1631 -> https://digishop.vnpt.vn/internet-tv/vip-max/4925"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:53:34+07:00","message":"Nghỉ 8s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/55043339","time":"2026-11-30T09:53:42+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:53:43+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/55043339"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:53:48+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:53:52+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/vip/4321","time":"2026-11-30T09:54:03+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:54:04+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/vip/4321"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:54:06+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/55043339","target":"https://digishop.vnpt.vn/internet-tv/vip/4321","duration":31085,"time":"2026-11-30T09:54:13+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:54:13+07:00","message":"SUCCESS (31.085s): https://digishop.vnpt.vn/seller/55043339 -> https://digishop.vnpt.vn/internet-tv/vip/4321"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:54:15+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/181f553b","time":"2026-11-30T09:54:21+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:54:22+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/181f553b"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:54:27+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:54:30+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098","time":"2026-11-30T09:54:36+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:54:37+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:54:39+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/181f553b","target":"https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098","duration":28782,"time":"2026-11-30T09:54:49+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:54:50+07:00","message":"SUCCESS (28.782s): https://digishop.vnpt.vn/seller/181f553b -> https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098"}
+{"level":"info","service":"autoclick","cycle":109,"time":"2026-11-30T09:54:51+07:00","message":"Cycle completed"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:54:51+07:00","message":"Nghỉ 69s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/864c764aZ","time":"2026-11-30T09:56:01+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:56:03+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/864c764aZ"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:56:06+07:00","message":"Chờ 5s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:56:12+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-1/5066","time":"2026-11-30T09:56:23+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:56:23+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-1/5066"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:56:25+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/864c764aZ","target":"https://digishop.vnpt.vn/internet-tv/home-1/5066","duration":33640,"time":"2026-11-30T09:56:34+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:56:35+07:00","message":"SUCCESS (33.64s): https://digishop.vnpt.vn/seller/864c764aZ -> https://digishop.vnpt.vn/internet-tv/home-1/5066"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:56:36+07:00","message":"Nghỉ 7s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c240a6f3","time":"2026-11-30T09:56:44+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:56:45+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c240a6f3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:56:50+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:56:53+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-cam-2/5170","time":"2026-11-30T09:57:03+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:57:03+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-cam-2/5170"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:57:05+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c240a6f3","target":"https://digishop.vnpt.vn/internet-tv/home-cam-2/5170","duration":28936,"time":"2026-11-30T09:57:12+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:57:13+07:00","message":"SUCCESS (28.936s): https://digishop.vnpt.vn/seller/c240a6f3 -> https://digishop.vnpt.vn/internet-tv/home-cam-2/5170"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:57:14+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/56fc4c2f","time":"2026-11-30T09:57:21+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:57:22+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/56fc4c2f"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:57:26+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:57:31+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070","time":"2026-11-30T09:57:38+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:57:38+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:57:40+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/56fc4c2f","target":"https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070","duration":27345,"time":"2026-11-30T09:57:47+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:57:49+07:00","message":"SUCCESS (27.345s): https://digishop.vnpt.vn/seller/56fc4c2f -> https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:57:51+07:00","message":"Nghỉ 9s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9d7f37c3","time":"2026-11-30T09:58:01+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:58:02+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9d7f37c3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:58:07+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:58:12+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121","time":"2026-11-30T09:58:25+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:58:26+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:58:28+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9d7f37c3","target":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121","duration":37462,"time":"2026-11-30T09:58:38+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:58:39+07:00","message":"SUCCESS (37.462s): https://digishop.vnpt.vn/seller/9d7f37c3 -> https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:58:40+07:00","message":"Nghỉ 9s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/91c81458","time":"2026-11-30T09:58:50+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:58:51+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/91c81458"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:58:56+07:00","message":"Chờ 5s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:59:02+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126","time":"2026-11-30T09:59:14+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:59:14+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:59:17+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/91c81458","target":"https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126","duration":37547,"time":"2026-11-30T09:59:27+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:59:27+07:00","message":"SUCCESS (37.547s): https://digishop.vnpt.vn/seller/91c81458 -> https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:59:29+07:00","message":"Nghỉ 8s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9cfb3cd2","time":"2026-11-30T09:59:41+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:59:41+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9cfb3cd2"}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:59:46+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T09:59:50+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121","time":"2026-11-30T10:00:02+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:00:02+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:00:05+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9cfb3cd2","target":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121","duration":34102,"time":"2026-11-30T10:00:11+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:00:12+07:00","message":"SUCCESS (34.102s): https://digishop.vnpt.vn/seller/9cfb3cd2 -> https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:00:14+07:00","message":"Nghỉ 8s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c5da3fcc","time":"2026-11-30T10:00:23+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:00:23+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c5da3fcc"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:00:32+07:00","message":"Chờ 5s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:00:38+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/vip-max/4925","time":"2026-11-30T10:00:48+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:00:49+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/vip-max/4925"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:00:51+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c5da3fcc","target":"https://digishop.vnpt.vn/internet-tv/vip-max/4925","duration":35399,"time":"2026-11-30T10:00:57+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:00:58+07:00","message":"SUCCESS (35.399s): https://digishop.vnpt.vn/seller/c5da3fcc -> https://digishop.vnpt.vn/internet-tv/vip-max/4925"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:01:00+07:00","message":"Nghỉ 9s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/31dd1631","time":"2026-11-30T10:01:11+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:01:12+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/31dd1631"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:01:13+07:00","message":"Chờ 5s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:01:19+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-1/5089","time":"2026-11-30T10:01:25+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:01:26+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-1/5089"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:01:30+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/31dd1631","target":"https://digishop.vnpt.vn/internet-tv/hometv-1/5089","duration":27308,"time":"2026-11-30T10:01:36+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:01:37+07:00","message":"SUCCESS (27.308s): https://digishop.vnpt.vn/seller/31dd1631 -> https://digishop.vnpt.vn/internet-tv/hometv-1/5089"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:01:39+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/55043339","time":"2026-11-30T10:01:46+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:01:47+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/55043339"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:01:57+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:02:01+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-1/5089","time":"2026-11-30T10:02:11+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:02:12+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-1/5089"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:02:15+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/55043339","target":"https://digishop.vnpt.vn/internet-tv/hometv-1/5089","duration":37323,"time":"2026-11-30T10:02:22+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:02:23+07:00","message":"SUCCESS (37.323s): https://digishop.vnpt.vn/seller/55043339 -> https://digishop.vnpt.vn/internet-tv/hometv-1/5089"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:02:25+07:00","message":"Nghỉ 8s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/181f553b","time":"2026-11-30T10:02:37+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:02:38+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/181f553b"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:02:42+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:02:46+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-dinh/4282","time":"2026-11-30T10:02:55+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:02:56+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-dinh/4282"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:02:59+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/181f553b","target":"https://digishop.vnpt.vn/internet-tv/home-dinh/4282","duration":35837,"time":"2026-11-30T10:03:09+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:03:10+07:00","message":"SUCCESS (35.837s): https://digishop.vnpt.vn/seller/181f553b -> https://digishop.vnpt.vn/internet-tv/home-dinh/4282"}
+{"level":"info","service":"autoclick","cycle":110,"time":"2026-11-30T10:03:11+07:00","message":"Cycle completed"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:03:13+07:00","message":"Nghỉ 85s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/864c764aZ","time":"2026-11-30T10:04:39+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:04:41+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/864c764aZ"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:04:46+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:04:51+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/vip-lite/4747","time":"2026-11-30T10:05:01+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:05:02+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/vip-lite/4747"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:05:04+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/864c764aZ","target":"https://digishop.vnpt.vn/internet-tv/vip-lite/4747","duration":34386,"time":"2026-11-30T10:05:12+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:05:13+07:00","message":"SUCCESS (34.386s): https://digishop.vnpt.vn/seller/864c764aZ -> https://digishop.vnpt.vn/internet-tv/vip-lite/4747"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:05:15+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c240a6f3","time":"2026-11-30T10:05:22+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:05:23+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c240a6f3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:05:28+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:05:34+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098","time":"2026-11-30T10:05:40+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:05:41+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:05:43+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c240a6f3","target":"https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098","duration":32759,"time":"2026-11-30T10:05:54+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:05:55+07:00","message":"SUCCESS (32.759s): https://digishop.vnpt.vn/seller/c240a6f3 -> https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:05:57+07:00","message":"Nghỉ 10s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/56fc4c2f","time":"2026-11-30T10:06:08+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:06:09+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/56fc4c2f"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:06:15+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:06:20+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070","time":"2026-11-30T10:06:27+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:06:28+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:06:31+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/56fc4c2f","target":"https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070","duration":34909,"time":"2026-11-30T10:06:42+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:06:43+07:00","message":"SUCCESS (34.909s): https://digishop.vnpt.vn/seller/56fc4c2f -> https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:06:45+07:00","message":"Nghỉ 10s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9d7f37c3","time":"2026-11-30T10:06:59+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:07:00+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9d7f37c3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:07:05+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:07:11+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-dinh/4282","time":"2026-11-30T10:07:21+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:07:22+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-dinh/4282"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:07:24+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9d7f37c3","target":"https://digishop.vnpt.vn/internet-tv/home-dinh/4282","duration":38677,"time":"2026-11-30T10:07:34+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:07:35+07:00","message":"SUCCESS (38.677s): https://digishop.vnpt.vn/seller/9d7f37c3 -> https://digishop.vnpt.vn/internet-tv/home-dinh/4282"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:07:37+07:00","message":"Nghỉ 10s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/91c81458","time":"2026-11-30T10:07:48+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:07:49+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/91c81458"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:07:54+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:07:58+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-1/5066","time":"2026-11-30T10:08:08+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:08:09+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-1/5066"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:08:12+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/91c81458","target":"https://digishop.vnpt.vn/internet-tv/home-1/5066","duration":32687,"time":"2026-11-30T10:08:19+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:08:21+07:00","message":"SUCCESS (32.687s): https://digishop.vnpt.vn/seller/91c81458 -> https://digishop.vnpt.vn/internet-tv/home-1/5066"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:08:23+07:00","message":"Nghỉ 8s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9cfb3cd2","time":"2026-11-30T10:08:32+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:08:33+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9cfb3cd2"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:08:39+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:08:44+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/mytv-film/4106","time":"2026-11-30T10:08:55+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:08:56+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-film/4106"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:08:59+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9cfb3cd2","target":"https://digishop.vnpt.vn/internet-tv/mytv-film/4106","duration":33990,"time":"2026-11-30T10:09:05+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:09:06+07:00","message":"SUCCESS (33.99s): https://digishop.vnpt.vn/seller/9cfb3cd2 -> https://digishop.vnpt.vn/internet-tv/mytv-film/4106"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:09:09+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c5da3fcc","time":"2026-11-30T10:09:16+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:09:17+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c5da3fcc"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:09:23+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:09:28+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/vip-lite/4747","time":"2026-11-30T10:09:40+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:09:41+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/vip-lite/4747"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:09:44+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c5da3fcc","target":"https://digishop.vnpt.vn/internet-tv/vip-lite/4747","duration":39003,"time":"2026-11-30T10:09:54+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:09:55+07:00","message":"SUCCESS (39.003s): https://digishop.vnpt.vn/seller/c5da3fcc -> https://digishop.vnpt.vn/internet-tv/vip-lite/4747"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:09:57+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/31dd1631","time":"2026-11-30T10:10:04+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:10:05+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/31dd1631"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:10:07+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:10:12+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/mytv-film/4106","time":"2026-11-30T10:10:18+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:10:19+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-film/4106"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:10:23+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/31dd1631","target":"https://digishop.vnpt.vn/internet-tv/mytv-film/4106","duration":31077,"time":"2026-11-30T10:10:34+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:10:35+07:00","message":"SUCCESS (31.077s): https://digishop.vnpt.vn/seller/31dd1631 -> https://digishop.vnpt.vn/internet-tv/mytv-film/4106"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:10:37+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/55043339","time":"2026-11-30T10:10:43+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:10:44+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/55043339"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:10:52+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:10:56+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070","time":"2026-11-30T10:11:05+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:11:06+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:11:09+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/55043339","target":"https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070","duration":37256,"time":"2026-11-30T10:11:19+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:11:21+07:00","message":"SUCCESS (37.256s): https://digishop.vnpt.vn/seller/55043339 -> https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:11:23+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/181f553b","time":"2026-11-30T10:11:30+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:11:32+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/181f553b"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:11:37+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:11:41+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098","time":"2026-11-30T10:11:53+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:11:55+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:11:58+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/181f553b","target":"https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098","duration":38456,"time":"2026-11-30T10:12:08+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:12:10+07:00","message":"SUCCESS (38.456s): https://digishop.vnpt.vn/seller/181f553b -> https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098"}
+{"level":"info","service":"autoclick","cycle":111,"time":"2026-11-30T10:12:10+07:00","message":"Cycle completed"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:12:12+07:00","message":"Nghỉ 75s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/864c764aZ","time":"2026-11-30T10:13:29+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:13:32+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/864c764aZ"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:13:37+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:13:42+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/mytv-film/4106","time":"2026-11-30T10:13:53+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:13:54+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-film/4106"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:13:57+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/864c764aZ","target":"https://digishop.vnpt.vn/internet-tv/mytv-film/4106","duration":40435,"time":"2026-11-30T10:14:08+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:14:10+07:00","message":"SUCCESS (40.435s): https://digishop.vnpt.vn/seller/864c764aZ -> https://digishop.vnpt.vn/internet-tv/mytv-film/4106"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:14:12+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c240a6f3","time":"2026-11-30T10:14:21+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:14:23+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c240a6f3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:14:27+07:00","message":"Chờ 5s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:14:33+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/vip-lite/4747","time":"2026-11-30T10:14:39+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:14:41+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/vip-lite/4747"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:14:44+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c240a6f3","target":"https://digishop.vnpt.vn/internet-tv/vip-lite/4747","duration":37014,"time":"2026-11-30T10:14:54+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:14:56+07:00","message":"SUCCESS (37.014s): https://digishop.vnpt.vn/seller/c240a6f3 -> https://digishop.vnpt.vn/internet-tv/vip-lite/4747"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:14:59+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/56fc4c2f","time":"2026-11-30T10:15:06+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:15:08+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/56fc4c2f"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:15:14+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:15:19+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435","time":"2026-11-30T10:15:26+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:15:28+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:15:32+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/56fc4c2f","target":"https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435","duration":37459,"time":"2026-11-30T10:15:41+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:15:43+07:00","message":"SUCCESS (37.459s): https://digishop.vnpt.vn/seller/56fc4c2f -> https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:15:46+07:00","message":"Nghỉ 9s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9d7f37c3","time":"2026-11-30T10:15:57+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:15:58+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9d7f37c3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:16:06+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:16:11+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121","time":"2026-11-30T10:16:18+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:16:20+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:16:24+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9d7f37c3","target":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121","duration":38234,"time":"2026-11-30T10:16:33+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:16:36+07:00","message":"SUCCESS (38.234s): https://digishop.vnpt.vn/seller/9d7f37c3 -> https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:16:39+07:00","message":"Nghỉ 8s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/91c81458","time":"2026-11-30T10:16:48+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:16:50+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/91c81458"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:16:57+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:17:02+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-2/4104","time":"2026-11-30T10:17:09+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:17:11+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-flexi-2/4104"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:17:16+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/91c81458","target":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-2/4104","duration":38259,"time":"2026-11-30T10:17:25+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:17:27+07:00","message":"SUCCESS (38.259s): https://digishop.vnpt.vn/seller/91c81458 -> https://digishop.vnpt.vn/internet-tv/mytv-flexi-2/4104"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:17:30+07:00","message":"Nghỉ 8s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9cfb3cd2","time":"2026-11-30T10:17:39+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:17:41+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9cfb3cd2"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:17:47+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:17:54+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126","time":"2026-11-30T10:18:04+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:18:06+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:18:11+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9cfb3cd2","target":"https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126","duration":46013,"time":"2026-11-30T10:18:24+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:18:26+07:00","message":"SUCCESS (46.013s): https://digishop.vnpt.vn/seller/9cfb3cd2 -> https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:18:29+07:00","message":"Nghỉ 7s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c5da3fcc","time":"2026-11-30T10:18:37+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:18:39+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c5da3fcc"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:18:46+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:18:51+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-1/5089","time":"2026-11-30T10:19:00+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:19:02+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-1/5089"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:19:07+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c5da3fcc","target":"https://digishop.vnpt.vn/internet-tv/hometv-1/5089","duration":37297,"time":"2026-11-30T10:19:13+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:19:16+07:00","message":"SUCCESS (37.297s): https://digishop.vnpt.vn/seller/c5da3fcc -> https://digishop.vnpt.vn/internet-tv/hometv-1/5089"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:19:19+07:00","message":"Nghỉ 8s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/31dd1631","time":"2026-11-30T10:19:28+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:19:30+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/31dd1631"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:19:33+07:00","message":"Chờ 5s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:19:40+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/mytv-film/4106","time":"2026-11-30T10:19:46+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:19:48+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-film/4106"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:19:54+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/31dd1631","target":"https://digishop.vnpt.vn/internet-tv/mytv-film/4106","duration":37474,"time":"2026-11-30T10:20:04+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:20:07+07:00","message":"SUCCESS (37.474s): https://digishop.vnpt.vn/seller/31dd1631 -> https://digishop.vnpt.vn/internet-tv/mytv-film/4106"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:20:10+07:00","message":"Nghỉ 8s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/55043339","time":"2026-11-30T10:20:19+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:20:21+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/55043339"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:20:28+07:00","message":"Chờ 5s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:20:35+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098","time":"2026-11-30T10:20:43+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:20:45+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:20:49+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/55043339","target":"https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098","duration":40192,"time":"2026-11-30T10:20:58+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:21:01+07:00","message":"SUCCESS (40.192s): https://digishop.vnpt.vn/seller/55043339 -> https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:21:04+07:00","message":"Nghỉ 8s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/181f553b","time":"2026-11-30T10:21:12+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:21:15+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/181f553b"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:21:19+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:21:26+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435","time":"2026-11-30T10:21:36+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:21:38+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:21:42+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/181f553b","target":"https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435","duration":41208,"time":"2026-11-30T10:21:53+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:22:05+07:00","message":"Starting Affiliate Click Bot"}
+{"level":"info","service":"autoclick","port":8084,"time":"2026-11-30T10:22:05+07:00","message":"Web UI server started"}
+{"level":"info","service":"autoclick","start_index":9,"cycle":111,"time":"2026-11-30T10:22:08+07:00","message":"Resuming campaign"}
+{"level":"info","service":"autoclick","startIdx":9,"cycleCount":111,"time":"2026-11-30T10:22:08+07:00","message":"runLoop started"}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/181f553b","time":"2026-11-30T10:22:09+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:22:09+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/181f553b"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:22:13+07:00","message":"Chờ 5s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:22:18+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126","time":"2026-11-30T10:22:30+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:22:30+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:22:31+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/181f553b","target":"https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126","duration":31175,"time":"2026-11-30T10:22:39+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:22:39+07:00","message":"SUCCESS (31.175s): https://digishop.vnpt.vn/seller/181f553b -> https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126"}
+{"level":"info","service":"autoclick","cycle":112,"time":"2026-11-30T10:22:40+07:00","message":"Cycle completed"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:22:40+07:00","message":"Nghỉ 76s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/864c764aZ","time":"2026-11-30T10:23:57+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:23:57+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/864c764aZ"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:24:00+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:24:03+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/mytv-film/4106","time":"2026-11-30T10:24:12+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:24:12+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-film/4106"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:24:15+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/864c764aZ","target":"https://digishop.vnpt.vn/internet-tv/mytv-film/4106","duration":26145,"time":"2026-11-30T10:24:22+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:24:22+07:00","message":"SUCCESS (26.145s): https://digishop.vnpt.vn/seller/864c764aZ -> https://digishop.vnpt.vn/internet-tv/mytv-film/4106"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:24:23+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c240a6f3","time":"2026-11-30T10:24:30+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:24:30+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c240a6f3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:24:37+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:24:41+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/vip-lite/4747","time":"2026-11-30T10:24:52+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:24:52+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/vip-lite/4747"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:24:54+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c240a6f3","target":"https://digishop.vnpt.vn/internet-tv/vip-lite/4747","duration":32827,"time":"2026-11-30T10:25:02+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:25:02+07:00","message":"SUCCESS (32.827s): https://digishop.vnpt.vn/seller/c240a6f3 -> https://digishop.vnpt.vn/internet-tv/vip-lite/4747"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:25:03+07:00","message":"Nghỉ 9s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/56fc4c2f","time":"2026-11-30T10:25:13+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:25:13+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/56fc4c2f"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:25:17+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:25:21+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435","time":"2026-11-30T10:25:29+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:25:29+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:25:30+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/56fc4c2f","target":"https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435","duration":23532,"time":"2026-11-30T10:25:35+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:25:35+07:00","message":"SUCCESS (23.532s): https://digishop.vnpt.vn/seller/56fc4c2f -> https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:25:36+07:00","message":"Nghỉ 10s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9d7f37c3","time":"2026-11-30T10:25:47+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:25:47+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9d7f37c3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:25:53+07:00","message":"Chờ 5s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:25:58+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/vip/4321","time":"2026-11-30T10:26:10+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:26:10+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/vip/4321"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:26:11+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9d7f37c3","target":"https://digishop.vnpt.vn/internet-tv/vip/4321","duration":33364,"time":"2026-11-30T10:26:19+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:26:19+07:00","message":"SUCCESS (33.364s): https://digishop.vnpt.vn/seller/9d7f37c3 -> https://digishop.vnpt.vn/internet-tv/vip/4321"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:26:20+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/91c81458","time":"2026-11-30T10:26:27+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:26:27+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/91c81458"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:26:31+07:00","message":"Chờ 5s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:26:36+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070","time":"2026-11-30T10:26:48+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:26:48+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:26:49+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/91c81458","target":"https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070","duration":32359,"time":"2026-11-30T10:26:59+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:26:59+07:00","message":"SUCCESS (32.359s): https://digishop.vnpt.vn/seller/91c81458 -> https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:26:59+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9cfb3cd2","time":"2026-11-30T10:27:06+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:27:06+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9cfb3cd2"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:27:09+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:27:13+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-dinh/4282","time":"2026-11-30T10:27:22+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:27:22+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-dinh/4282"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:27:24+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9cfb3cd2","target":"https://digishop.vnpt.vn/internet-tv/home-dinh/4282","duration":28500,"time":"2026-11-30T10:27:34+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:27:34+07:00","message":"SUCCESS (28.5s): https://digishop.vnpt.vn/seller/9cfb3cd2 -> https://digishop.vnpt.vn/internet-tv/home-dinh/4282"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:27:35+07:00","message":"Nghỉ 8s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c5da3fcc","time":"2026-11-30T10:27:44+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:27:44+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c5da3fcc"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:27:48+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:27:51+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121","time":"2026-11-30T10:28:01+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:28:01+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:28:03+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c5da3fcc","target":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121","duration":26983,"time":"2026-11-30T10:28:10+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:28:10+07:00","message":"SUCCESS (26.983s): https://digishop.vnpt.vn/seller/c5da3fcc -> https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:28:11+07:00","message":"Nghỉ 7s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/31dd1631","time":"2026-11-30T10:28:18+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:28:19+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/31dd1631"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:28:22+07:00","message":"Chờ 5s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:28:27+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126","time":"2026-11-30T10:28:35+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:28:35+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:28:37+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/31dd1631","target":"https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126","duration":24870,"time":"2026-11-30T10:28:43+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:28:43+07:00","message":"SUCCESS (24.87s): https://digishop.vnpt.vn/seller/31dd1631 -> https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:28:44+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/55043339","time":"2026-11-30T10:28:49+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:28:50+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/55043339"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:28:54+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:28:57+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070","time":"2026-11-30T10:29:04+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:29:04+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:29:07+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/55043339","target":"https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070","duration":26412,"time":"2026-11-30T10:29:15+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:29:15+07:00","message":"SUCCESS (26.412s): https://digishop.vnpt.vn/seller/55043339 -> https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:29:16+07:00","message":"Nghỉ 8s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/181f553b","time":"2026-11-30T10:29:25+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:29:25+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/181f553b"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:29:30+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:29:34+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126","time":"2026-11-30T10:29:40+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:29:40+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:29:42+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/181f553b","target":"https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126","duration":29630,"time":"2026-11-30T10:29:54+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:29:54+07:00","message":"SUCCESS (29.63s): https://digishop.vnpt.vn/seller/181f553b -> https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126"}
+{"level":"info","service":"autoclick","cycle":113,"time":"2026-11-30T10:29:54+07:00","message":"Cycle completed"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:29:55+07:00","message":"Nghỉ 78s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/864c764aZ","time":"2026-11-30T10:31:13+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:31:14+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/864c764aZ"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:31:19+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:31:22+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/vip-max/4925","time":"2026-11-30T10:31:29+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:31:29+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/vip-max/4925"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:31:31+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/864c764aZ","target":"https://digishop.vnpt.vn/internet-tv/vip-max/4925","duration":25009,"time":"2026-11-30T10:31:38+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:31:38+07:00","message":"SUCCESS (25.009s): https://digishop.vnpt.vn/seller/864c764aZ -> https://digishop.vnpt.vn/internet-tv/vip-max/4925"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:31:39+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c240a6f3","time":"2026-11-30T10:31:45+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:31:46+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c240a6f3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:31:50+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:31:54+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126","time":"2026-11-30T10:32:04+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:32:04+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:32:06+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c240a6f3","target":"https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126","duration":31480,"time":"2026-11-30T10:32:16+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:32:16+07:00","message":"SUCCESS (31.48s): https://digishop.vnpt.vn/seller/c240a6f3 -> https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:32:17+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/56fc4c2f","time":"2026-11-30T10:32:24+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:32:24+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/56fc4c2f"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:32:28+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:32:32+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/vip-lite/4747","time":"2026-11-30T10:32:40+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:32:41+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/vip-lite/4747"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:32:42+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/56fc4c2f","target":"https://digishop.vnpt.vn/internet-tv/vip-lite/4747","duration":26334,"time":"2026-11-30T10:32:50+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:32:50+07:00","message":"SUCCESS (26.334s): https://digishop.vnpt.vn/seller/56fc4c2f -> https://digishop.vnpt.vn/internet-tv/vip-lite/4747"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:32:51+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9d7f37c3","time":"2026-11-30T10:32:58+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:32:59+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9d7f37c3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:33:03+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:33:07+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098","time":"2026-11-30T10:33:17+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:33:18+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:33:19+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9d7f37c3","target":"https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098","duration":28087,"time":"2026-11-30T10:33:26+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:33:26+07:00","message":"SUCCESS (28.087s): https://digishop.vnpt.vn/seller/9d7f37c3 -> https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:33:27+07:00","message":"Nghỉ 8s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/91c81458","time":"2026-11-30T10:33:36+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:33:36+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/91c81458"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:33:44+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:33:48+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-dinh/4282","time":"2026-11-30T10:33:59+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:33:59+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-dinh/4282"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:34:01+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/91c81458","target":"https://digishop.vnpt.vn/internet-tv/home-dinh/4282","duration":34709,"time":"2026-11-30T10:34:10+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:34:10+07:00","message":"SUCCESS (34.709s): https://digishop.vnpt.vn/seller/91c81458 -> https://digishop.vnpt.vn/internet-tv/home-dinh/4282"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:34:11+07:00","message":"Nghỉ 8s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9cfb3cd2","time":"2026-11-30T10:34:20+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:34:20+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9cfb3cd2"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:34:24+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:34:28+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-dinh/4282","time":"2026-11-30T10:34:38+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:34:38+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-dinh/4282"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:34:40+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9cfb3cd2","target":"https://digishop.vnpt.vn/internet-tv/home-dinh/4282","duration":32119,"time":"2026-11-30T10:34:51+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:34:51+07:00","message":"SUCCESS (32.119s): https://digishop.vnpt.vn/seller/9cfb3cd2 -> https://digishop.vnpt.vn/internet-tv/home-dinh/4282"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:34:52+07:00","message":"Nghỉ 10s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c5da3fcc","time":"2026-11-30T10:35:03+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:35:03+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c5da3fcc"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:35:08+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:35:12+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098","time":"2026-11-30T10:35:22+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:35:22+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:35:24+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c5da3fcc","target":"https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098","duration":33068,"time":"2026-11-30T10:35:35+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:35:36+07:00","message":"SUCCESS (33.068s): https://digishop.vnpt.vn/seller/c5da3fcc -> https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:35:37+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/31dd1631","time":"2026-11-30T10:35:43+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:35:43+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/31dd1631"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:35:44+07:00","message":"Chờ 5s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:35:49+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-3/5440","time":"2026-11-30T10:35:56+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:35:56+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-3/5440"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:36:04+07:00","message":"Chờ 5s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/31dd1631","target":"https://digishop.vnpt.vn/internet-tv/hometv-3/5440","duration":34604,"time":"2026-11-30T10:36:16+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:36:17+07:00","message":"SUCCESS (34.604s): https://digishop.vnpt.vn/seller/31dd1631 -> https://digishop.vnpt.vn/internet-tv/hometv-3/5440"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:36:18+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/55043339","time":"2026-11-30T10:36:24+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:36:24+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/55043339"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:36:28+07:00","message":"Chờ 5s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:36:34+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/mytv-film/4106","time":"2026-11-30T10:36:43+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:36:44+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-film/4106"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:36:46+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/55043339","target":"https://digishop.vnpt.vn/internet-tv/mytv-film/4106","duration":29320,"time":"2026-11-30T10:36:52+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:36:53+07:00","message":"SUCCESS (29.32s): https://digishop.vnpt.vn/seller/55043339 -> https://digishop.vnpt.vn/internet-tv/mytv-film/4106"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:36:54+07:00","message":"Nghỉ 10s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/181f553b","time":"2026-11-30T10:37:05+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:37:05+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/181f553b"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:37:10+07:00","message":"Chờ 4s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:37:14+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-1/5066","time":"2026-11-30T10:37:20+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:37:21+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-1/5066"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:37:22+07:00","message":"Chờ 4s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/181f553b","target":"https://digishop.vnpt.vn/internet-tv/home-1/5066","duration":29550,"time":"2026-11-30T10:37:34+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:37:34+07:00","message":"SUCCESS (29.55s): https://digishop.vnpt.vn/seller/181f553b -> https://digishop.vnpt.vn/internet-tv/home-1/5066"}
+{"level":"info","service":"autoclick","cycle":114,"time":"2026-11-30T10:37:35+07:00","message":"Cycle completed"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:37:35+07:00","message":"Nghỉ 78s..."}
+{"level":"warn","service":"autoclick","time":"2026-11-30T10:38:33+07:00","message":"runLoop exiting: stop signal received"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:42:07+07:00","message":"Received shutdown signal"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:42:07+07:00","message":"Shutting down application..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:42:07+07:00","message":"Shutting down application..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:42:31+07:00","message":"Starting Affiliate Click Bot"}
+{"level":"info","service":"autoclick","port":8084,"time":"2026-11-30T10:42:32+07:00","message":"Web UI server started"}
+{"level":"info","service":"autoclick","start_index":0,"cycle":114,"time":"2026-11-30T10:42:34+07:00","message":"Resuming campaign"}
+{"level":"info","service":"autoclick","startIdx":0,"cycleCount":114,"time":"2026-11-30T10:42:34+07:00","message":"runLoop started"}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/864c764aZ","time":"2026-11-30T10:42:39+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:42:39+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/864c764aZ"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:42:43+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:42:46+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/mytv-film/4106","time":"2026-11-30T10:42:54+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:42:54+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-film/4106"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:42:56+07:00","message":"Chờ 2s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/864c764aZ","target":"https://digishop.vnpt.vn/internet-tv/mytv-film/4106","duration":26922,"time":"2026-11-30T10:43:01+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:43:01+07:00","message":"SUCCESS (26.922s): https://digishop.vnpt.vn/seller/864c764aZ -> https://digishop.vnpt.vn/internet-tv/mytv-film/4106"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:43:02+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c240a6f3","time":"2026-11-30T10:43:08+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:43:08+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c240a6f3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:43:12+07:00","message":"Chờ 2s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:43:14+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070","time":"2026-11-30T10:43:24+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:43:25+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:43:26+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c240a6f3","target":"https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070","duration":24749,"time":"2026-11-30T10:43:31+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:43:32+07:00","message":"SUCCESS (24.749s): https://digishop.vnpt.vn/seller/c240a6f3 -> https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:43:32+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/56fc4c2f","time":"2026-11-30T10:43:42+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:43:42+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/56fc4c2f"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:43:46+07:00","message":"Chờ 2s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:43:48+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/vip-lite/4747","time":"2026-11-30T10:43:55+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:43:55+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/vip-lite/4747"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:43:58+07:00","message":"Chờ 2s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/56fc4c2f","target":"https://digishop.vnpt.vn/internet-tv/vip-lite/4747","duration":24701,"time":"2026-11-30T10:44:03+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:44:03+07:00","message":"SUCCESS (24.701s): https://digishop.vnpt.vn/seller/56fc4c2f -> https://digishop.vnpt.vn/internet-tv/vip-lite/4747"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:44:04+07:00","message":"Nghỉ 4s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9d7f37c3","time":"2026-11-30T10:44:08+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:44:08+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9d7f37c3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:44:14+07:00","message":"Chờ 2s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:44:16+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-dinh/4282","time":"2026-11-30T10:44:19+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:44:19+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-dinh/4282"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:44:20+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9d7f37c3","target":"https://digishop.vnpt.vn/internet-tv/home-dinh/4282","duration":21933,"time":"2026-11-30T10:44:30+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:44:30+07:00","message":"SUCCESS (21.933s): https://digishop.vnpt.vn/seller/9d7f37c3 -> https://digishop.vnpt.vn/internet-tv/home-dinh/4282"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:44:30+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/91c81458","time":"2026-11-30T10:44:36+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:44:36+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/91c81458"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:44:40+07:00","message":"Chờ 2s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:44:42+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/vip-lite/4747","time":"2026-11-30T10:44:45+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:44:46+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/vip-lite/4747"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:44:47+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/91c81458","target":"https://digishop.vnpt.vn/internet-tv/vip-lite/4747","duration":18694,"time":"2026-11-30T10:44:54+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:44:54+07:00","message":"SUCCESS (18.694s): https://digishop.vnpt.vn/seller/91c81458 -> https://digishop.vnpt.vn/internet-tv/vip-lite/4747"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:44:55+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9cfb3cd2","time":"2026-11-30T10:45:02+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:45:02+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9cfb3cd2"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:45:05+07:00","message":"Chờ 2s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:45:07+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-1-2-mesh/5428","time":"2026-11-30T10:45:16+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:45:16+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-1-2-mesh/5428"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:45:19+07:00","message":"Chờ 2s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9cfb3cd2","target":"https://digishop.vnpt.vn/internet-tv/home-1-2-mesh/5428","duration":26477,"time":"2026-11-30T10:45:27+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:45:27+07:00","message":"SUCCESS (26.477s): https://digishop.vnpt.vn/seller/9cfb3cd2 -> https://digishop.vnpt.vn/internet-tv/home-1-2-mesh/5428"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:45:28+07:00","message":"Nghỉ 3s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c5da3fcc","time":"2026-11-30T10:45:32+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:45:32+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c5da3fcc"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:45:36+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:45:39+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-dinh/4282","time":"2026-11-30T10:45:50+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:45:50+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-dinh/4282"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:45:52+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c5da3fcc","target":"https://digishop.vnpt.vn/internet-tv/home-dinh/4282","duration":31551,"time":"2026-11-30T10:46:03+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:46:03+07:00","message":"SUCCESS (31.551s): https://digishop.vnpt.vn/seller/c5da3fcc -> https://digishop.vnpt.vn/internet-tv/home-dinh/4282"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:46:03+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/31dd1631","time":"2026-11-30T10:46:09+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:46:09+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/31dd1631"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:46:10+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:46:13+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-cam-1/5118","time":"2026-11-30T10:46:23+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:46:23+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-cam-1/5118"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:46:27+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/31dd1631","target":"https://digishop.vnpt.vn/internet-tv/home-cam-1/5118","duration":26788,"time":"2026-11-30T10:46:35+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:46:35+07:00","message":"SUCCESS (26.788s): https://digishop.vnpt.vn/seller/31dd1631 -> https://digishop.vnpt.vn/internet-tv/home-cam-1/5118"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:46:36+07:00","message":"Nghỉ 4s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/55043339","time":"2026-11-30T10:46:41+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:46:41+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/55043339"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:46:43+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:46:47+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435","time":"2026-11-30T10:46:55+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:46:55+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:46:58+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/55043339","target":"https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435","duration":28477,"time":"2026-11-30T10:47:09+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:47:09+07:00","message":"SUCCESS (28.477s): https://digishop.vnpt.vn/seller/55043339 -> https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:47:09+07:00","message":"Nghỉ 3s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/181f553b","time":"2026-11-30T10:47:13+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:47:13+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/181f553b"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:47:17+07:00","message":"Chờ 2s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:47:19+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/mytv-film/4106","time":"2026-11-30T10:47:33+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:47:33+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-film/4106"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:47:35+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/181f553b","target":"https://digishop.vnpt.vn/internet-tv/mytv-film/4106","duration":27149,"time":"2026-11-30T10:47:40+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:47:40+07:00","message":"SUCCESS (27.149s): https://digishop.vnpt.vn/seller/181f553b -> https://digishop.vnpt.vn/internet-tv/mytv-film/4106"}
+{"level":"info","service":"autoclick","cycle":115,"time":"2026-11-30T10:47:40+07:00","message":"Cycle completed"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:47:41+07:00","message":"Nghỉ 58s..."}
+{"level":"warn","service":"autoclick","time":"2026-11-30T10:48:11+07:00","message":"runLoop exiting: stop signal received"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:48:18+07:00","message":"Received shutdown signal"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:48:18+07:00","message":"Shutting down application..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:48:18+07:00","message":"Shutting down application..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:48:31+07:00","message":"Starting Affiliate Click Bot"}
+{"level":"info","service":"autoclick","port":8084,"time":"2026-11-30T10:48:32+07:00","message":"Web UI server started"}
+{"level":"info","service":"autoclick","start_index":0,"cycle":115,"time":"2026-11-30T10:48:34+07:00","message":"Resuming campaign"}
+{"level":"info","service":"autoclick","startIdx":0,"cycleCount":115,"time":"2026-11-30T10:48:34+07:00","message":"runLoop started"}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9d7f37c3","time":"2026-11-30T10:48:35+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:48:36+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9d7f37c3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:48:39+07:00","message":"Chờ 2s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:48:41+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/mytv-film/4106","time":"2026-11-30T10:48:52+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:48:52+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-film/4106"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:48:54+07:00","message":"Chờ 2s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9d7f37c3","target":"https://digishop.vnpt.vn/internet-tv/mytv-film/4106","duration":24107,"time":"2026-11-30T10:48:58+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:48:58+07:00","message":"SUCCESS (24.107s): https://digishop.vnpt.vn/seller/9d7f37c3 -> https://digishop.vnpt.vn/internet-tv/mytv-film/4106"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:48:59+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/91c81458","time":"2026-11-30T10:49:06+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:49:06+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/91c81458"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:49:11+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:49:14+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098","time":"2026-11-30T10:49:17+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:49:17+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:49:18+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/91c81458","target":"https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098","duration":23522,"time":"2026-11-30T10:49:28+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:49:29+07:00","message":"SUCCESS (23.522s): https://digishop.vnpt.vn/seller/91c81458 -> https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:49:29+07:00","message":"Nghỉ 3s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9cfb3cd2","time":"2026-11-30T10:49:33+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:49:33+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9cfb3cd2"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:49:41+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:49:44+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121","time":"2026-11-30T10:49:53+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:49:53+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:49:54+07:00","message":"Chờ 2s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9cfb3cd2","target":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121","duration":27198,"time":"2026-11-30T10:49:59+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:49:59+07:00","message":"SUCCESS (27.198s): https://digishop.vnpt.vn/seller/9cfb3cd2 -> https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:50:00+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c5da3fcc","time":"2026-11-30T10:50:07+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:50:07+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c5da3fcc"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:50:11+07:00","message":"Chờ 2s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:50:13+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-1/5089","time":"2026-11-30T10:50:25+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:50:25+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-1/5089"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:50:28+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c5da3fcc","target":"https://digishop.vnpt.vn/internet-tv/hometv-1/5089","duration":30439,"time":"2026-11-30T10:50:37+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:50:37+07:00","message":"SUCCESS (30.439s): https://digishop.vnpt.vn/seller/c5da3fcc -> https://digishop.vnpt.vn/internet-tv/hometv-1/5089"}
+{"level":"info","service":"autoclick","cycle":116,"time":"2026-11-30T10:50:37+07:00","message":"Cycle completed"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:50:37+07:00","message":"Nghỉ 42s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9d7f37c3","time":"2026-11-30T10:51:20+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:51:20+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9d7f37c3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:51:24+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:51:27+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-1/5089","time":"2026-11-30T10:51:30+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:51:30+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-1/5089"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:51:32+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9d7f37c3","target":"https://digishop.vnpt.vn/internet-tv/hometv-1/5089","duration":19203,"time":"2026-11-30T10:51:38+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:51:39+07:00","message":"SUCCESS (19.203s): https://digishop.vnpt.vn/seller/9d7f37c3 -> https://digishop.vnpt.vn/internet-tv/hometv-1/5089"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:51:39+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/91c81458","time":"2026-11-30T10:51:46+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:51:46+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/91c81458"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:51:50+07:00","message":"Chờ 2s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:51:52+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/vip-max/4925","time":"2026-11-30T10:51:59+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:51:59+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/vip-max/4925"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:52:04+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/91c81458","target":"https://digishop.vnpt.vn/internet-tv/vip-max/4925","duration":24561,"time":"2026-11-30T10:52:10+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:52:10+07:00","message":"SUCCESS (24.561s): https://digishop.vnpt.vn/seller/91c81458 -> https://digishop.vnpt.vn/internet-tv/vip-max/4925"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:52:11+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9cfb3cd2","time":"2026-11-30T10:52:21+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:52:21+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9cfb3cd2"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:52:25+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:52:28+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-1/5089","time":"2026-11-30T10:52:35+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:52:35+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-1/5089"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:52:38+07:00","message":"Chờ 2s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9cfb3cd2","target":"https://digishop.vnpt.vn/internet-tv/hometv-1/5089","duration":28874,"time":"2026-11-30T10:52:45+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:52:46+07:00","message":"SUCCESS (28.874s): https://digishop.vnpt.vn/seller/9cfb3cd2 -> https://digishop.vnpt.vn/internet-tv/hometv-1/5089"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:52:46+07:00","message":"Nghỉ 3s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c5da3fcc","time":"2026-11-30T10:52:51+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:52:51+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c5da3fcc"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:52:55+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:52:58+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121","time":"2026-11-30T10:53:03+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:53:03+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:53:05+07:00","message":"Chờ 2s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c5da3fcc","target":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121","duration":19574,"time":"2026-11-30T10:53:09+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:53:09+07:00","message":"SUCCESS (19.574s): https://digishop.vnpt.vn/seller/c5da3fcc -> https://digishop.vnpt.vn/internet-tv/mytv-flexi-1/4121"}
+{"level":"info","service":"autoclick","cycle":117,"time":"2026-11-30T10:53:10+07:00","message":"Cycle completed"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:53:10+07:00","message":"Nghỉ 49s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9d7f37c3","time":"2026-11-30T10:54:00+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:54:00+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9d7f37c3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:54:05+07:00","message":"Chờ 2s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:54:07+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-2/4104","time":"2026-11-30T10:54:11+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:54:11+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-flexi-2/4104"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:54:13+07:00","message":"Chờ 2s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9d7f37c3","target":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-2/4104","duration":18636,"time":"2026-11-30T10:54:18+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:54:18+07:00","message":"SUCCESS (18.636s): https://digishop.vnpt.vn/seller/9d7f37c3 -> https://digishop.vnpt.vn/internet-tv/mytv-flexi-2/4104"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:54:18+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/91c81458","time":"2026-11-30T10:54:24+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:54:24+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/91c81458"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:54:28+07:00","message":"Chờ 2s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:54:30+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-3/5440","time":"2026-11-30T10:54:34+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:54:34+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-3/5440"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:54:35+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/91c81458","target":"https://digishop.vnpt.vn/internet-tv/hometv-3/5440","duration":17009,"time":"2026-11-30T10:54:41+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:54:41+07:00","message":"SUCCESS (17.009s): https://digishop.vnpt.vn/seller/91c81458 -> https://digishop.vnpt.vn/internet-tv/hometv-3/5440"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:54:41+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9cfb3cd2","time":"2026-11-30T10:54:47+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:54:47+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9cfb3cd2"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:54:51+07:00","message":"Chờ 2s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:54:53+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-2/4104","time":"2026-11-30T10:54:59+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:54:59+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/mytv-flexi-2/4104"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:55:00+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9cfb3cd2","target":"https://digishop.vnpt.vn/internet-tv/mytv-flexi-2/4104","duration":22536,"time":"2026-11-30T10:55:09+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:55:09+07:00","message":"SUCCESS (22.536s): https://digishop.vnpt.vn/seller/9cfb3cd2 -> https://digishop.vnpt.vn/internet-tv/mytv-flexi-2/4104"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:55:10+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c5da3fcc","time":"2026-11-30T10:55:16+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:55:16+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c5da3fcc"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:55:20+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:55:23+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-1/5066","time":"2026-11-30T10:55:33+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:55:33+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-1/5066"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:55:34+07:00","message":"Chờ 2s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c5da3fcc","target":"https://digishop.vnpt.vn/internet-tv/home-1/5066","duration":23781,"time":"2026-11-30T10:55:39+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:55:39+07:00","message":"SUCCESS (23.781s): https://digishop.vnpt.vn/seller/c5da3fcc -> https://digishop.vnpt.vn/internet-tv/home-1/5066"}
+{"level":"info","service":"autoclick","cycle":118,"time":"2026-11-30T10:55:40+07:00","message":"Cycle completed"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:55:40+07:00","message":"Nghỉ 37s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9d7f37c3","time":"2026-11-30T10:56:18+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:56:18+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9d7f37c3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:56:24+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:56:27+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098","time":"2026-11-30T10:56:38+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:56:38+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:56:40+07:00","message":"Chờ 2s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9d7f37c3","target":"https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098","duration":27721,"time":"2026-11-30T10:56:44+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:56:45+07:00","message":"SUCCESS (27.721s): https://digishop.vnpt.vn/seller/9d7f37c3 -> https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:56:46+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/91c81458","time":"2026-11-30T10:56:52+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:56:52+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/91c81458"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:56:56+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:56:59+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-cam-2/5170","time":"2026-11-30T10:57:03+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:57:04+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-cam-2/5170"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:57:05+07:00","message":"Chờ 2s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/91c81458","target":"https://digishop.vnpt.vn/internet-tv/home-cam-2/5170","duration":22643,"time":"2026-11-30T10:57:14+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:57:14+07:00","message":"SUCCESS (22.643s): https://digishop.vnpt.vn/seller/91c81458 -> https://digishop.vnpt.vn/internet-tv/home-cam-2/5170"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:57:15+07:00","message":"Nghỉ 3s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9cfb3cd2","time":"2026-11-30T10:57:19+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:57:19+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9cfb3cd2"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:57:23+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:57:27+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435","time":"2026-11-30T10:57:38+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:57:38+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:57:40+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9cfb3cd2","target":"https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435","duration":30226,"time":"2026-11-30T10:57:49+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:57:49+07:00","message":"SUCCESS (30.226s): https://digishop.vnpt.vn/seller/9cfb3cd2 -> https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:57:50+07:00","message":"Nghỉ 4s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c5da3fcc","time":"2026-11-30T10:57:56+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:57:56+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c5da3fcc"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:58:04+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:58:07+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-cam-1/5118","time":"2026-11-30T10:58:15+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:58:15+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-cam-1/5118"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:58:16+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c5da3fcc","target":"https://digishop.vnpt.vn/internet-tv/home-cam-1/5118","duration":31450,"time":"2026-11-30T10:58:26+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:58:26+07:00","message":"SUCCESS (31.45s): https://digishop.vnpt.vn/seller/c5da3fcc -> https://digishop.vnpt.vn/internet-tv/home-cam-1/5118"}
+{"level":"info","service":"autoclick","cycle":119,"time":"2026-11-30T10:58:27+07:00","message":"Cycle completed"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:58:27+07:00","message":"Nghỉ 59s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9d7f37c3","time":"2026-11-30T10:59:28+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:59:29+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9d7f37c3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:59:35+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:59:39+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-1/5066","time":"2026-11-30T10:59:48+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:59:48+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-1/5066"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:59:50+07:00","message":"Chờ 2s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9d7f37c3","target":"https://digishop.vnpt.vn/internet-tv/home-1/5066","duration":30953,"time":"2026-11-30T10:59:57+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:59:58+07:00","message":"SUCCESS (30.953s): https://digishop.vnpt.vn/seller/9d7f37c3 -> https://digishop.vnpt.vn/internet-tv/home-1/5066"}
+{"level":"info","service":"autoclick","time":"2026-11-30T10:59:58+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/91c81458","time":"2026-11-30T11:00:05+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:00:06+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/91c81458"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:00:10+07:00","message":"Chờ 2s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:00:12+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098","time":"2026-11-30T11:00:23+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:00:23+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:00:25+07:00","message":"Chờ 2s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/91c81458","target":"https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098","duration":28276,"time":"2026-11-30T11:00:33+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:00:33+07:00","message":"SUCCESS (28.276s): https://digishop.vnpt.vn/seller/91c81458 -> https://digishop.vnpt.vn/internet-tv/hometv-1-mesh/5098"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:00:34+07:00","message":"Nghỉ 4s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9cfb3cd2","time":"2026-11-30T11:00:39+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:00:39+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9cfb3cd2"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:00:42+07:00","message":"Chờ 2s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:00:44+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070","time":"2026-11-30T11:00:48+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:00:48+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:00:50+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9cfb3cd2","target":"https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070","duration":20224,"time":"2026-11-30T11:00:58+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:00:59+07:00","message":"SUCCESS (20.224s): https://digishop.vnpt.vn/seller/9cfb3cd2 -> https://digishop.vnpt.vn/internet-tv/home-1-mesh/5070"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:01:00+07:00","message":"Nghỉ 3s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c5da3fcc","time":"2026-11-30T11:01:04+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:01:04+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c5da3fcc"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:01:08+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:01:12+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-1-2-mesh/5428","time":"2026-11-30T11:01:20+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:01:20+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-1-2-mesh/5428"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:01:22+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c5da3fcc","target":"https://digishop.vnpt.vn/internet-tv/home-1-2-mesh/5428","duration":27209,"time":"2026-11-30T11:01:30+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:01:31+07:00","message":"SUCCESS (27.209s): https://digishop.vnpt.vn/seller/c5da3fcc -> https://digishop.vnpt.vn/internet-tv/home-1-2-mesh/5428"}
+{"level":"info","service":"autoclick","cycle":120,"time":"2026-11-30T11:01:31+07:00","message":"Cycle completed"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:01:32+07:00","message":"Nghỉ 58s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9d7f37c3","time":"2026-11-30T11:02:34+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:02:35+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9d7f37c3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:02:40+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:02:43+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/vip/4321","time":"2026-11-30T11:02:47+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:02:48+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/vip/4321"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:02:52+07:00","message":"Chờ 2s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9d7f37c3","target":"https://digishop.vnpt.vn/internet-tv/vip/4321","duration":31333,"time":"2026-11-30T11:03:01+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:03:02+07:00","message":"SUCCESS (31.333s): https://digishop.vnpt.vn/seller/9d7f37c3 -> https://digishop.vnpt.vn/internet-tv/vip/4321"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:03:03+07:00","message":"Nghỉ 3s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/91c81458","time":"2026-11-30T11:03:07+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:03:07+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/91c81458"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:03:11+07:00","message":"Chờ 2s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:03:13+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-cam-2/5170","time":"2026-11-30T11:03:16+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:03:17+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-cam-2/5170"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:03:18+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/91c81458","target":"https://digishop.vnpt.vn/internet-tv/home-cam-2/5170","duration":18239,"time":"2026-11-30T11:03:24+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:03:25+07:00","message":"SUCCESS (18.239s): https://digishop.vnpt.vn/seller/91c81458 -> https://digishop.vnpt.vn/internet-tv/home-cam-2/5170"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:03:26+07:00","message":"Nghỉ 5s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9cfb3cd2","time":"2026-11-30T11:03:32+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:03:32+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9cfb3cd2"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:03:36+07:00","message":"Chờ 2s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:03:39+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435","time":"2026-11-30T11:03:42+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:03:43+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:03:45+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9cfb3cd2","target":"https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435","duration":21047,"time":"2026-11-30T11:03:52+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:03:52+07:00","message":"SUCCESS (21.047s): https://digishop.vnpt.vn/seller/9cfb3cd2 -> https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:03:54+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/c5da3fcc","time":"2026-11-30T11:04:00+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:04:01+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/c5da3fcc"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:04:09+07:00","message":"Chờ 3s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:04:12+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/vip-lite/4747","time":"2026-11-30T11:04:16+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:04:17+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/vip-lite/4747"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:04:19+07:00","message":"Chờ 2s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/c5da3fcc","target":"https://digishop.vnpt.vn/internet-tv/vip-lite/4747","duration":24235,"time":"2026-11-30T11:04:24+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:04:25+07:00","message":"SUCCESS (24.235s): https://digishop.vnpt.vn/seller/c5da3fcc -> https://digishop.vnpt.vn/internet-tv/vip-lite/4747"}
+{"level":"info","service":"autoclick","cycle":121,"time":"2026-11-30T11:04:25+07:00","message":"Cycle completed"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:04:26+07:00","message":"Nghỉ 40s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/9d7f37c3","time":"2026-11-30T11:05:07+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:05:07+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/9d7f37c3"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:05:12+07:00","message":"Chờ 2s để tải trang..."}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:05:15+07:00","message":"Thực hiện cuộn & rê chuột ngẫu nhiên..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/internet-tv/hometv-3/5440","time":"2026-11-30T11:05:18+07:00","message":"Opening target product"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:05:18+07:00","message":"Mở link sản phẩm ngẫu nhiên: https://digishop.vnpt.vn/internet-tv/hometv-3/5440"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:05:20+07:00","message":"Chờ 3s để tải trang sản phẩm..."}
+{"level":"info","service":"autoclick","affiliate":"https://digishop.vnpt.vn/seller/9d7f37c3","target":"https://digishop.vnpt.vn/internet-tv/hometv-3/5440","duration":23956,"time":"2026-11-30T11:05:30+07:00","message":"SUCCESS"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:05:30+07:00","message":"SUCCESS (23.956s): https://digishop.vnpt.vn/seller/9d7f37c3 -> https://digishop.vnpt.vn/internet-tv/hometv-3/5440"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:05:32+07:00","message":"Nghỉ 6s..."}
+{"level":"info","service":"autoclick","url":"https://digishop.vnpt.vn/seller/91c81458","time":"2026-11-30T11:05:40+07:00","message":"Opening affiliate link"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:05:40+07:00","message":"Mở link affiliate: https://digishop.vnpt.vn/seller/91c81458"}
+{"level":"info","service":"autoclick","time":"2026-11-30T11:05:46+07:00","message":"Chờ 3s để tải trang..."}

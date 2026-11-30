@@ -1,0 +1,13 @@
+{
+  "current_affiliate_index": 2,
+  "cycle_count": 34,
+  "total_clicks": 74,
+  "total_errors": 0,
+  "last_cycle_start": "2026-11-30T09:43:54.8069801+07:00",
+  "last_update": "2026-11-30T10:18:05.3844217+07:00",
+  "is_running": true,
+  "status": "running",
+  "current_affiliate_url": "https://digishop.vnpt.vn/seller/56fc4c2f",
+  "current_product_url": "https://digishop.vnpt.vn/internet-tv/vip-max/4925",
+  "next_action_at": "2026-11-30T10:10:25.5771431+07:00"
+}

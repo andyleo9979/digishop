@@ -1,13 +1,13 @@
 {
-  "current_affiliate_index": 6,
-  "cycle_count": 90,
-  "total_clicks": 213,
+  "current_affiliate_index": 1,
+  "cycle_count": 121,
+  "total_clicks": 283,
   "total_errors": 13,
-  "last_cycle_start": "2026-11-28T14:46:21.1984922+07:00",
-  "last_update": "2026-11-28T14:51:02.1343381+07:00",
-  "is_running": false,
-  "status": "idle",
-  "current_affiliate_url": "https://digishop.vnpt.vn/seller/c5da3fcc",
-  "current_product_url": "https://digishop.vnpt.vn/internet-tv/home-cam-1-mesh/5435",
-  "next_action_at": "2026-11-28T14:51:07.1343381+07:00"
+  "last_cycle_start": "2026-11-30T11:04:25.6359422+07:00",
+  "last_update": "2026-11-30T11:05:45.5263425+07:00",
+  "is_running": true,
+  "status": "running",
+  "current_affiliate_url": "https://digishop.vnpt.vn/seller/91c81458",
+  "current_product_url": "https://digishop.vnpt.vn/internet-tv/vip-max/4925",
+  "next_action_at": "2026-11-30T11:05:41.2064875+07:00"
 }
