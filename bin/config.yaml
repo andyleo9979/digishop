@@ -1,8 +1,14 @@
 affiliate_urls:
+    - https://digishop.vnpt.vn/seller/864c764aZ
+    - https://digishop.vnpt.vn/seller/c240a6f3
+    - https://digishop.vnpt.vn/seller/56fc4c2f
     - https://digishop.vnpt.vn/seller/9d7f37c3
     - https://digishop.vnpt.vn/seller/91c81458
     - https://digishop.vnpt.vn/seller/9cfb3cd2
     - https://digishop.vnpt.vn/seller/c5da3fcc
+    - https://digishop.vnpt.vn/seller/31dd1631
+    - https://digishop.vnpt.vn/seller/55043339
+    - https://digishop.vnpt.vn/seller/181f553b
 target_urls:
     - https://digishop.vnpt.vn/internet-tv/home-sanh-2/4126
     - https://digishop.vnpt.vn/internet-tv/home-dinh/4282
@@ -29,16 +35,16 @@ schedule:
     active_end_min: 0
     timezone: Asia/Ho_Chi_Minh
 timing:
-    affiliate_wait_min_sec: 2
-    affiliate_wait_max_sec: 3
+    affiliate_wait_min_sec: 1
+    affiliate_wait_max_sec: 2
     action_steps_min: 1
     action_steps_max: 3
-    target_wait_min_sec: 2
-    target_wait_max_sec: 3
-    between_link_min_sec: 3
-    between_link_max_sec: 6
-    cycle_cooldown_min_sec: 30
-    cycle_cooldown_max_sec: 60
+    target_wait_min_sec: 1
+    target_wait_max_sec: 2
+    between_link_min_sec: 1
+    between_link_max_sec: 3
+    cycle_cooldown_min_sec: 5
+    cycle_cooldown_max_sec: 10
 browser:
     headless: true
     browser_type: chromium
@@ -54,5 +60,5 @@ logging:
     compress: true
 web_ui:
     enabled: true
-    port: 8084
+    port: 8085
     host: 127.0.0.1

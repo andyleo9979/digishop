@@ -24,7 +24,7 @@ func (t *TrayApp) watchConfig(cfgPath, envPath string) {
             case ev := <-watcher.Events:
                 if ev.Op&(fsnotify.Write|fsnotify.Create) != 0 {
                     if debounceTimer == nil {
-                        debounceTimer = time.NewTimer(400 * time.Millisecond)
+                        debounceTimer = time.NewTimer(300 * time.Millisecond)
                         timerCh = debounceTimer.C
                     } else {
                         debounceTimer.Reset(400 * time.Millisecond)

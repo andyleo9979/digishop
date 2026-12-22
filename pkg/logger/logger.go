@@ -63,8 +63,11 @@ func Init(cfg LoggerConfig, hook LogHook) *Logger {
 			// Ensure log directory exists
 			os.MkdirAll(filepath.Dir(cfg.File), 0755)
 			
-			// Use plain JSON writer for file to preserve UTF-8 Vietnamese characters
-			output = io.MultiWriter(output, logFile)
+			// Use plain JSON writer for file to preserve UTF-8 Vietnamese characters.
+			// File writer goes FIRST: with -H=windowsgui os.Stdout is an invalid
+			// handle, and MultiWriter aborts on the first error, which previously
+			// blocked the file from ever receiving log entries.
+			output = io.MultiWriter(logFile, output)
 		}
 		
 		level, err := zerolog.ParseLevel(cfg.Level)

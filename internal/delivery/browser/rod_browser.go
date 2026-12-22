@@ -10,6 +10,8 @@ import (
 	"os/exec"
 	"path/filepath"
 	"runtime"
+	"strconv"
+	"strings"
 	"time"
 
 	"github.com/go-rod/rod"
@@ -21,6 +23,36 @@ type RodBrowser struct {
 	tempDir  string
 	headless bool
 	cmd      *exec.Cmd
+}
+
+// CleanupOrphanedBrowsers kills leftover Chrome/Edge processes from previous
+// runs whose command line carries the bot's temp profile marker
+// ("autoclick-profile-"). It never touches the user's own browser, because
+// only processes launched with the bot's --user-data-dir are selected.
+// It also removes stale temp profile directories. Best effort: errors ignored.
+func CleanupOrphanedBrowsers() {
+	if runtime.GOOS != "windows" {
+		return
+	}
+	probe, err := exec.Command("powershell", "-NoProfile", "-NonInteractive", "-Command",
+		`Get-CimInstance Win32_Process -Filter "Name='chrome.exe' or Name='msedge.exe'" | Where-Object { $_.CommandLine -match 'autoclick-profile-' } | ForEach-Object { $_.ProcessId }`).Output()
+	if err == nil {
+		for _, line := range strings.Split(string(probe), "\n") {
+			pid := strings.TrimSpace(line)
+			if n, err := strconv.Atoi(pid); err == nil && n > 0 {
+				_ = exec.Command("taskkill", "/F", "/PID", strconv.Itoa(n), "/T").Run()
+			}
+		}
+	}
+	// Remove stale temp profile dirs left by killed runs (best effort: a dir
+	// still in use cannot be removed and is silently skipped).
+	if entries, err := os.ReadDir(os.TempDir()); err == nil {
+		for _, e := range entries {
+			if e.IsDir() && strings.HasPrefix(e.Name(), "autoclick-profile-") {
+				_ = os.RemoveAll(filepath.Join(os.TempDir(), e.Name()))
+			}
+		}
+	}
 }
 
 func NewRodBrowser(headless bool) (*RodBrowser, error) {

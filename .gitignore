@@ -1,0 +1,9 @@
+# Build artifacts
+bin/*.zip
+bin/autoclick-console.exe
+*.bak
+
+# Runtime logs and state (regenerated at runtime)
+bin/logs/
+bin/data/state.json
+bin/crash.log

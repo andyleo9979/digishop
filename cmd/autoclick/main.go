@@ -1,4 +1,4 @@
-//go:build windows
+﻿//go:build windows
 // +build windows
 
 package main
@@ -18,12 +18,15 @@ import (
 	"path/filepath"
 	"reflect"
 	"runtime"
+	"runtime/debug"
 	"strconv"
 	"syscall"
+	"unsafe"
 	"time"
 	_ "time/tzdata" // Embed timezone database for Windows (critical for scheduler)
 
 	"autoclick/internal/domain"
+	_ "autoclick/internal/delivery/browser" // CleanupOrphanedBrowsers side-effect import (temp-disabled call)
 	"autoclick/internal/usecase"
 	"autoclick/pkg/config"
 	"autoclick/pkg/logger"
@@ -80,19 +83,89 @@ func findConfigDir() string {
 	return filepath.Dir(exePath)
 }
 
+// appLog is the package-level logger used by RecoverGoroutine, because some
+// call sites (package-level funcs like updateTrayStatus) have no logger param.
+var appLog *logger.Logger
+
+// RecoverGoroutine turns a panicking goroutine into a logged error instead of
+// a process crash. Usage: defer RecoverGoroutine("watchdog") as the first
+// statement of any goroutine. With -H=windowsgui there is no stderr, so an
+// unrecovered panic would kill the app silently - never allow that.
+func RecoverGoroutine(name string) {
+	if r := recover(); r != nil {
+		msg := fmt.Sprintf("PANIC recovered in goroutine %q: %v\n%s", name, r, debug.Stack())
+		if appLog != nil {
+			appLog.Error().Msg(msg)
+			return
+		}
+		fmt.Fprintln(os.Stderr, msg)
+	}
+}
+
+// acquireSingleInstance reports whether this process may run (i.e. it is the
+// first bot instance). A named mutex is held for the process lifetime; if a
+// second instance starts (user double-launch or the scheduled-task
+// auto-restart firing while the bot is already running) it exits immediately
+// and silently — the running instance owns the tray, Web UI and campaign.
+func acquireSingleInstance() bool {
+	kernel32 := syscall.NewLazyDLL("kernel32.dll")
+	procCreateMutex := kernel32.NewProc("CreateMutexW")
+	name, err := syscall.UTF16PtrFromString("Global\\AutoclickBotSingleInstance")
+	if err != nil {
+		return true // cannot build the name — don't block startup
+	}
+	r1, _, errCode := procCreateMutex.Call(0, 0, uintptr(unsafe.Pointer(name)))
+	if r1 == 0 {
+		return true // mutex creation failed — allow startup rather than die
+	}
+	if errCode == syscall.Errno(183) { // ERROR_ALREADY_EXISTS
+		return false
+	}
+	return true
+}
+
 func main() {
+	// Single-instance guard: only one bot may click at a time. Required for
+	// the scheduled-task auto-restart (which fires every few minutes) so a
+	// second instance never starts a second campaign / spawns extra Chrome.
+	if !acquireSingleInstance() {
+		os.Exit(0)
+	}
+
 	// Get config directory
 	baseDir := findConfigDir()
-	
+
+	// Ensure directories exist
+	os.MkdirAll(filepath.Join(baseDir, "data"), 0755)
+	os.MkdirAll(filepath.Join(baseDir, "logs"), 0755)
+
+	// With -H=windowsgui there is no console: the OS-level std handles are
+	// invalid. Point fd 1 / fd 2 at a real file so that even Go RUNTIME panic
+	// output (which writes to fd 2 directly via WriteFile(-12), bypassing the
+	// os.Stderr variable) is captured in crash.log. SetStdHandle must be used
+	// because the runtime's write path re-resolves fd 1/2 through GetStdHandle.
+	if f, err := os.OpenFile(filepath.Join(baseDir, "logs", "crash.log"), os.O_CREATE|os.O_WRONLY|os.O_APPEND, 0644); err == nil {
+		os.Stdout = f
+		os.Stderr = f
+		// Go 1.26 removed syscall.SetStdHandle; call kernel32 directly so the
+		// Go runtime's own write path (WriteFile(-11/-12) → GetStdHandle) sees
+		// the real file handle and runtime panic output lands in crash.log.
+		kernel32 := syscall.NewLazyDLL("kernel32.dll")
+		procSetStdHandle := kernel32.NewProc("SetStdHandle")
+		h := syscall.Handle(f.Fd())
+		procSetStdHandle.Call(uintptr(0xFFFFFFF5), uintptr(h)) // -11 = STD_OUTPUT_HANDLE
+		procSetStdHandle.Call(uintptr(0xFFFFFFF4), uintptr(h)) // -12 = STD_ERROR_HANDLE
+	} else if nul, err2 := os.OpenFile(os.DevNull, os.O_WRONLY, 0); err2 == nil {
+		// Fallback: at least make writes to std handles safe.
+		os.Stdout = nul
+		os.Stderr = nul
+	}
+
 	// Config file paths
 	configPath = filepath.Join(baseDir, "config.yaml")
 	envPath = filepath.Join(baseDir, ".env")
 	statePath = filepath.Join(baseDir, "data", "state.json")
 	logPath = filepath.Join(baseDir, "logs", "autoclick.log")
-	
-	// Ensure directories exist
-	os.MkdirAll(filepath.Join(baseDir, "data"), 0755)
-	os.MkdirAll(filepath.Join(baseDir, "logs"), 0755)
 	
 	// Load config
 	cfg, err := config.Load(configPath, envPath)
@@ -115,6 +188,16 @@ func main() {
 	log := logger.Init(logCfg, func(level string, message string) {
 		logHub.Add(level, message)
 	})
+	appLog = log
+
+	// Kill orphaned browser processes from previous runs (e.g. runs that were
+	// force-killed with taskkill /f /im autoclick.exe and never reached their
+	// browser Cleanup). Matches only the bot's own autoclick-profile-* dirs.
+	// TEMP-DISABLED for bisection: suspected taskkill /T tree-kill interaction
+	// with AUTOSTART-launched chrome.
+	// browser.CleanupOrphanedBrowsers()
+	// log.Info().Msg("Orphaned browser cleanup done")
+
 	log.Info().Msg("Starting Affiliate Click Bot")
 
 	// Create Fyne app
@@ -178,7 +261,7 @@ func main() {
 
 	// Setup system tray
 if desk, ok := fyneApp.(desktop.App); ok {
-    // Create log window for real‑time logs
+    // Create log window for realâ€‘time logs
     logBox := widget.NewMultiLineEntry()
     logBox.Wrapping = fyne.TextWrapWord
     logBox.Disable()
@@ -190,7 +273,7 @@ if desk, ok := fyneApp.(desktop.App); ok {
     campaign.SetCallbacks(
         func(s string) { updateTrayStatus(trayMenu, campaign, scheduler) },
         func(msg string) {
-            // Append to the multi‑line entry and refresh UI
+            // Append to the multiâ€‘line entry and refresh UI
             if logBox.Text == "" {
                 logBox.SetText(msg)
             } else {
@@ -203,29 +286,33 @@ if desk, ok := fyneApp.(desktop.App); ok {
 
     // Create tray menu with an item to show the live log window
     trayMenu = fyne.NewMenu("Affiliate Click Bot",
-        fyne.NewMenuItem("Trạng thái: Đang tải...", nil),
-        fyne.NewMenuItem("Thống kê: 0 click, 0 lỗi", nil),
+		fyne.NewMenuItem("Trạng thái: Đã dừng", nil),
+		fyne.NewMenuItem("Thống kê: 0 click, 0 lỗi", nil),
         fyne.NewMenuItemSeparator(),
-        fyne.NewMenuItem("▶ Bắt đầu", func() { startCampaign(campaign, log) }),
-        fyne.NewMenuItem("⏸ Tạm dừng", func() { pauseCampaign(campaign, log) }),
-        fyne.NewMenuItem("⏹ Dừng", func() { stopCampaign(campaign, log) }),
+		fyne.NewMenuItem("▶ Bắt đầu", func() { startCampaign(campaign, log) }),
+		fyne.NewMenuItem("⏸ Tạm dừng", func() { pauseCampaign(campaign, log) }),
+		fyne.NewMenuItem("⏹ Dừng", func() { stopCampaign(campaign, log) }),
         fyne.NewMenuItemSeparator(),
-        fyne.NewMenuItem("⚙ Cài đặt", func() { showSettings(fyneApp, cfg, log) }),
-        fyne.NewMenuItem("📋 Xem Log Real‑time", func() { logWindow.Show() }),
+		fyne.NewMenuItem("⚙ Cài đặt", func() { showSettings(fyneApp, cfg, log) }),
+		fyne.NewMenuItem("📜 Xem Log Real-time", func() { logWindow.Show() }),
         fyne.NewMenuItemSeparator(),
-        fyne.NewMenuItem("🌐 Mở Web UI", func() { openWebUI(cfg.WebUI.Port) }),
-        fyne.NewMenuItem("❌ Thoát", func() { go func() { shutdown(campaign, webServer, log); fyneApp.Quit() }() }),
+		fyne.NewMenuItem("🌐 Mở Web UI", func() { openWebUI(cfg.WebUI.Port) }),
+		fyne.NewMenuItem("❌ Thoát", func() { go func() { shutdown(campaign, webServer, log); fyneApp.Quit() }() }),
     )
 
-		// Set system tray menu and icon on the main UI thread once Fyne starts
+		// Set system tray menu and icon on the main UI thread once Fyne starts.
+		// Icon MUST be set BEFORE the menu: SetSystemTrayMenu triggers the systray
+		// bootstrap, which otherwise falls back to the default SVG app icon and
+		// logs "Failed to convert systray icon: image: unknown format".
 		fyneApp.Lifecycle().SetOnStarted(func() {
-			desk.SetSystemTrayMenu(trayMenu)
 			desk.SetSystemTrayIcon(loadVNPTIcon())
+			desk.SetSystemTrayMenu(trayMenu)
 			trayReady = true
 			// Initialize tray status immediately
 			updateTrayStatus(trayMenu, campaign, scheduler)
 			if cfg.Autostart {
 				go func() {
+					defer RecoverGoroutine("autostart")
 					time.Sleep(1500 * time.Millisecond)
 					startCampaign(campaign, log)
 				}()
@@ -235,8 +322,9 @@ if desk, ok := fyneApp.(desktop.App); ok {
 
 
 
-	// Start config watcher to auto‑reload when config.yaml or .env changes
+	// Start config watcher to autoâ€‘reload when config.yaml or .env changes
 	go func() {
+		defer RecoverGoroutine("config-watcher")
 		watcher, err := fsnotify.NewWatcher()
 		if err != nil {
 			log.Printf("fsnotify init failed: %v", err)
@@ -256,7 +344,7 @@ if desk, ok := fyneApp.(desktop.App); ok {
 			case ev := <-watcher.Events:
 				if ev.Op&(fsnotify.Write|fsnotify.Create) != 0 {
 					if debounceTimer == nil {
-						debounceTimer = time.NewTimer(400 * time.Millisecond)
+						debounceTimer = time.NewTimer(300 * time.Millisecond)
 						timerCh = debounceTimer.C
 					} else {
 						debounceTimer.Reset(400 * time.Millisecond)
@@ -318,7 +406,7 @@ if desk, ok := fyneApp.(desktop.App); ok {
 		}
 	}()
 
-	settingsWindow := fyneApp.NewWindow("Affiliate Click Bot - Cài đặt")
+	settingsWindow := fyneApp.NewWindow("Affiliate Click Bot - CÃ i Ä‘áº·t")
 	settingsWindow.Resize(fyne.NewSize(900, 700))
 	settingsWindow.SetCloseIntercept(func() {
 		settingsWindow.Hide()
@@ -333,6 +421,7 @@ if desk, ok := fyneApp.(desktop.App); ok {
 	sigCh := make(chan os.Signal, 1)
 	signal.Notify(sigCh, syscall.SIGINT, syscall.SIGTERM)
 	go func() {
+		defer RecoverGoroutine("signal-handler")
 		<-sigCh
 		log.Info().Msg("Received shutdown signal")
 		shutdown(campaign, webServer, log)
@@ -341,6 +430,7 @@ if desk, ok := fyneApp.(desktop.App); ok {
 
 	// Periodic UI updates (wait for tray initialization)
 	go func() {
+		defer RecoverGoroutine("tray-status-ticker")
 		ticker := time.NewTicker(2 * time.Second)
 		defer ticker.Stop()
 		for range ticker.C {
@@ -363,6 +453,7 @@ if desk, ok := fyneApp.(desktop.App); ok {
 		}
 	}
 	go func() {
+		defer RecoverGoroutine("watchdog")
 		ticker := time.NewTicker(30 * time.Second)
 		defer ticker.Stop()
 		for range ticker.C {
@@ -426,15 +517,15 @@ func pauseCampaign(campaign *usecase.ClickCampaign, log *logger.Logger) {
 }
 
 func showSettings(fyneApp fyne.App, cfg *config.Config, log *logger.Logger) {
-	window := fyneApp.NewWindow("Cài đặt")
+	window := fyneApp.NewWindow("CÃ i Ä‘áº·t")
 	window.Resize(fyne.NewSize(900, 700))
 
 	tabs := container.NewAppTabs(
 		container.NewTabItem("Link Affiliate", createAffiliateTab(cfg)),
-		container.NewTabItem("Link Sản Phẩm", createTargetTab(cfg)),
-		container.NewTabItem("Thời Gian", createTimingTab(cfg)),
-		container.NewTabItem("Trình Duyệt", createBrowserTab(cfg)),
-		container.NewTabItem("Nâng Cao", createAdvancedTab(cfg, log)),
+		container.NewTabItem("Link Sáº£n Pháº©m", createTargetTab(cfg)),
+		container.NewTabItem("Thá»i Gian", createTimingTab(cfg)),
+		container.NewTabItem("TrÃ¬nh Duyá»‡t", createBrowserTab(cfg)),
+		container.NewTabItem("NÃ¢ng Cao", createAdvancedTab(cfg, log)),
 	)
 
 	window.SetContent(tabs)
@@ -446,22 +537,22 @@ func createAffiliateTab(cfg *config.Config) fyne.CanvasObject {
 	entry.SetText(joinURLs(cfg.AffiliateURLs))
 	entry.Wrapping = fyne.TextWrapOff
 
-	saveBtn := widget.NewButton("Lưu", func() {
+	saveBtn := widget.NewButton("LÆ°u", func() {
 		urls := parseURLs(entry.Text)
 		cfg.AffiliateURLs = urls
 		if err := cfg.Save(configPath); err != nil {
-			dialog.ShowError(fmt.Errorf("lưu config thất bại: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
+			dialog.ShowError(fmt.Errorf("lÆ°u config tháº¥t báº¡i: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
 			return
 		}
 		if err := cfg.SaveEnv(envPath); err != nil {
-			dialog.ShowError(fmt.Errorf("lưu .env thất bại: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
+			dialog.ShowError(fmt.Errorf("lÆ°u .env tháº¥t báº¡i: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
 			return
 		}
-		dialog.ShowInformation("Thành công", "Đã lưu link affiliate", fyne.CurrentApp().Driver().AllWindows()[0])
+		dialog.ShowInformation("ThÃ nh cÃ´ng", "ÄÃ£ lÆ°u link affiliate", fyne.CurrentApp().Driver().AllWindows()[0])
 	})
 
 	return container.NewVBox(
-		widget.NewLabel("Danh sách link affiliate (mỗi link một dòng hoặc phân cách bằng dấu phẩy):"),
+		widget.NewLabel("Danh sÃ¡ch link affiliate (má»—i link má»™t dÃ²ng hoáº·c phÃ¢n cÃ¡ch báº±ng dáº¥u pháº©y):"),
 		entry,
 		saveBtn,
 	)
@@ -472,38 +563,38 @@ func createTargetTab(cfg *config.Config) fyne.CanvasObject {
 	entry.SetText(joinURLs(cfg.TargetURLs))
 	entry.Wrapping = fyne.TextWrapOff
 
-	dedupCheck := widget.NewCheck("Khử trùng lặp tự động", func(checked bool) {
+	dedupCheck := widget.NewCheck("Khá»­ trÃ¹ng láº·p tá»± Ä‘á»™ng", func(checked bool) {
 		cfg.DeduplicateTargets = checked
 		if err := cfg.Save(configPath); err != nil {
-			dialog.ShowError(fmt.Errorf("lưu config thất bại: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
+			dialog.ShowError(fmt.Errorf("lÆ°u config tháº¥t báº¡i: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
 			return
 		}
 		if err := cfg.SaveEnv(envPath); err != nil {
-			dialog.ShowError(fmt.Errorf("lưu .env thất bại: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
+			dialog.ShowError(fmt.Errorf("lÆ°u .env tháº¥t báº¡i: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
 			return
 		}
 	})
 	dedupCheck.SetChecked(cfg.DeduplicateTargets)
 
-	saveBtn := widget.NewButton("Lưu", func() {
+	saveBtn := widget.NewButton("LÆ°u", func() {
 		urls := parseURLs(entry.Text)
 		if cfg.DeduplicateTargets {
 			urls = utils.Deduplicate(urls)
 		}
 		cfg.TargetURLs = urls
 		if err := cfg.Save(configPath); err != nil {
-			dialog.ShowError(fmt.Errorf("lưu config thất bại: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
+			dialog.ShowError(fmt.Errorf("lÆ°u config tháº¥t báº¡i: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
 			return
 		}
 		if err := cfg.SaveEnv(envPath); err != nil {
-			dialog.ShowError(fmt.Errorf("lưu .env thất bại: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
+			dialog.ShowError(fmt.Errorf("lÆ°u .env tháº¥t báº¡i: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
 			return
 		}
-		dialog.ShowInformation("Thành công", "Đã lưu link sản phẩm", fyne.CurrentApp().Driver().AllWindows()[0])
+		dialog.ShowInformation("ThÃ nh cÃ´ng", "ÄÃ£ lÆ°u link sáº£n pháº©m", fyne.CurrentApp().Driver().AllWindows()[0])
 	})
 
 	return container.NewVBox(
-		widget.NewLabel("Danh sách link sản phẩm đích:"),
+		widget.NewLabel("Danh sÃ¡ch link sáº£n pháº©m Ä‘Ã­ch:"),
 		entry,
 		dedupCheck,
 		saveBtn,
@@ -543,7 +634,7 @@ func createTimingTab(cfg *config.Config) fyne.CanvasObject {
 	cycMax := widget.NewEntry()
 	cycMax.SetText(fmt.Sprintf("%d", cfg.Timing.CycleCooldownMaxSec))
 
-	saveBtn := widget.NewButton("Lưu tất cả", func() {
+	saveBtn := widget.NewButton("LÆ°u táº¥t cáº£", func() {
 		// Save all timing settings
 		cfg.Schedule.ActiveStartHour = parseInt(startHour.Text, 8)
 		cfg.Schedule.ActiveStartMin = parseInt(startMin.Text, 0)
@@ -562,26 +653,26 @@ func createTimingTab(cfg *config.Config) fyne.CanvasObject {
 		cfg.Timing.CycleCooldownMaxSec = parseInt(cycMax.Text, 1200)
 
 		if err := cfg.Save(configPath); err != nil {
-			dialog.ShowError(fmt.Errorf("lưu config thất bại: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
+			dialog.ShowError(fmt.Errorf("lÆ°u config tháº¥t báº¡i: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
 			return
 		}
 		if err := cfg.SaveEnv(envPath); err != nil {
-			dialog.ShowError(fmt.Errorf("lưu .env thất bại: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
+			dialog.ShowError(fmt.Errorf("lÆ°u .env tháº¥t báº¡i: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
 			return
 		}
-		dialog.ShowInformation("Thành công", "Đã lưu cài đặt thời gian", fyne.CurrentApp().Driver().AllWindows()[0])
+		dialog.ShowInformation("ThÃ nh cÃ´ng", "ÄÃ£ lÆ°u cÃ i Ä‘áº·t thá»i gian", fyne.CurrentApp().Driver().AllWindows()[0])
 	})
 
 	return container.NewVScroll(container.NewVBox(
-		widget.NewLabel("Khung giờ chạy (08:00 - 23:00):"),
+		widget.NewLabel("Khung giá» cháº¡y (08:00 - 23:00):"),
 		container.NewGridWithColumns(4,
-			widget.NewLabel("Giờ bắt đầu:"), startHour,
-			widget.NewLabel("Phút:"), startMin,
-			widget.NewLabel("Giờ kết thúc:"), endHour,
-			widget.NewLabel("Phút:"), endMin,
+			widget.NewLabel("Giá» báº¯t Ä‘áº§u:"), startHour,
+			widget.NewLabel("PhÃºt:"), startMin,
+			widget.NewLabel("Giá» káº¿t thÃºc:"), endHour,
+			widget.NewLabel("PhÃºt:"), endMin,
 		),
 		widget.NewSeparator(),
-		widget.NewLabel("Thời gian chờ (giây):"),
+		widget.NewLabel("Thá»i gian chá» (giÃ¢y):"),
 		container.NewGridWithColumns(4,
 			widget.NewLabel("Aff Min:"), affMin,
 			widget.NewLabel("Aff Max:"), affMax,
@@ -599,14 +690,14 @@ func createTimingTab(cfg *config.Config) fyne.CanvasObject {
 }
 
 func createBrowserTab(cfg *config.Config) fyne.CanvasObject {
-	headless := widget.NewCheck("Headless (chạy ẩn)", func(checked bool) {
+	headless := widget.NewCheck("Headless (cháº¡y áº©n)", func(checked bool) {
 		cfg.Browser.Headless = checked
 		if err := cfg.Save(configPath); err != nil {
-			dialog.ShowError(fmt.Errorf("lưu config thất bại: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
+			dialog.ShowError(fmt.Errorf("lÆ°u config tháº¥t báº¡i: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
 			return
 		}
 		if err := cfg.SaveEnv(envPath); err != nil {
-			dialog.ShowError(fmt.Errorf("lưu .env thất bại: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
+			dialog.ShowError(fmt.Errorf("lÆ°u .env tháº¥t báº¡i: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
 			return
 		}
 	})
@@ -620,19 +711,19 @@ func createBrowserTab(cfg *config.Config) fyne.CanvasObject {
 	vh := widget.NewEntry()
 	vh.SetText(fmt.Sprintf("%d", cfg.Browser.ViewportHeight))
 
-	saveBtn := widget.NewButton("Lưu", func() {
+	saveBtn := widget.NewButton("LÆ°u", func() {
 		cfg.Browser.UserDataDir = userDataDir.Text
 		cfg.Browser.ViewportWidth = parseInt(vw.Text, 1366)
 		cfg.Browser.ViewportHeight = parseInt(vh.Text, 768)
 		if err := cfg.Save(configPath); err != nil {
-			dialog.ShowError(fmt.Errorf("lưu config thất bại: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
+			dialog.ShowError(fmt.Errorf("lÆ°u config tháº¥t báº¡i: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
 			return
 		}
 		if err := cfg.SaveEnv(envPath); err != nil {
-			dialog.ShowError(fmt.Errorf("lưu .env thất bại: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
+			dialog.ShowError(fmt.Errorf("lÆ°u .env tháº¥t báº¡i: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
 			return
 		}
-		dialog.ShowInformation("Thành công", "Đã lưu cài đặt trình duyệt", fyne.CurrentApp().Driver().AllWindows()[0])
+		dialog.ShowInformation("ThÃ nh cÃ´ng", "ÄÃ£ lÆ°u cÃ i Ä‘áº·t trÃ¬nh duyá»‡t", fyne.CurrentApp().Driver().AllWindows()[0])
 	})
 
 	return container.NewVBox(
@@ -647,7 +738,7 @@ func createBrowserTab(cfg *config.Config) fyne.CanvasObject {
 }
 
 func createAdvancedTab(cfg *config.Config, log *logger.Logger) fyne.CanvasObject {
-	autostart := widget.NewCheck("Tự chạy khi khởi động Windows", func(checked bool) {
+	autostart := widget.NewCheck("Tá»± cháº¡y khi khá»Ÿi Ä‘á»™ng Windows", func(checked bool) {
 		cfg.Autostart = checked
 		if checked {
 			usecase.NewAutoStartManager().Enable()
@@ -655,11 +746,11 @@ func createAdvancedTab(cfg *config.Config, log *logger.Logger) fyne.CanvasObject
 			usecase.NewAutoStartManager().Disable()
 		}
 		if err := cfg.Save(configPath); err != nil {
-			dialog.ShowError(fmt.Errorf("lưu config thất bại: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
+			dialog.ShowError(fmt.Errorf("lÆ°u config tháº¥t báº¡i: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
 			return
 		}
 		if err := cfg.SaveEnv(envPath); err != nil {
-			dialog.ShowError(fmt.Errorf("lưu .env thất bại: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
+			dialog.ShowError(fmt.Errorf("lÆ°u .env tháº¥t báº¡i: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
 			return
 		}
 	})
@@ -668,11 +759,11 @@ func createAdvancedTab(cfg *config.Config, log *logger.Logger) fyne.CanvasObject
 	logLevel := widget.NewSelect([]string{"debug", "info", "warn", "error"}, func(s string) {
 		cfg.Logging.Level = s
 		if err := cfg.Save(configPath); err != nil {
-			dialog.ShowError(fmt.Errorf("lưu config thất bại: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
+			dialog.ShowError(fmt.Errorf("lÆ°u config tháº¥t báº¡i: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
 			return
 		}
 		if err := cfg.SaveEnv(envPath); err != nil {
-			dialog.ShowError(fmt.Errorf("lưu .env thất bại: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
+			dialog.ShowError(fmt.Errorf("lÆ°u .env tháº¥t báº¡i: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
 			return
 		}
 		log.Info().Str("level", s).Msg("Log level changed")
@@ -682,29 +773,29 @@ func createAdvancedTab(cfg *config.Config, log *logger.Logger) fyne.CanvasObject
 	port := widget.NewEntry()
 	port.SetText(fmt.Sprintf("%d", cfg.WebUI.Port))
 
-	saveBtn := widget.NewButton("Lưu", func() {
+	saveBtn := widget.NewButton("LÆ°u", func() {
 		cfg.WebUI.Port = parseInt(port.Text, 8080)
 		if err := cfg.Save(configPath); err != nil {
-			dialog.ShowError(fmt.Errorf("lưu config thất bại: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
+			dialog.ShowError(fmt.Errorf("lÆ°u config tháº¥t báº¡i: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
 			return
 		}
 		if err := cfg.SaveEnv(envPath); err != nil {
-			dialog.ShowError(fmt.Errorf("lưu .env thất bại: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
+			dialog.ShowError(fmt.Errorf("lÆ°u .env tháº¥t báº¡i: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
 			return
 		}
-		dialog.ShowInformation("Thành công", "Đã lưu cấu hình", fyne.CurrentApp().Driver().AllWindows()[0])
+		dialog.ShowInformation("ThÃ nh cÃ´ng", "ÄÃ£ lÆ°u cáº¥u hÃ¬nh", fyne.CurrentApp().Driver().AllWindows()[0])
 	})
 
-	btnOpenLog := widget.NewButton("Mở file log", func() {
+	btnOpenLog := widget.NewButton("Má»Ÿ file log", func() {
 		openLogFile(logPath)
 	})
 
-	btnSaveEnv := widget.NewButton("Lưu ra .env", func() {
+	btnSaveEnv := widget.NewButton("LÆ°u ra .env", func() {
 		if err := cfg.SaveEnv(envPath); err != nil {
-			dialog.ShowError(fmt.Errorf("lưu .env thất bại: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
+			dialog.ShowError(fmt.Errorf("lÆ°u .env tháº¥t báº¡i: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
 			return
 		}
-		dialog.ShowInformation("Thành công", "Đã lưu ra file .env", fyne.CurrentApp().Driver().AllWindows()[0])
+		dialog.ShowInformation("ThÃ nh cÃ´ng", "ÄÃ£ lÆ°u ra file .env", fyne.CurrentApp().Driver().AllWindows()[0])
 	})
 
 	return container.NewVBox(
@@ -977,6 +1068,7 @@ func startWebUI(cfg *config.Config, log *logger.Logger, webFS embed.FS, campaign
 	}
 
 	go func() {
+		defer RecoverGoroutine("web-server")
 		log.Info().Int("port", port).Msg("Web UI server started")
 		var serveErr error
 		if ln != nil {
@@ -993,6 +1085,7 @@ func startWebUI(cfg *config.Config, log *logger.Logger, webFS embed.FS, campaign
 }
 
 func updateTrayStatus(trayMenu *fyne.Menu, campaign *usecase.ClickCampaign, scheduler *usecase.Scheduler) {
+	defer RecoverGoroutine("update-tray-status")
 	if trayMenu == nil {
 		return
 	}
@@ -1007,9 +1100,9 @@ func updateTrayStatus(trayMenu *fyne.Menu, campaign *usecase.ClickCampaign, sche
 	case "paused":
 		statusText = "🟡 Tạm dừng"
 	case "waiting":
-		statusText = "🔵 Đang chờ"
+		statusText = "⏳ Đang chờ"
 	case "waiting_schedule":
-		statusText = "🟣 Ngoài khung giờ"
+		statusText = "🌙 Ngoài khung giờ"
 	case "error":
 		statusText = "🔴 Lỗi"
 	default:
@@ -1317,3 +1410,11 @@ func findFreePort(start, end int) int {
 	}
 	return 9222 // fallback
 }
+
+
+
+
+
+
+
+

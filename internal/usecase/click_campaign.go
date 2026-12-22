@@ -242,7 +242,11 @@ func (c *ClickCampaign) GetStatus() string {
 // GetStats returns campaign statistics.
 func (c *ClickCampaign) GetStats() domain.CampaignStats {
 	state, err := c.stateRepo.Load()
-	if err != nil || state == nil {
+	if err != nil {
+		c.log.Error().Err(err).Msg("Failed to load state for affiliate click, skipping increment")
+		return domain.CampaignStats{} // skip increment to avoid resetting counter
+	}
+	if state == nil {
 		state = domain.NewRuntimeState()
 	}
 	return state.GetStats()
@@ -486,15 +490,20 @@ func (c *ClickCampaign) processAffiliate(ctx context.Context, affURL, targetURL 
 		return nil // Don't return error, just continue
 	}
 
-	// Increment click for affiliate link
+	// Load state once for this cycle
 	state, err := c.stateRepo.Load()
-	if err != nil || state == nil {
-		state = domain.NewRuntimeState()
+	if err != nil {
+		c.log.Error().Err(err).Msg("Failed to load state for click counting, skipping increment")
+		// Continue without counting this click
+	} else {
+		if state == nil {
+			state = domain.NewRuntimeState()
+		}
+		// Increment click for affiliate link
+		state.IncrementClicks()
+		state.SetRunning(true)
 	}
-	state.IncrementClicks()
-	state.SetRunning(true)
-	c.stateRepo.Save(state)
-	c.notifyStats()
+
 
 	// 2. Wait for page load
 	waitSec := utils.RandomInt(c.cfg.AffiliateWaitMinSec, c.cfg.AffiliateWaitMaxSec)

@@ -129,13 +129,49 @@ func (t *TrayApp) Run() error {
 }
 
 func (t *TrayApp) setupSystemTray(desk desktop.App) {
-	// Fyne v2.5 doesn't have SystemTray interface in desktop.App
-	// System tray is handled by main.go
+	// Build system tray menu with basic actions
+	startItem := fyne.NewMenuItem("Start", func() {
+		go func() {
+			ctx := context.Background()
+			if err := t.campaign.Start(ctx); err != nil {
+				t.log.Error().Err(err).Msg("Start error from tray menu")
+			}
+		}()
+	})
+	pauseItem := fyne.NewMenuItem("Pause", func() {
+		go func() {
+			ctx := context.Background()
+			if err := t.campaign.Pause(ctx); err != nil {
+				t.log.Error().Err(err).Msg("Pause error from tray menu")
+			}
+		}()
+	})
+	stopItem := fyne.NewMenuItem("Stop", func() {
+		go func() {
+			ctx := context.Background()
+			if err := t.campaign.Stop(ctx); err != nil {
+				t.log.Error().Err(err).Msg("Stop error from tray menu")
+			}
+		}()
+	})
+	quitItem := fyne.NewMenuItem("Quit", func() {
+		t.Shutdown()
+		desk.Quit()
+	})
+	trayMenu = fyne.NewMenu("Autoclick", startItem, pauseItem, stopItem, quitItem)
+	desk.SetSystemTrayMenu(trayMenu)
 }
 
 func (t *TrayApp) initComponents() {
 	// State repository
-	t.stateRepo = domain.NewFileStateRepo("./data/state.json")
+	// State repository
+-	t.stateRepo = domain.NewFileStateRepo("./data/state.json")
++	// State repository – use absolute path based on executable location for portability
++	exePath, _ := os.Executable()
++	exeDir := filepath.Dir(exePath)
++	statePath := filepath.Join(exeDir, "data", "state.json")
++	t.stateRepo = domain.NewFileStateRepo(statePath)
+
 
 	// Scheduler
 	t.scheduler = usecase.NewScheduler(
