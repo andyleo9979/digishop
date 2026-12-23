@@ -7,8 +7,8 @@ const maxReconnectAttempts = 10;
 document.addEventListener('DOMContentLoaded', () => {
     initTabs();
     loadConfig();
-    connectWebSocket();
     startStatsPolling();
+    startLogsPolling();
 });
 
 function initTabs() {
@@ -71,6 +71,7 @@ function populateForm(cfg) {
     
     // Advanced
     document.getElementById('autostart').checked = cfg.autostart || false;
+    document.getElementById('autoRestartTask').checked = cfg.auto_restart_task || false;
     document.getElementById('logLevel').value = cfg.log_level || 'info';
     document.getElementById('webUiPort').value = cfg.web_ui_port || 8080;
 }
@@ -157,6 +158,7 @@ function collectFormData() {
         viewport_width: parseInt(document.getElementById('viewportWidth').value) || 1366,
         viewport_height: parseInt(document.getElementById('viewportHeight').value) || 768,
         autostart: document.getElementById('autostart').checked,
+        auto_restart_task: document.getElementById('autoRestartTask').checked,
         log_level: document.getElementById('logLevel').value,
         web_ui_port: parseInt(document.getElementById('webUiPort').value) || 8080,
     };
@@ -237,56 +239,11 @@ function updateButtons(running, paused = false) {
     }
 }
 
-function connectWebSocket() {
-    const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
-    const wsUrl = `${protocol}//${window.location.host}/ws`;
-    
-    ws = new WebSocket(wsUrl);
-    
-    ws.onopen = () => {
-        reconnectAttempts = 0;
-        addLog('🔌 Đã kết nối WebSocket', 'debug');
-    };
-    
-    ws.onmessage = (event) => {
-        try {
-            const msg = JSON.parse(event.data);
-            handleWebSocketMessage(msg);
-        } catch (e) {
-            console.error('WS parse error:', e);
-        }
-    };
-    
-    ws.onclose = () => {
-        addLog('🔌 WebSocket ngắt kết nối, thử kết nối lại...', 'warning');
-        reconnectAttempts++;
-        if (reconnectAttempts <= maxReconnectAttempts) {
-            setTimeout(connectWebSocket, 1000 * Math.min(reconnectAttempts, 10));
-        }
-    };
-    
-    ws.onerror = (err) => {
-        console.error('WS error:', err);
-    };
-}
+// WebSocket disabled - using polling instead (stats every 5s, logs every 2s)
+// function connectWebSocket() { ... }
 
-function handleWebSocketMessage(msg) {
-    switch (msg.type) {
-        case 'status':
-            updateStatusBadge(msg.status);
-            updateButtons(msg.status === 'running', msg.status === 'paused');
-            break;
-        case 'log':
-            addLog(msg.message, msg.level);
-            break;
-        case 'stats':
-            updateStatsDisplay(msg.stats);
-            break;
-        case 'config':
-            populateForm(msg.config);
-            break;
-    }
-}
+// WebSocket handler disabled - using polling instead
+// function handleWebSocketMessage(msg) { ... }
 
 function updateStatusBadge(status) {
     const badge = document.getElementById('statusBadge');
@@ -369,6 +326,45 @@ function startStatsPolling() {
             .then(stats => updateStatsDisplay(stats))
             .catch(() => {});
     }, 5000);
+}
+
+function startLogsPolling() {
+    setInterval(() => {
+        fetch('/api/logs?limit=200')
+            .then(res => res.json())
+            .then(data => renderLogs(data.logs || []))
+            .catch(() => {});
+    }, 2000);
+}
+
+function renderLogs(logs) {
+    const logBox = document.getElementById('logBox');
+    if (!logBox) return;
+    
+    // Only update if there are new logs
+    if (logs.length === 0) return;
+    
+    // Build HTML for logs
+    const logHtml = logs.map(entry => {
+        const levelClass = entry.level.toLowerCase();
+        return `<div class="log-entry log-${levelClass}">[${entry.time}] <span class="log-level">${entry.level}</span> ${escapeHtml(entry.message)}</div>`;
+    }).join('');
+    
+    logBox.innerHTML = logHtml;
+    logBox.scrollTop = logBox.scrollHeight;
+}
+
+function clearLog() {
+    const logBox = document.getElementById('logBox');
+    if (logBox) {
+        logBox.innerHTML = '';
+    }
+}
+
+function escapeHtml(text) {
+    const div = document.createElement('div');
+    div.textContent = text;
+    return div.innerHTML;
 }
 
 // Auto-update URL counts on input
