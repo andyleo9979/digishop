@@ -190,6 +190,15 @@ func main() {
 	})
 	appLog = log
 
+	// Sync the Windows Scheduled Task (auto-restart every 5 min) with the
+	// user configuration. When disabled, the task is REMOVED so the bot
+	// stays stopped after the user kills or quits it.
+	if err := ApplyAutoRestartTask(cfg.AutoRestartTask); err != nil {
+		log.Error().Err(err).Msg("Auto-restart task sync failed")
+	} else {
+		log.Info().Bool("enabled", cfg.AutoRestartTask).Msg("Auto-restart task synced")
+	}
+
 	// Kill orphaned browser processes from previous runs (e.g. runs that were
 	// force-killed with taskkill /f /im autoclick.exe and never reached their
 	// browser Cleanup). Matches only the bot's own autoclick-profile-* dirs.
@@ -756,6 +765,22 @@ func createAdvancedTab(cfg *config.Config, log *logger.Logger) fyne.CanvasObject
 	})
 	autostart.SetChecked(cfg.Autostart)
 
+	autoRestart := widget.NewCheck("Tự khởi động lại nếu bot chết (Windows Task)", func(checked bool) {
+		cfg.AutoRestartTask = checked
+		if err := ApplyAutoRestartTask(checked); err != nil {
+			dialog.ShowError(err, fyne.CurrentApp().Driver().AllWindows()[0])
+		}
+		if err := cfg.Save(configPath); err != nil {
+			dialog.ShowError(fmt.Errorf("lưu config thất bại: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
+			return
+		}
+		if err := cfg.SaveEnv(envPath); err != nil {
+			dialog.ShowError(fmt.Errorf("lưu .env thất bại: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
+			return
+		}
+	})
+	autoRestart.SetChecked(cfg.AutoRestartTask)
+
 	logLevel := widget.NewSelect([]string{"debug", "info", "warn", "error"}, func(s string) {
 		cfg.Logging.Level = s
 		if err := cfg.Save(configPath); err != nil {
@@ -800,6 +825,7 @@ func createAdvancedTab(cfg *config.Config, log *logger.Logger) fyne.CanvasObject
 
 	return container.NewVBox(
 		autostart,
+		autoRestart,
 		widget.NewLabel("Log Level:"), logLevel,
 		widget.NewLabel("Web UI Port:"), port,
 		widget.NewSeparator(),
@@ -885,6 +911,7 @@ func startWebUI(cfg *config.Config, log *logger.Logger, webFS embed.FS, campaign
 				ViewportWidth          int      `json:"viewport_width"`
 				ViewportHeight         int      `json:"viewport_height"`
 				Autostart              bool     `json:"autostart"`
+				AutoRestartTask        bool     `json:"auto_restart_task"`
 				LogLevel               string   `json:"log_level"`
 				WebUIPort              int      `json:"web_ui_port"`
 			}
@@ -916,6 +943,7 @@ func startWebUI(cfg *config.Config, log *logger.Logger, webFS embed.FS, campaign
 			cfg.Browser.ViewportWidth = req.ViewportWidth
 			cfg.Browser.ViewportHeight = req.ViewportHeight
 			cfg.Autostart = req.Autostart
+			cfg.AutoRestartTask = req.AutoRestartTask
 			cfg.Logging.Level = req.LogLevel
 			cfg.WebUI.Port = req.WebUIPort
 			
@@ -930,7 +958,15 @@ func startWebUI(cfg *config.Config, log *logger.Logger, webFS embed.FS, campaign
 				fmt.Fprintf(w, `{"success":false,"error":%q}`, err.Error())
 				return
 			}
-			
+
+			// Apply the auto-restart (scheduled task) switch immediately so
+			// the Windows task appears/disappears without restarting the bot
+			if err := ApplyAutoRestartTask(cfg.AutoRestartTask); err != nil {
+				log.Error().Err(err).Bool("enabled", cfg.AutoRestartTask).Msg("Auto-restart task apply failed")
+			} else {
+				log.Info().Bool("enabled", cfg.AutoRestartTask).Msg("Auto-restart task synced")
+			}
+
 			w.Write([]byte(`{"success":true}`))
 		} else {
 			// Return config using proper JSON marshaling
@@ -957,6 +993,7 @@ func startWebUI(cfg *config.Config, log *logger.Logger, webFS embed.FS, campaign
 				"viewport_width":          cfg.Browser.ViewportWidth,
 				"viewport_height":         cfg.Browser.ViewportHeight,
 				"autostart":               cfg.Autostart,
+				"auto_restart_task":       cfg.AutoRestartTask,
 				"log_level":               cfg.Logging.Level,
 				"web_ui_port":             cfg.WebUI.Port,
 			}

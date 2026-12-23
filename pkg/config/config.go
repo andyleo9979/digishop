@@ -119,6 +119,7 @@ type Config struct {
 	Timing            TimingConfig   `yaml:"timing"`
 	Browser           BrowserConfig  `yaml:"browser"`
 	Autostart         bool           `yaml:"autostart" env:"AUTOSTART"`
+	AutoRestartTask   bool           `yaml:"auto_restart_task" env:"AUTO_RESTART_TASK"`
 	Logging           LoggingConfig  `yaml:"logging"`
 	WebUI             WebUIConfig    `yaml:"web_ui"`
 }
@@ -231,7 +232,8 @@ func DefaultConfig() *Config {
 			ViewportWidth:  1366,
 			ViewportHeight: 768,
 		},
-		Autostart: false,
+		Autostart:       false,
+		AutoRestartTask: false,
 		Logging: LoggingConfig{
 			Level:      "info",
 			File:       "logs/autoclick.log",
@@ -404,6 +406,7 @@ func (c *Config) SaveEnv(envPath string) error {
 	writeEnvLine(&sb, "VIEWPORT_HEIGHT", strconv.Itoa(c.Browser.ViewportHeight))
 	
 	writeEnvBool(&sb, "AUTOSTART", c.Autostart)
+	writeEnvBool(&sb, "AUTO_RESTART_TASK", c.AutoRestartTask)
 	
 	writeEnvLine(&sb, "LOG_LEVEL", c.Logging.Level)
 	writeEnvLine(&sb, "LOG_FILE", c.Logging.File)

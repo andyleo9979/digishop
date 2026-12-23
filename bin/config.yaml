@@ -38,11 +38,11 @@ timing:
     affiliate_wait_min_sec: 1
     affiliate_wait_max_sec: 2
     action_steps_min: 1
-    action_steps_max: 3
+    action_steps_max: 2
     target_wait_min_sec: 1
     target_wait_max_sec: 2
     between_link_min_sec: 1
-    between_link_max_sec: 3
+    between_link_max_sec: 2
     cycle_cooldown_min_sec: 5
     cycle_cooldown_max_sec: 10
 browser:
@@ -52,6 +52,7 @@ browser:
     viewport_width: 1366
     viewport_height: 768
 autostart: true
+auto_restart_task: false
 logging:
     level: info
     file: ./logs/autoclick.log

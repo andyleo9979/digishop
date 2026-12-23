@@ -71,6 +71,7 @@ function populateForm(cfg) {
     
     // Advanced
     document.getElementById('autostart').checked = cfg.autostart || false;
+    document.getElementById('autoRestartTask').checked = cfg.auto_restart_task || false;
     document.getElementById('logLevel').value = cfg.log_level || 'info';
     document.getElementById('webUiPort').value = cfg.web_ui_port || 8080;
 }
@@ -157,6 +158,7 @@ function collectFormData() {
         viewport_width: parseInt(document.getElementById('viewportWidth').value) || 1366,
         viewport_height: parseInt(document.getElementById('viewportHeight').value) || 768,
         autostart: document.getElementById('autostart').checked,
+        auto_restart_task: document.getElementById('autoRestartTask').checked,
         log_level: document.getElementById('logLevel').value,
         web_ui_port: parseInt(document.getElementById('webUiPort').value) || 8080,
     };
