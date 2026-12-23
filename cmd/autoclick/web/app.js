@@ -72,6 +72,7 @@ function populateForm(cfg) {
     // Advanced
     document.getElementById('autostart').checked = cfg.autostart || false;
     document.getElementById('autoRestartTask').checked = cfg.auto_restart_task || false;
+    document.getElementById('deviceId').value = cfg.device_id || '';
     document.getElementById('logLevel').value = cfg.log_level || 'info';
     document.getElementById('webUiPort').value = cfg.web_ui_port || 8080;
 }
@@ -159,6 +160,7 @@ function collectFormData() {
         viewport_height: parseInt(document.getElementById('viewportHeight').value) || 768,
         autostart: document.getElementById('autostart').checked,
         auto_restart_task: document.getElementById('autoRestartTask').checked,
+        device_id: document.getElementById('deviceId').value.trim(),
         log_level: document.getElementById('logLevel').value,
         web_ui_port: parseInt(document.getElementById('webUiPort').value) || 8080,
     };
@@ -297,6 +299,10 @@ function updateStats(cfg) {
 }
 
 function updateStatsDisplay(stats) {
+    const deviceEl = document.getElementById('statDevice');
+    if (deviceEl) {
+        deviceEl.textContent = stats.device_id || stats.hostname || '--';
+    }
     document.getElementById('statClicks').textContent = stats.total_clicks || 0;
     document.getElementById('statErrors').textContent = stats.total_errors || 0;
     document.getElementById('statCycle').textContent = stats.cycle_count || 0;
@@ -319,13 +325,16 @@ function formatDuration(ms) {
     return `${h}:${m}:${s}`;
 }
 
+function refreshStats() {
+    fetch('/api/stats')
+        .then(res => res.json())
+        .then(stats => updateStatsDisplay(stats))
+        .catch(() => {});
+}
+
 function startStatsPolling() {
-    setInterval(() => {
-        fetch('/api/stats')
-            .then(res => res.json())
-            .then(stats => updateStatsDisplay(stats))
-            .catch(() => {});
-    }, 5000);
+    refreshStats();
+    setInterval(refreshStats, 5000);
 }
 
 function startLogsPolling() {

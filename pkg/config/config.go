@@ -120,6 +120,7 @@ type Config struct {
 	Browser           BrowserConfig  `yaml:"browser"`
 	Autostart         bool           `yaml:"autostart" env:"AUTOSTART"`
 	AutoRestartTask   bool           `yaml:"auto_restart_task" env:"AUTO_RESTART_TASK"`
+	DeviceID          string         `yaml:"device_id" env:"DEVICE_ID"`
 	Logging           LoggingConfig  `yaml:"logging"`
 	WebUI             WebUIConfig    `yaml:"web_ui"`
 }
@@ -185,6 +186,11 @@ func Load(configPath string, envPath string) (*Config, error) {
 	
 	// 3. Apply environment variables (overrides .env)
 	applyEnvOverrides(cfg)
+	// Default device identifier to this machine's hostname so multiple
+	// installations report separate click counters in logs/Web UI.
+	if strings.TrimSpace(cfg.DeviceID) == "" {
+		cfg.DeviceID = DefaultDeviceID()
+	}
 	fmt.Printf("DEBUG: After env override - headless=%v, affiliate_urls=%v\n", cfg.Browser.Headless, cfg.AffiliateURLs)
 	
 	// 4. Deduplicate target URLs if enabled
@@ -234,6 +240,7 @@ func DefaultConfig() *Config {
 		},
 		Autostart:       false,
 		AutoRestartTask: false,
+		DeviceID:        DefaultDeviceID(),
 		Logging: LoggingConfig{
 			Level:      "info",
 			File:       "logs/autoclick.log",
@@ -247,6 +254,15 @@ func DefaultConfig() *Config {
 			Host:    "localhost",
 		},
 	}
+}
+
+// DefaultDeviceID returns the machine hostname, used as the default device
+// identifier for per-machine click monitoring.
+func DefaultDeviceID() string {
+	if h, err := os.Hostname(); err == nil && strings.TrimSpace(h) != "" {
+		return h
+	}
+	return "unknown-device"
 }
 
 func findEnvFile() string {
@@ -407,6 +423,7 @@ func (c *Config) SaveEnv(envPath string) error {
 	
 	writeEnvBool(&sb, "AUTOSTART", c.Autostart)
 	writeEnvBool(&sb, "AUTO_RESTART_TASK", c.AutoRestartTask)
+	writeEnvLine(&sb, "DEVICE_ID", c.DeviceID)
 	
 	writeEnvLine(&sb, "LOG_LEVEL", c.Logging.Level)
 	writeEnvLine(&sb, "LOG_FILE", c.Logging.File)

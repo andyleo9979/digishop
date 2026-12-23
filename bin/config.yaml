@@ -53,6 +53,7 @@ browser:
     viewport_height: 768
 autostart: true
 auto_restart_task: false
+device_id: DUYTHANH-VNPT-H
 logging:
     level: info
     file: ./logs/autoclick.log

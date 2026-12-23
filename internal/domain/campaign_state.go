@@ -22,6 +22,8 @@ const (
 type RuntimeState struct {
 	mu sync.RWMutex `json:"-"`
 
+	DeviceID              string    `json:"device_id"`
+	Hostname              string    `json:"hostname"`
 	CurrentAffiliateIndex int       `json:"current_affiliate_index"`
 	CycleCount            int       `json:"cycle_count"`
 	TotalClicks           int       `json:"total_clicks"`
@@ -38,6 +40,19 @@ type RuntimeState struct {
 func NewRuntimeState() *RuntimeState {
 	return &RuntimeState{
 		Status: StatusIdle,
+	}
+}
+
+// SetDevice stamps the machine identity onto the persisted state so the click
+// counter can be attributed to a specific installation.
+func (s *RuntimeState) SetDevice(deviceID, hostname string) {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	if deviceID != "" {
+		s.DeviceID = deviceID
+	}
+	if hostname != "" {
+		s.Hostname = hostname
 	}
 }
 
@@ -103,6 +118,8 @@ func (s *RuntimeState) GetStats() CampaignStats {
 	s.mu.RLock()
 	defer s.mu.RUnlock()
 	return CampaignStats{
+		DeviceID:         s.DeviceID,
+		Hostname:         s.Hostname,
 		CurrentAffiliate: s.CurrentAffiliateURL,
 		CurrentProduct:   s.CurrentProductURL,
 		CycleCount:       s.CycleCount,
@@ -115,6 +132,8 @@ func (s *RuntimeState) GetStats() CampaignStats {
 }
 
 type CampaignStats struct {
+	DeviceID         string        `json:"device_id"`
+	Hostname         string        `json:"hostname"`
 	CurrentAffiliate string        `json:"current_affiliate"`
 	CurrentProduct   string        `json:"current_product"`
 	CycleCount       int           `json:"cycle_count"`

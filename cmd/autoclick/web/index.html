@@ -24,6 +24,10 @@
 
         <div class="stats-grid">
             <div class="stat-card">
+                <div class="stat-value" id="statDevice">--</div>
+                <div class="stat-label">Thiết bị</div>
+            </div>
+            <div class="stat-card">
                 <div class="stat-value" id="statClicks">0</div>
                 <div class="stat-label">Click hôm nay</div>
             </div>
@@ -182,6 +186,10 @@
                     <label class="checkbox-inline">
                         <input type="checkbox" id="autoRestartTask"> Tự khởi động lại nếu bot bị tắt (Windows Task)
                     </label>
+                </div>
+                <div class="field-group">
+                    <label>Device ID (tên máy, dùng để tách bộ đếm click theo thiết bị)</label>
+                    <input type="text" id="deviceId" placeholder="Tên máy / mã thiết bị">
                 </div>
                 <div class="field-group">
                     <label>Log Level</label>

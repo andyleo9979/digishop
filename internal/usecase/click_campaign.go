@@ -4,6 +4,7 @@ import (
 	"context"
 	"fmt"
 	"math/rand"
+	"os"
 	"sync"
 	"time"
 
@@ -30,6 +31,8 @@ type CampaignConfig struct {
 	CycleCooldownMinSec  int
 	CycleCooldownMaxSec  int
 	Headless             bool
+	DeviceID             string
+	Hostname             string
 }
 
 // BrowserInstance wraps a rod.Browser with a cleanup function that kills
@@ -108,11 +111,38 @@ func (c *ClickCampaign) SetCallbacks(
 	c.onStatsUpdate = onStatsUpdate
 }
 
+// deviceInfo returns the configured device id plus the real OS hostname.
+func (c *ClickCampaign) deviceInfo() (string, string) {
+	deviceID := ""
+	if c.cfg != nil {
+		deviceID = c.cfg.DeviceID
+	}
+	if deviceID == "" {
+		deviceID = "unknown-device"
+	}
+	hostname, _ := os.Hostname()
+	if c.cfg != nil && c.cfg.Hostname != "" {
+		hostname = c.cfg.Hostname
+	}
+	return deviceID, hostname
+}
+
+// stampDevice attributes loaded state to this installation before saving or
+// returning stats, so old state files without device fields get upgraded.
+func (c *ClickCampaign) stampDevice(state *domain.RuntimeState) {
+	if state == nil {
+		return
+	}
+	deviceID, hostname := c.deviceInfo()
+	state.SetDevice(deviceID, hostname)
+}
+
 // updateStateStatus updates the state repo with current campaign status.
 func (c *ClickCampaign) updateStateStatus() {
 	if c.stateRepo != nil {
 		state, err := c.stateRepo.Load()
 		if err == nil {
+			c.stampDevice(state)
 			switch c.GetStatus() {
 			case "running":
 				state.SetStatus(domain.StatusRunning)
@@ -154,6 +184,8 @@ func (c *ClickCampaign) Start(ctx context.Context) error {
 		c.log.Error().Err(err).Msg("Failed to load state, starting fresh")
 		state = domain.NewRuntimeState()
 	}
+	c.stampDevice(state)
+	_ = c.stateRepo.Save(state)
 
 	startIdx := state.CurrentAffiliateIndex
 	if startIdx >= len(c.cfg.AffiliateURLs) {
@@ -249,6 +281,7 @@ func (c *ClickCampaign) GetStats() domain.CampaignStats {
 	if state == nil {
 		state = domain.NewRuntimeState()
 	}
+	c.stampDevice(state)
 	return state.GetStats()
 }
 
@@ -273,6 +306,7 @@ func (c *ClickCampaign) notifyStats() {
 		if err != nil || state == nil {
 			state = domain.NewRuntimeState()
 		}
+		c.stampDevice(state)
 		c.onStatsUpdate(state.GetStats())
 	}
 }
@@ -322,6 +356,7 @@ func (c *ClickCampaign) runLoop(ctx context.Context, startIdx, cycleCount int) {
 		c.log.Error().Err(err).Msg("Failed to load state, creating new")
 		state = domain.NewRuntimeState()
 	}
+	c.stampDevice(state)
 	state.CycleCount = cycleCount
 	state.SetRunning(true)
 	c.stateRepo.Save(state)
@@ -417,6 +452,7 @@ func (c *ClickCampaign) runLoop(ctx context.Context, startIdx, cycleCount int) {
 		if err != nil || freshState == nil {
 			freshState = domain.NewRuntimeState()
 		}
+		c.stampDevice(freshState)
 		freshState.NewCycle()
 		state = freshState
 		startIdx = 0
@@ -499,9 +535,11 @@ func (c *ClickCampaign) processAffiliate(ctx context.Context, affURL, targetURL 
 		if state == nil {
 			state = domain.NewRuntimeState()
 		}
+		c.stampDevice(state)
 		// Increment click for affiliate link
 		state.IncrementClicks()
 		state.SetRunning(true)
+		c.stateRepo.Save(state)
 	}
 
 
@@ -535,6 +573,7 @@ func (c *ClickCampaign) processAffiliate(ctx context.Context, affURL, targetURL 
 	if err != nil || state2 == nil {
 		state2 = domain.NewRuntimeState()
 	}
+	c.stampDevice(state2)
 	state2.IncrementClicks()
 	state2.SetRunning(true)
 	c.stateRepo.Save(state2)

@@ -38,7 +38,6 @@ import (
 	"fyne.io/fyne/v2/app"
 	"fyne.io/fyne/v2/container"
 	"fyne.io/fyne/v2/dialog"
-	"fyne.io/fyne/v2/driver/desktop"
 	"fyne.io/fyne/v2/theme"
 	"fyne.io/fyne/v2/widget"
 )
@@ -53,7 +52,6 @@ var (
 	statePath  string
 	logPath    string
 	webServer  *http.Server
-	trayMenu   *fyne.Menu
 )
 
 func findConfigDir() string {
@@ -207,7 +205,7 @@ func main() {
 	// browser.CleanupOrphanedBrowsers()
 	// log.Info().Msg("Orphaned browser cleanup done")
 
-	log.Info().Msg("Starting Affiliate Click Bot")
+	log.Info().Str("device_id", cfg.DeviceID).Str("hostname", hostnameOrUnknown()).Msg("Starting Affiliate Click Bot")
 
 	// Create Fyne app
 	fyneApp := app.NewWithID("com.autoclick.bot")
@@ -253,6 +251,7 @@ func main() {
 		CycleCooldownMinSec: cfg.Timing.CycleCooldownMinSec,
 		CycleCooldownMaxSec: cfg.Timing.CycleCooldownMaxSec,
 		Headless:            cfg.Browser.Headless,
+		DeviceID:            cfg.DeviceID,
 	}
 
 	// Create campaign
@@ -266,68 +265,39 @@ func main() {
 	)
 	campaign.SetLogHub(logHub)
 
-	var trayReady bool
+	// Create log window for realtime logs
+	logBox := widget.NewMultiLineEntry()
+	logBox.Wrapping = fyne.TextWrapWord
+	logBox.Disable()
+	logWindow := fyneApp.NewWindow("Log (Realtime)")
+	logWindow.SetContent(container.NewScroll(logBox))
+	logWindow.Resize(fyne.NewSize(800, 400))
 
-	// Setup system tray
-if desk, ok := fyneApp.(desktop.App); ok {
-    // Create log window for realâ€‘time logs
-    logBox := widget.NewMultiLineEntry()
-    logBox.Wrapping = fyne.TextWrapWord
-    logBox.Disable()
-    logWindow := fyneApp.NewWindow("Log (Realtime)")
-    logWindow.SetContent(container.NewScroll(logBox))
-    logWindow.Resize(fyne.NewSize(800, 400))
-
-    // Register UI callbacks for campaign
-    campaign.SetCallbacks(
-        func(s string) { updateTrayStatus(trayMenu, campaign, scheduler) },
-        func(msg string) {
-            // Append to the multiâ€‘line entry and refresh UI
-            if logBox.Text == "" {
-                logBox.SetText(msg)
-            } else {
-                logBox.SetText(logBox.Text + "\n" + msg)
-            }
-            logBox.Refresh()
-        },
-        func(_ domain.CampaignStats) {},
-    )
-
-    // Create tray menu with an item to show the live log window
-    trayMenu = fyne.NewMenu("Affiliate Click Bot",
-		fyne.NewMenuItem("Trạng thái: Đã dừng", nil),
-		fyne.NewMenuItem("Thống kê: 0 click, 0 lỗi", nil),
-        fyne.NewMenuItemSeparator(),
-		fyne.NewMenuItem("▶ Bắt đầu", func() { startCampaign(campaign, log) }),
-		fyne.NewMenuItem("⏸ Tạm dừng", func() { pauseCampaign(campaign, log) }),
-		fyne.NewMenuItem("⏹ Dừng", func() { stopCampaign(campaign, log) }),
-        fyne.NewMenuItemSeparator(),
-		fyne.NewMenuItem("⚙ Cài đặt", func() { showSettings(fyneApp, cfg, log) }),
-		fyne.NewMenuItem("📜 Xem Log Real-time", func() { logWindow.Show() }),
-        fyne.NewMenuItemSeparator(),
-		fyne.NewMenuItem("🌐 Mở Web UI", func() { openWebUI(cfg.WebUI.Port) }),
-		fyne.NewMenuItem("❌ Thoát", func() { go func() { shutdown(campaign, webServer, log); fyneApp.Quit() }() }),
-    )
-
-		// Set system tray menu and icon on the main UI thread once Fyne starts.
-		// Icon MUST be set BEFORE the menu: SetSystemTrayMenu triggers the systray
-		// bootstrap, which otherwise falls back to the default SVG app icon and
-		// logs "Failed to convert systray icon: image: unknown format".
-		fyneApp.Lifecycle().SetOnStarted(func() {
-			desk.SetSystemTrayIcon(loadVNPTIcon())
-			desk.SetSystemTrayMenu(trayMenu)
-			trayReady = true
-			// Initialize tray status immediately
-			updateTrayStatus(trayMenu, campaign, scheduler)
-			if cfg.Autostart {
-				go func() {
-					defer RecoverGoroutine("autostart")
-					time.Sleep(1500 * time.Millisecond)
-					startCampaign(campaign, log)
-				}()
+	// Register UI callbacks for campaign
+	campaign.SetCallbacks(
+		func(s string) { updateTrayStatus(campaign, scheduler) },
+		func(msg string) {
+			if logBox.Text == "" {
+				logBox.SetText(msg)
+			} else {
+				logBox.SetText(logBox.Text + "\n" + msg)
 			}
-		})
-}
+			logBox.Refresh()
+		},
+		func(_ domain.CampaignStats) {},
+	)
+
+	// Native Windows tray: dedicated locked OS thread so right-click menu
+	// messages (WM_RBUTTONUP) are actually pumped/dispatched.
+	startSystemTray(fyneApp, cfg, campaign, scheduler, log, logWindow)
+
+	if cfg.Autostart {
+		go func() {
+			defer RecoverGoroutine("autostart")
+			time.Sleep(1500 * time.Millisecond)
+			startCampaign(campaign, log)
+		}()
+	}
 
 
 
@@ -383,6 +353,7 @@ if desk, ok := fyneApp.(desktop.App); ok {
 					CycleCooldownMinSec: newCfg.Timing.CycleCooldownMinSec,
 					CycleCooldownMaxSec: newCfg.Timing.CycleCooldownMaxSec,
 					Headless:            newCfg.Browser.Headless,
+					DeviceID:            newCfg.DeviceID,
 				}
 				cfgChanged := !reflect.DeepEqual(lastCampaignCfg, newCampaignCfg) || !reflect.DeepEqual(lastSchedule, newCfg.Schedule)
 				if !cfgChanged {
@@ -443,8 +414,8 @@ if desk, ok := fyneApp.(desktop.App); ok {
 		ticker := time.NewTicker(2 * time.Second)
 		defer ticker.Stop()
 		for range ticker.C {
-			if trayReady {
-				updateTrayStatus(trayMenu, campaign, scheduler)
+			if trayReady.Load() {
+				updateTrayStatus(campaign, scheduler)
 			}
 		}
 	}()
@@ -798,7 +769,13 @@ func createAdvancedTab(cfg *config.Config, log *logger.Logger) fyne.CanvasObject
 	port := widget.NewEntry()
 	port.SetText(fmt.Sprintf("%d", cfg.WebUI.Port))
 
+	deviceID := widget.NewEntry()
+	deviceID.SetText(cfg.DeviceID)
+
 	saveBtn := widget.NewButton("LÆ°u", func() {
+		if v := trimSpace(deviceID.Text); v != "" {
+			cfg.DeviceID = v
+		}
 		cfg.WebUI.Port = parseInt(port.Text, 8080)
 		if err := cfg.Save(configPath); err != nil {
 			dialog.ShowError(fmt.Errorf("lÆ°u config tháº¥t báº¡i: %w", err), fyne.CurrentApp().Driver().AllWindows()[0])
@@ -826,6 +803,7 @@ func createAdvancedTab(cfg *config.Config, log *logger.Logger) fyne.CanvasObject
 	return container.NewVBox(
 		autostart,
 		autoRestart,
+		widget.NewLabel("Device ID (tên máy để theo dõi riêng):"), deviceID,
 		widget.NewLabel("Log Level:"), logLevel,
 		widget.NewLabel("Web UI Port:"), port,
 		widget.NewSeparator(),
@@ -912,6 +890,7 @@ func startWebUI(cfg *config.Config, log *logger.Logger, webFS embed.FS, campaign
 				ViewportHeight         int      `json:"viewport_height"`
 				Autostart              bool     `json:"autostart"`
 				AutoRestartTask        bool     `json:"auto_restart_task"`
+				DeviceID               string   `json:"device_id"`
 				LogLevel               string   `json:"log_level"`
 				WebUIPort              int      `json:"web_ui_port"`
 			}
@@ -944,6 +923,9 @@ func startWebUI(cfg *config.Config, log *logger.Logger, webFS embed.FS, campaign
 			cfg.Browser.ViewportHeight = req.ViewportHeight
 			cfg.Autostart = req.Autostart
 			cfg.AutoRestartTask = req.AutoRestartTask
+			if req.DeviceID != "" {
+				cfg.DeviceID = req.DeviceID
+			}
 			cfg.Logging.Level = req.LogLevel
 			cfg.WebUI.Port = req.WebUIPort
 			
@@ -994,6 +976,7 @@ func startWebUI(cfg *config.Config, log *logger.Logger, webFS embed.FS, campaign
 				"viewport_height":         cfg.Browser.ViewportHeight,
 				"autostart":               cfg.Autostart,
 				"auto_restart_task":       cfg.AutoRestartTask,
+				"device_id":               cfg.DeviceID,
 				"log_level":               cfg.Logging.Level,
 				"web_ui_port":             cfg.WebUI.Port,
 			}
@@ -1049,8 +1032,8 @@ func startWebUI(cfg *config.Config, log *logger.Logger, webFS embed.FS, campaign
 	mux.HandleFunc("/api/stats", func(w http.ResponseWriter, r *http.Request) {
 		w.Header().Set("Content-Type", "application/json")
 		state := campaign.GetStats()
-		fmt.Fprintf(w, `{"current_affiliate":%q,"current_product":%q,"cycle_count":%d,"total_clicks":%d,"total_errors":%d,"uptime":%d,"next_action_at":%q,"status":%q}`,
-			state.CurrentAffiliate, state.CurrentProduct, state.CycleCount,
+		fmt.Fprintf(w, `{"device_id":%q,"hostname":%q,"current_affiliate":%q,"current_product":%q,"cycle_count":%d,"total_clicks":%d,"total_errors":%d,"uptime":%d,"next_action_at":%q,"status":%q}`,
+			state.DeviceID, state.Hostname, state.CurrentAffiliate, state.CurrentProduct, state.CycleCount,
 			state.TotalClicks, state.TotalErrors, state.Uptime.Milliseconds(),
 			state.NextActionAt.Format(time.RFC3339), state.Status)
 	})
@@ -1121,11 +1104,8 @@ func startWebUI(cfg *config.Config, log *logger.Logger, webFS embed.FS, campaign
 	return server
 }
 
-func updateTrayStatus(trayMenu *fyne.Menu, campaign *usecase.ClickCampaign, scheduler *usecase.Scheduler) {
+func updateTrayStatus(campaign *usecase.ClickCampaign, scheduler *usecase.Scheduler) {
 	defer RecoverGoroutine("update-tray-status")
-	if trayMenu == nil {
-		return
-	}
 
 	stats := campaign.GetStats()
 	status := campaign.GetStatus()
@@ -1146,18 +1126,17 @@ func updateTrayStatus(trayMenu *fyne.Menu, campaign *usecase.ClickCampaign, sche
 		statusText = "⚪ Đã dừng"
 	}
 
-	// Update first menu item (status)
-	if len(trayMenu.Items) > 0 {
-		trayMenu.Items[0].Label = "Trạng thái: " + statusText
+	if trayStatusItem != nil {
+		trayStatusItem.SetTitle("Trạng thái: " + statusText)
 	}
-
-	// Update stats
-	if len(trayMenu.Items) > 1 {
-		trayMenu.Items[1].Label = fmt.Sprintf("Thống kê: %d click, %d lỗi | Vòng: %d",
-			stats.TotalClicks, stats.TotalErrors, stats.CycleCount)
+	device := stats.DeviceID
+	if device == "" {
+		device = "unknown-device"
 	}
-
-	trayMenu.Refresh()
+	if trayStatsItem != nil {
+		trayStatsItem.SetTitle(fmt.Sprintf("[%s] %d click, %d lỗi | Vòng: %d",
+			device, stats.TotalClicks, stats.TotalErrors, stats.CycleCount))
+	}
 }
 
 
@@ -1230,6 +1209,13 @@ func parseInt(s string, def int) int {
 		return def
 	}
 	return result
+}
+
+func hostnameOrUnknown() string {
+	if h, err := os.Hostname(); err == nil && h != "" {
+		return h
+	}
+	return "unknown"
 }
 
 func loadVNPTIcon() fyne.Resource {
